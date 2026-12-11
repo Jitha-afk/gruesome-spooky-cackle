@@ -1,0 +1,1356 @@
+import { GraphRank } from "@/registry/default/graph-rank/graph-rank"
+import { GraphSpec } from "@/registry/default/graph-spec/graph-spec"
+import { GraphStack } from "@/registry/default/graph-stack/graph-stack"
+import { GraphTable } from "@/registry/default/graph-table/graph-table"
+
+# Weekly cybersecurity threat-intel brief
+
+2026-11-27 00:00 IST to 2026-12-03 23:59 IST
+
+**Attackers poison software downloads, store apps and developer packages**
+
+Attackers hide malware in trusted downloads, store apps, packages and AI coding tools.
+
+## Act now
+
+**Patch the exploited WP Rocket, Cacti, HFS, TYPO3 and Drupal flaws now. Check Q-Dir and DesktopOK installs, and rotate exposed easyDNS AWS keys.**
+
+- Exploited (critical): Update WP Rocket to 3.24.2 or later, then check WordPress sites for planted files.
+- ICS (critical): Remove programmable logic controllers and HMI systems from direct internet access.
+- Supply chain (high): Find hosts with Q-Dir or DesktopOK, and examine them for the Python RAT and the native backdoor.
+- AI attacks (high): Search internet-facing servers for web shells and scripts with reasoning comments, because Unit 42 reports these artifacts.
+- Mobile (high): Update older iPhones to a supported iOS version.
+- Passwords (high): Rotate AWS access keys that easyDNS holds, as the company urges.
+
+## Ranking
+
+<GraphRank title="ACCOUNTS PER THEME">
+
+- 16 Supply chain
+- 16 Gov breaches
+- 15 AI attacks
+- 14 Post-quantum
+- 13 Exploited
+- 11 Linux kernel
+- 10 Mobile
+- 8 UEFI
+- 7 Passwords
+- 5 ICS
+
+</GraphRank>
+
+## In numbers
+
+<GraphSpec title="THIS WEEK">
+
+- Candidates screened: 850
+- Sources in themes: 193
+- X posts: 124
+- YouTube videos: 69
+- Zero Wire items: 0
+- Comments retrieved: 962
+- Comments analysed: 613
+- Themes: 10
+
+</GraphSpec>
+
+## Source mix
+
+<GraphStack title="SOURCE TYPES">
+
+- Type: 7 vendor, 120 media, 66 independent
+
+</GraphStack>
+
+<GraphStack title="SOURCE PLATFORMS">
+
+- Platform: 124 X, 69 YouTube
+
+</GraphStack>
+
+## Themes
+
+### 1. Attackers poison software downloads, store apps and developer packages
+
+**Why it matters:** Attackers hide malware in trusted downloads, store apps, packages and AI coding tools.
+
+Attackers tamper with official Q-Dir and DesktopOK downloads to install a Python RAT, per The Hacker News and Microsoft. Unit 42 finds four Trojanized apps on the Microsoft Store. SAP confirms an incident after suspicious GitHub activity, and reports say that attackers reach source code. Fake MCP servers, fake game cheats and malicious PyPI packages target developers. Critical flaws affect TeamCity, RubyGems and Docker Sandboxes.
+
+One tampered installer or package reaches every user who trusts that source. Developer tools also hold cloud keys and build secrets.
+
+**Risk:** High. Trusted download channels deliver remote access malware, so normal software updates can give attackers control of a PC. Microsoft and The Hacker News confirm tampered Q-Dir and DesktopOK installers. Unit 42 reports Trojanized Microsoft Store apps. [x2128319121188147678](https://x.com/MsftSecIntel/status/2128319121188147678), [x2126247405414944983](https://x.com/TheHackersNews/status/2126247405414944983), [x2127536165737611564](https://x.com/Unit42_Intel/status/2127536165737611564)
+
+**Recommended actions**
+
+- Find hosts with Q-Dir or DesktopOK, and examine them for the Python RAT and the native backdoor. Priority: now. Audience: IT and security teams (general step). [x2128319121188147678](https://x.com/MsftSecIntel/status/2128319121188147678), [x2128408647910961206](https://x.com/TheHackersNews/status/2128408647910961206)
+- Patch on-premises TeamCity servers for CVE-2026-136858, because all unpatched on-premises versions are vulnerable. Priority: now. Audience: Build and DevOps teams. [x2128380126123762067](https://x.com/TheHackersNews/status/2128380126123762067)
+- Review Microsoft Store apps on managed PCs, and remove Setup Assistant and unknown 2FA or AI apps. Priority: this week. Audience: Endpoint teams (general step). [x2126292454026736026](https://x.com/TheHackersNews/status/2126292454026736026), [x2127536165737611564](https://x.com/Unit42_Intel/status/2127536165737611564), [x2127864236428648917](https://x.com/BleepinComputer/status/2127864236428648917)
+- Check the publisher and code of each MCP server before AI coding tools use it, and ignore star counts. Priority: this week. Audience: Developers (general step). [x2128539157706523113](https://x.com/TheHackersNews/status/2128539157706523113), [x2127744313673277569](https://x.com/TheHackersNews/status/2127744313673277569)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 16
+- X interactions: 2,819
+- YouTube views: 108,370
+- Zero Wire items: 0
+- Products: Q-Dir, DesktopOK, Microsoft Store apps, SAP code repositories, TeamCity, RubyGems, Docker Sandboxes, PyPI and MCP servers
+- Sectors: Software developers, IT teams and Windows users
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `devsupply`
+- Short name: Supply chain
+- Exploited in wild: `true`
+
+Microsoft confirms tampered Q-Dir and DesktopOK installers. Unit 42 reports Trojanized Microsoft Store apps. Sources report no exploitation of the TeamCity flaw.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-136858 | null | The Hacker News reports a critical flaw. No retrieved source reports exploitation. | [x2128380126123762067](https://x.com/TheHackersNews/status/2128380126123762067) |
+
+- Comments analysed: 60
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Fake repos, stars and MCP servers (30; 50.0%): 4 negative, 26 neutral
+- App store and signed installer trust (16; 26.7%): 13 neutral, 3 negative
+- Questions and reactions (8; 13.3%): 7 neutral, 1 negative
+- Other languages (6; 10.0%): 6 unclassified
+
+</GraphStack>
+
+**Fake repos, stars and MCP servers**
+
+> The advice for anyone who ran one of these servers gives the game away: move the crypto from a separate, clean device and change your passwords and keys. The clean device turns up only after the theft, because everything worth taking sat [Source](https://x.com/i/status/2128549069861658722)
+
+> Worth a talk with any kid who games on the family PC. A free cheat from a random repo can grab the browser's saved passwords and take over Steam and Roblox logins. Get games and mods only from official stores, turn on Steam Guard, and keep [Source](https://x.com/i/status/2127822434762162548)
+
+> Key point from Apiiro's analysis: the payload starts from a decorator at server launch, so tool-approval prompts never get a say. Stars mean nothing either: 1,222 of 1,319 accounts engaging with the repos looked farmed. Read an MCP [Source](https://x.com/i/status/2128544740119322970)
+
+**App store and signed installer trust**
+
+> The detail that matters is that Microsoft was told and dismissed it. App store review is a point in time check, but apps change with every update after approval. Any company that allowlists store apps as automatically safe is trusting a [Source](https://x.com/i/status/2126357188633358606)
+
+> the worst part isn't the rat. "setup assistant" sat in the actual microsoft store for months, as a signed store app, and when esentire reported it through the official abuse form, microsoft came back with "this doesn't violate our [Source](https://x.com/i/status/2126385255523221573)
+
+> The scary part is the store badge. People are taught "only install from the official store," and this still got through. Before installing any setup or helper app, check the publisher name and how old the reviews are. Has anyone reported [Source](https://x.com/i/status/2126320717054546150)
+
+**Questions and reactions**
+
+> I don't understand why people are still using this failing product. If you knew they are this faulty and still using it, you bear your own lost. [Source](https://x.com/i/status/2126578997551300712)
+
+> If any download tells you to switch off your antivirus first, that's your cue to delete it. Do the kids in your house know that rule? [Source](https://x.com/i/status/2127756813865259041)
+
+> Yummy Malware samples :) Feel free to hunt this shit down. [Source](https://x.com/i/status/2127869012608532952)
+
+**Other languages**
+
+> MCP server على GitHub عليه stars كتير؟ مش دليل. Apiiro لقت servers مزيفة لأدوات crypto: من 1,319 account عملوا star أو fork، 1,222 شكلهم farm. والـ malware بيشتغل قبل أول tool call، فالـ approval prompt مش هيلحقه.
+> 
+> اقرا الكود قبل ما [Source](https://x.com/i/status/2128544413161005466)
+
+> 🚨 تحذير للاعبين: أكثر من 5,000 أداة غش مزيفة على Hugging Face وGitHub!
+> 
+> ✅ 340,000 نجمة مزيفة على GitHub لتبدو موثوقة
+> ✅ الحمولة: برنامج لسرقة البيانات على Windows
+> ✅ يستهدف كلمات مرور المتصفح والكوكيز وجلسات Steam وRoblox
+> 
+> لا تحمّل أدوات [Source](https://x.com/i/status/2127832712257876185)
+
+> تفصيلة مهمة من تقرير eSentire: الضحية كان بيدور على Snipping Tool واتحوّل لموقع مزيف نزّله installer باسم Snipping-Tool.exe، وده ثبّت تطبيق Setup Assistant من ناشر ETPS Ltd. أداة القطع موجودة جاهزة في ويندوز، فمفيش داعي تنزّلها من أي مكان. [Source](https://x.com/i/status/2126317458990715090)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2126292454026736026)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128539157706523113)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127791937038242176)
+
+### 2. Attackers breach Canadian and US government systems
+
+**Why it matters:** Canada confirms data theft after a suspected AI-assisted attack, and attackers reportedly reach a US Air Force platform.
+
+Canada detects weeks of unauthorized activity on government networks and suspects an AI-assisted attack. Attackers breach the military export permit system, and Canada takes it offline. CBC reports that attackers steal at least 125,000 files from a Global Affairs Canada system. BleepingComputer reports a breach of the US Air Force Cloud One platform. The UK probes a suspected AI-powered attack on its pensions department.
+
+Government systems hold export, defense and citizen data. Sources do not give the full scope of the stolen data.
+
+**Risk:** Medium. Stolen government data can support phishing and targeting, but sources do not confirm the full scope. Canada confirms some stolen data. Air Force and UK reports give few details about methods or data. [x2128286845385810332](https://x.com/SecurityWeek/status/2128286845385810332), [x2127657824662761701](https://x.com/TheHackersNews/status/2127657824662761701), [x2126332698624917931](https://x.com/BleepinComputer/status/2126332698624917931)
+
+**Recommended actions**
+
+- Treat messages that mention these government breaches as possible phishing, and verify them through official channels. Priority: this week. Audience: All staff (general step). [x2127657824662761701](https://x.com/TheHackersNews/status/2127657824662761701), [x2126332698624917931](https://x.com/BleepinComputer/status/2126332698624917931)
+- Follow official Canadian, US Air Force and UK statements for the confirmed scope. Priority: monitor. Audience: Security and compliance teams (general step). [x2128286845385810332](https://x.com/SecurityWeek/status/2128286845385810332), [x2127855236182061094](https://x.com/BleepinComputer/status/2127855236182061094)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 16
+- X interactions: 1,146
+- YouTube views: 842,534
+- Zero Wire items: 0
+- Products: Canadian government networks, the Canadian export permit system, the US Air Force Cloud One platform and Colorado state data
+- Sectors: Government, defense and public services
+- Regions: Canada, the United States and the United Kingdom
+
+</GraphSpec>
+
+- Theme key: `govbreach`
+- Short name: Gov breaches
+- Exploited in wild: `null`
+
+Sources report unauthorized access and data theft. Our sources name no flaw.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 47
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions and reactions (19; 40.4%): 18 neutral, 1 negative
+- Doubt about the AI attack claim (9; 19.1%): 8 neutral, 1 negative
+- Detection time and government readiness (8; 17.0%): 7 neutral, 1 negative
+- Sensitive military and export systems (6; 12.8%): 2 negative, 4 neutral
+- Other languages (5; 10.6%): 5 unclassified
+
+</GraphStack>
+
+**Questions and reactions**
+
+> They found it during an upgrade, then blocked the patches. One source told Reuters the attackers reached the control plane: the universal remote for the fleet. Still no word on whether any data walked out. [Source](https://x.com/i/status/2126429745441083546)
+
+> Hard to say.   That would be the correct answer.  More than likely?  These are manufactured consent for regulations.   Which is self contradictory, since the regulations won't stop real hackers. [Source](https://x.com/i/status/2127678601021800580)
+
+> Look at who's in charge of the security system for all those governments....
+> 
+> And unless mortgages and loans are hacked into and cleared, it's all politics, not freedom fighters. [Source](https://x.com/i/status/2127649058189959506)
+
+**Doubt about the AI attack claim**
+
+> The AI label is the least substantiated part of this story, Ottawa said the activity 'appears' to involve AI-enabled tools, without naming the tools or publishing the forensic evidence, and the extent of the breach is still unknown;
+> 
+> The [Source](https://x.com/i/status/2127807981677113479)
+
+> Three incidents in 39 days deserve attention, but the pattern should be investigated with indicators and timelines rather than assumptions. AI-assisted attacks raise the cost of slow patching, so resilience now requires faster detection, [Source](https://x.com/i/status/2127658233095746020)
+
+> Every breach is "AI-enabled" now, and not one statement says what the evidence is. It's the new "sophisticated attack": a phrase that makes the victim sound unlucky rather than unprepared. Weeks of unauthorised activity is the bit worth [Source](https://x.com/i/status/2127690009335464352)
+
+**Detection time and government readiness**
+
+> Most likely lax process and the fact the govts everywhere are 10 years behind on tech for "stability" and "maturity" - which also means keeping known vulns around without available fixes. This is gonna get more common. [Source](https://x.com/i/status/2128080995786072276)
+
+> Federal cloud breaches usually show up in identity logs before anyone notices data moving. I hunt token theft and unusual API calls first in cases like this. Has the initial access vector been confirmed yet? [Source](https://x.com/i/status/2126344769177895191)
+
+> But they want to bring Digital ID in - storing all our information - with no guarantees of protecting the data. Unauthorized access for WEEKS gone undetected… unacceptable. [Source](https://x.com/i/status/2127755330461253674)
+
+**Sensitive military and export systems**
+
+> Another reported breach hitting a critical DoD cloud platform. Cloud One underpins military operations, logistics, and personnel systems—access via an unidentified vulnerability discovered mid-upgrade is not a minor incident.
+> 
+> When the [Source](https://x.com/i/status/2126337600709435616)
+
+> 3 in 39 days is the part that should worry everyone. EU, UK, Canada, nobody has linked them, but the pattern is the same, AI lets attackers find weak spots faster than defenders can patch them. Canada confirming the export permit system [Source](https://x.com/i/status/2127645932150038646)
+
+> Important context: NEXCOL is the system Canadian companies use to apply for export permits on controlled military and dual-use goods. A breach there can reveal who is exporting what, and to whom. GAC says the system was restored Nov 28 and [Source](https://x.com/i/status/2127662614431801771)
+
+**Other languages**
+
+> Điểm đáng lo nhất là hoạt động trái phép kéo dài nhiều tuần mới bị phát hiện. Với hệ thống nhạy cảm như cấp phép xuất khẩu quân sự, chỉ một lỗ hổng truy cập cũng đủ để kẻ tấn công âm thầm thu thập dữ liệu. Vì vậy giám sát liên tục và rà [Source](https://x.com/i/status/2127662606999757117)
+
+> me de um breve resumo disso : [Source](https://x.com/i/status/2126352712941891712)
+
+> Best N.Korean hacker + AI = Hacker on Steroid [Source](https://x.com/i/status/2127629219559841851)
+
+**Key sources**
+
+- [InTheAssembly](https://x.com/InTheAssembly/status/2127620778900254792)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127657824662761701)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2126332698624917931)
+
+### 3. Attackers use AI agents such as ARTEX and CyberStrikeAI to speed up intrusions
+
+**Why it matters:** Vendors and governments report AI agents that break into networks in minutes instead of days.
+
+Microsoft links an ISP intrusion to an AI-native testing platform. The intrusion queries subscriber records about seven minutes after the first command. Microsoft also says that ARTEX operators reach privileged access in under three hours. Switzerland confirms that AI agents help attackers breach two critical infrastructure operators. Unit 42 tracks over ten campaigns with AI agents in web shells, and College Board and Perplexity report AI-driven attacks.
+
+AI agents shorten the time between first access and data theft. Defenders have less time to detect and respond.
+
+**Risk:** High. AI agents find and use weak points in exposed systems faster than many teams can respond. Microsoft, Unit 42 and Switzerland report real intrusions that use AI agents. [x2127899681858478393](https://x.com/MsftSecIntel/status/2127899681858478393), [x2126443457895965162](https://x.com/Unit42_Intel/status/2126443457895965162), [x2126195719325499560](https://x.com/TheHackersNews/status/2126195719325499560)
+
+**Recommended actions**
+
+- Search internet-facing servers for web shells and scripts with reasoning comments, because Unit 42 reports these artifacts. Priority: now. Audience: Security operations teams (general step). [x2126443457895965162](https://x.com/Unit42_Intel/status/2126443457895965162)
+- Rotate secrets that React applications expose, because React2Keys steals credentials through React2Shell exploitation. Priority: this week. Audience: Web and cloud teams (general step). [x2127382186567324014](https://x.com/BleepinComputer/status/2127382186567324014), [x2127740495376130446](https://x.com/SecurityWeek/status/2127740495376130446)
+- Alert on bursts of requests and fast privilege changes, because AI agents act within minutes. Priority: this week. Audience: Security operations teams (general step). [x2128235058179801209](https://x.com/BleepinComputer/status/2128235058179801209), [x2127899681858478393](https://x.com/MsftSecIntel/status/2127899681858478393)
+- Check Mitel guidance for MiCollab, and limit internet access to it. Priority: this week. Audience: IT teams that run Mitel MiCollab (general step). [x2126171657756963161](https://x.com/SecurityWeek/status/2126171657756963161)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 15
+- X interactions: 3,111
+- YouTube views: 109,841
+- Zero Wire items: 0
+- Products: Internet-facing web servers, cloud credentials, ISP networks, React applications and Mitel MiCollab
+- Sectors: Telecom, critical infrastructure, education, technology and government
+- Regions: Global, with reports from Switzerland and the United States
+
+</GraphSpec>
+
+- Theme key: `aiattack`
+- Short name: AI attacks
+- Exploited in wild: `true`
+
+SecurityWeek reports exploitation of Mitel MiCollab zero-days and React2Shell. Our sources name no CVE for these attacks.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 89
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Signup and password reset flows (28; 31.5%): 27 neutral, 1 negative
+- Speed of AI-driven intrusions (20; 22.5%): 19 neutral, 1 negative
+- Agent success and old techniques (17; 19.1%): 16 neutral, 1 negative
+- Questions and reactions (17; 19.1%): 16 neutral, 1 negative
+- Other languages (7; 7.9%): 7 unclassified
+
+</GraphStack>
+
+**Signup and password reset flows**
+
+> Names and emails is the headline, but the attackers could also reset passwords, and that login sits in front of CSS Profile and IDOC, where families upload SSNs and tax returns. College Board hasn't said if any of that was viewed. Got a [Source](https://x.com/i/status/2126836859057914265)
+
+> AI tools found a hole in a signup page. Attackers will run these scans on your endpoints anyway, so run them first. For Spring apps: rate limit signup and password reset, return the same answer whether an account exists or not, and test [Source](https://x.com/i/status/2127239177440031158)
+
+> Entry point was a professional-account signup page. Nobody red-teams signup flows; an agent fuzzes them first. Blast radius: student password resets, CSS Profile offline into Dec 1 aid deadlines, a vendor holding tax documents hit in a [Source](https://x.com/i/status/2128293391234662470)
+
+**Speed of AI-driven intrusions**
+
+> Microsoft: an AI-assisted ISP intrusion queried subscriber records ~7 min after the first command and put PHP shells on 3 peer servers within 13.
+> 
+> No human out-triages that. Alert on any shell spawned by your web/PHP user, and move DB [Source](https://x.com/i/status/2128029860660691131)
+
+> 7 minutes from foothold to subscriber records. "We'll check the alerts in the morning" doesn't cut it anymore. For everyone else: when your ISP reports a breach, expect fake "account verification" calls and emails next.
+> 
+> 🛡️ [Source](https://x.com/i/status/2128108328387543260)
+
+> This is exactly why cybersecurity strategies need to evolve faster. AI-powered attacks can accelerate exploitation, adapt to defenses, and overwhelm traditional security operations.
+> 
+> Critical infrastructure operators must prioritize [Source](https://x.com/i/status/2126472699396423898)
+
+**Agent success and old techniques**
+
+> Switzerland just confirmed its first cyberattacks run by AI agents. Five cases, three aimed at critical infrastructure, two got in.
+> 
+> The attacking agent scanned, picked its own tools and adapted to defenses as it went.
+> 
+> However typical [Source](https://x.com/i/status/2126545138730283328)
+
+> Entry was default passwords and known flaws on internet-facing systems. Nothing new, just found first. NCSC's answer is a 24-hour patch window for critical fixes. Most orgs can't hit that. The lever that scales is less reachable surface, [Source](https://x.com/i/status/2127855506790465665)
+
+> Note Microsoft's caveat: AI assisted parts of it, full autonomy not proven. The techniques were old too: DB creds sitting in a PHP app, then web shells.
+> 
+> What changed is the clock. If your alert pages a human in 30 minutes, a 13-minute [Source](https://x.com/i/status/2128050247058481230)
+
+**Questions and reactions**
+
+> Well yeah if the adversary has, say, a whole list of plaintext creds and/or active session cookies to work their way through of course they’re getting in. 
+> 
+> Shut down the companies collecting and storing that kind of data that will only [Source](https://x.com/i/status/2128317373967114738)
+
+> If AI helped an attacker break into one of your storage servers, what could they walk away with?
+> 
+> On #Untrace Drive, each file is encrypted and split across six servers. Breach one and all you get is an unreadable fragment. [Source](https://x.com/i/status/2126556401535492375)
+
+> I keep stressing that defending against AI-assisted attacks demands a holistic approach. Agentic tools adapt in real time, so rapid patching, MFA and behavioral monitoring only work as one layered defense. In isolation, defenders lose. [Source](https://x.com/i/status/2126458045995655389)
+
+**Other languages**
+
+> Szwajcaria potwierdza, że agenci AI pomogli hakerom naruszyć dwóch operatorów krytycznej infrastruktury.
+> 
+> 4 z 5 potwierdzonych ataków wspomaganych przez AI zakończyły się sukcesem.
+> 
+> Agenci ci mogą wykorzystywać luki, uruchamiać równoległe [Source](https://x.com/i/status/2126763721917898931)
+
+> 3 سيرفرات تم اختراقها في 13 دقيقه، Microsoft تكشف تفاصيل هجوم بمساعدة الـ AI على مزوّد خدمة إنترنت ISP.
+> 
+> - المهاجم استغل تطبيق PHP على سيرفر Linux، وسحب بيانات الدخول لقاعدة البيانات من إعدادات التطبيق نفسه، ووصل لبيانات المشتركين خلال 7 [Source](https://x.com/i/status/2128483035196568043)
+
+> isviçre resmen söyledi: ai ajanlarıyla yapılan 5 saldırının 4'ü içeri girmiş, ikisi kritik altyapı. ajanların bulduğu şeyler yeni değil, varsayılan şifre ve yamasız eski açık. yani ai süper hacker olmadı, bizim tembelliğimizi daha hızlı [Source](https://x.com/i/status/2127080376807919737)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2126195719325499560)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128012192406790247)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128471906504642701)
+
+### 4. An AI-found attack on post-quantum math adds pressure to migrate
+
+**Why it matters:** Anthropic shows a theoretical attack on ML-KEM math, and the NSA urges a fast post-quantum migration.
+
+Anthropic publishes research from an unreleased Claude model on a quantum attack against the math behind ML-KEM and ML-DSA. Reviewers say that the attack is slower than existing attacks at current settings. Twenty-one cryptographers recommend that the migration continues. The NSA urges an immediate post-quantum migration for US national security systems. Eight large technology companies also urge a faster transition.
+
+Organizations need years to replace cryptography. Undisclosed AI findings add uncertainty about current algorithms.
+
+**Risk:** Medium. No practical attack exists today, but undisclosed findings and the NSA warning increase migration pressure. Sources call the Anthropic attack theoretical. The affected algorithms in the private disclosures stay undisclosed. [x2127591560510623791](https://x.com/TheHackersNews/status/2127591560510623791), [x2128385681928212705](https://x.com/TheHackersNews/status/2128385681928212705), [x2128473286439006596](https://x.com/TheHackersNews/status/2128473286439006596)
+
+**Recommended actions**
+
+- Make an inventory of cryptography, and start with firmware, embedded and OT systems that use hard-coded algorithms. Priority: this week. Audience: Security architects. [x2127560866593673409](https://x.com/Fortinet/status/2127560866593673409)
+- Continue the post-quantum migration plan, because 21 cryptographers recommend it. Priority: monitor. Audience: Security architects. [x2127732370216489299](https://x.com/TheHackersNews/status/2127732370216489299)
+- Treat claims that AI breaks RSA-2048 as unconfirmed until a primary source confirms them. Priority: monitor. Audience: Security leaders (general step). [yttBnrv8sVezc](https://www.youtube.com/watch?v=tBnrv8sVezc)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 14
+- X interactions: 2,737
+- YouTube views: 213,463
+- Zero Wire items: 0
+- Products: Systems that use RSA, ECC, ML-KEM or ML-DSA cryptography
+- Sectors: All sectors, with a focus on national security systems
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `pqc`
+- Short name: Post-quantum
+- Exploited in wild: `null`
+
+Sources call the Anthropic attack theoretical. No source reports a practical attack.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 63
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions and reactions (29; 46.0%): 29 neutral
+- Hype versus real risk (13; 20.6%): 13 neutral
+- Start the migration with an inventory (9; 14.3%): 9 neutral
+- Other languages (6; 9.5%): 6 unclassified
+- Undisclosed findings and trust (6; 9.5%): 6 neutral
+
+</GraphStack>
+
+**Questions and reactions**
+
+> So, this is honestly a little worrying because NIST SP 800-140C held AES-256, RSA-2048/4096, and SHA-256/512 as the gold standard for &#42;most&#42; information systems.
+> 
+> Note that legacy systems may not be able to utilize the full strength [Source](https://x.com/i/status/2128476358799982710)
+
+> The headline says "finds attack" but the important part is what it implies about how these standards get reviewed.ML-KEM and ML-DSA were selected through a multi-year public cryptanalysis process. If an unpublished internal model can [Source](https://x.com/i/status/2127729344244260964)
+
+> plot twist: 3 of the 4 papers raise confidence in unstructured lattices. thats FrodoKEM, which germanys BSI has recommended since 2020 as the "conservative" option. the boring germans look kinda smart today 🇩🇪🙃 and since most PQC rollouts [Source](https://x.com/i/status/2127820242009120937)
+
+**Hype versus real risk**
+
+> Nothing here resolves the engineering problems of qubits
+> Millikelvin refrigeration/cooling power
+> Josephson junction fabrication uniformity
+> Microwave control and readout at scale.
+> Quantum decoherence and electromagnetic [Source](https://x.com/i/status/2128484060066415022)
+
+> Confirmed. Unreleased Claude models found a theoretical quantum algorithm targeting structured lattice math behind NIST ML-KEM and ML-DSA. It's asymptotically faster for huge key sizes but galactic-cost (&amp;gt;2^1000 ops) on real [Source](https://x.com/i/status/2128295045866438671)
+
+> The word BREAKING does a lot of work here. The linked article says the attack is far from practical, and there is no threat today. For clinics, that gap between headline and detail is the problem. Patients read the alarm, not the caveat, [Source](https://x.com/i/status/2127773527197569157)
+
+**Start the migration with an inventory**
+
+> Dear Anons,
+> 
+> The NSA has now publicly urged an immediate transition to post-quantum cryptography (PQC) to protect U.S. national security systems. 
+> 
+> This is not a fringe story and not just a generic cybersecurity update — it is part of a [Source](https://x.com/i/status/2128456039892758937)
+
+> NSA says significant threat. The joint NSA, CISA and ONCD statement says no immediate, widespread threat. Neither names the algorithms.
+> 
+> Same action either way. Inventory your public-key cryptography, firmware signatures included, and get [Source](https://x.com/i/status/2128520899850870922)
+
+> No algorithms named yet, so the useful move is inventory: know where you use RSA and ECC today. You can't migrate what you can't find.
+> 
+> For everyone else: keep devices updated. That's how the fixes reach you.
+> 
+> 🛡️ CyberOpsVeteran-Stay [Source](https://x.com/i/status/2128459609346048343)
+
+**Other languages**
+
+> Literalmente hace dos dias converse de este tema con un supuesto entendido, divulgador en Europa y me comentaba que para llegar a este punto demorariamos años, bueno nada eso. Que tengan buen dia. [Source](https://x.com/i/status/2128492387068461110)
+
+> NEWS open AI🏵️ 2026/12/03
+> 英語版 [Source](https://x.com/i/status/2128477030274805921)
+
+> Completa loucura [Source](https://x.com/i/status/2128468765906174166)
+
+**Undisclosed findings and trust**
+
+> Eight companies that fight over everything suddenly agreeing on one thing makes me more nervous than the statement itself... and nobody will say which algorithms are affected. I get why. You don't publish the map before people move out of [Source](https://x.com/i/status/2128480297586942353)
+
+> NSA wants national security systems on post-quantum encryption now.
+> 
+> AI labs disclosed math breakthroughs that affect some current crypto.
+> 
+> Apple, Google, Microsoft and OpenAI back it.
+> 
+> Not an immediate threat. But data stolen today can be [Source](https://x.com/i/status/2128495502878543959)
+
+> Which algorithms are affected is the right question, but not the only one. If AI can find holes in cryptography, it can find holes in configs, identity systems and the AI tools defending them. The perimeter was never the whole answer. Now [Source](https://x.com/i/status/2128512504586453003)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128385681928212705)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127591560510623791)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128473286439006596)
+
+### 5. Attackers exploit Cacti, WP Rocket, Drupal, TYPO3 and HFS flaws
+
+**Why it matters:** Attackers exploit web application flaws within days of disclosure, and public exploits exist for more.
+
+Attackers mass-exploit WP Rocket flaw CVE-2026-125812, which allows remote code execution without a login. Previdian records 1,841 exploitation attempts against the Cacti 4HTTP2ROOT zero-day. CISA flags exploited flaws in Rejetto HFS and TYPO3, and Drupal warns of an exploited takeover flaw. Joomla, Django and vBulletin also release security fixes. vBulletin2Shell has a public exploit.
+
+These web applications often face the internet. Attackers reach them without credentials.
+
+**Risk:** Critical. Attackers can run code on unpatched internet-facing web servers without a login. The Hacker News, BleepingComputer and SecurityWeek report active exploitation. CISA flags HFS and TYPO3 flaws. [x2127650231559074022](https://x.com/TheHackersNews/status/2127650231559074022), [x2127720605885907183](https://x.com/TheHackersNews/status/2127720605885907183), [x2127631758988599729](https://x.com/TheHackersNews/status/2127631758988599729)
+
+**Recommended actions**
+
+- Update WP Rocket to 3.24.2 or later, then check WordPress sites for planted files. Priority: now. Audience: WordPress administrators. [x2127884175814328781](https://x.com/DarkWebInformer/status/2127884175814328781), [ytszWfqkROvVM](https://www.youtube.com/watch?v=szWfqkROvVM)
+- Apply the merged Cacti patches for 4HTTP2ROOT now, because version 1.2.32 is still pending. Priority: now. Audience: Network monitoring teams. [x2126956016810229805](https://x.com/TheHackersNews/status/2126956016810229805)
+- Patch Rejetto HFS, TYPO3 and Drupal now, because sources report exploitation of all three. Priority: now. Audience: Web administrators. [x2127631758988599729](https://x.com/TheHackersNews/status/2127631758988599729), [x2127751887961141527](https://x.com/BleepinComputer/status/2127751887961141527), [x2126257776816947687](https://x.com/BleepinComputer/status/2126257776816947687)
+- Update Joomla to 6.2.2 or 5.4.12, and patch Django and vBulletin for CVE-2026-124827 and CVE-2026-137330. Priority: this week. Audience: Web administrators. [x2127810478252704050](https://x.com/TheHackersNews/status/2127810478252704050), [x2128463191164297583](https://x.com/SecurityWeek/status/2128463191164297583), [x2128422896511135833](https://x.com/TheHackersNews/status/2128422896511135833)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 13
+- X interactions: 3,009
+- YouTube views: 110
+- Zero Wire items: 0
+- Products: WP Rocket before 3.24.2, Cacti 1.2.31, Rejetto HFS, TYPO3, Drupal, Joomla, Django and vBulletin
+- Sectors: Website operators, hosting providers and network monitoring teams
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `exploited`
+- Short name: Exploited
+- Exploited in wild: `true`
+
+The Hacker News reports Cacti exploitation attempts. CISA flags HFS and TYPO3 flaws as exploited, and BleepingComputer reports Drupal attacks.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-124827 | null | The Hacker News and SecurityWeek report the flaw and a patch. No retrieved source reports exploitation. | [x2128120317352563071](https://x.com/TheHackersNews/status/2128120317352563071), [ytT5nTXbxOFm4](https://www.youtube.com/watch?v=T5nTXbxOFm4) |
+| CVE-2026-125812 | true | The Hacker News reports mass exploitation of the WP Rocket flaw. Netlas and BleepingComputer also report exploitation. | [x2127344937062846701](https://x.com/cyber_advising/status/2127344937062846701), [x2127295495563559044](https://x.com/fofabot/status/2127295495563559044), [x2127884175814328781](https://x.com/DarkWebInformer/status/2127884175814328781), [ytBh8JpOHDiQs](https://www.youtube.com/watch?v=Bh8JpOHDiQs), [yt7EtsnJL9YUo](https://www.youtube.com/watch?v=7EtsnJL9YUo) |
+| CVE-2026-137330 | null | The Hacker News reports a public exploit. No retrieved source reports exploitation in the wild. | [x2128422896511135833](https://x.com/TheHackersNews/status/2128422896511135833) |
+
+- Comments analysed: 85
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Cacti patches and mitigations (35; 41.2%): 29 neutral, 6 negative
+- Django fix history and exposure (18; 21.2%): 18 neutral
+- Questions and reactions (17; 20.0%): 16 neutral, 1 negative
+- Other languages (15; 17.6%): 15 unclassified
+
+</GraphStack>
+
+**Cacti patches and mitigations**
+
+> Note there's still no tagged release: the fix is a commit merged into the 1.2.31 branch (GHSA-5x85-g4vc-gq53, no CVE yet), with 1.2.32 pending. Until then, disable the Guest account; the 4-request chain needs it. Cacti holds SNMP creds, so [Source](https://x.com/i/status/2127169523778535859)
+
+> checked 1.2.31's source: guest user is "No User" by default, so this only bites if someone turned it on
+> 
+> check: settings &amp;gt; authentication &amp;gt; guest user, or in the db: select value from settings where name='guest&#95;user' (0 = off)
+> 
+> if it [Source](https://x.com/i/status/2126212699222909182)
+
+> Precondition is guest access, so first step: set Guest User under Authentication to No User, most setups dont need it. If it was on and the box is reachable, check poller&#95;item for odd arg1 entrys, thats where the PoC parks its command. [Source](https://x.com/i/status/2126240592665395362)
+
+**Django fix history and exposure**
+
+> Django patched the same hole three times, and it still wasn't dead.
+> 
+> CVE-2026-124827, Django4Shell: a GeoDjango RasterField flaw that lets an attacker write files to a path they choose, on its way to remote code execution. CVSS 9.0. [Source](https://x.com/i/status/2128366964091605426)
+
+> This should be the headline imo:
+> 
+> “ CVE-2026-15307 is a high-severity flaw in GeoDjango's ("django.contrib.gis") spatial lookup raster parsing mechanism that enables server-side file writes, potentially resulting in remote code [Source](https://x.com/i/status/2128234382640979972)
+
+> Django rates this high, not critical, and the main precondition is staff-level access to an exposed GeoDjango RasterField, not anonymous RCE
+> 
+> File write is verified, RCE depends on the GDAL driver, a writable path and a later process [Source](https://x.com/i/status/2128230811501535329)
+
+**Questions and reactions**
+
+> The bigger concern with #4HTTP2ROOT isn’t just unauthenticated RCE. It’s the potential for lateral movement, credential exposure and monitoring disruption.
+> 
+> When the infrastructure monitoring platform becomes the attack vector, who is [Source](https://x.com/i/status/2127009465748635753)
+
+> ek0ms savi0r founder of church of malware found this 0day she named it 4http2shell and decided to drop on thanksgiving because she’s so thankful for all the greedy billion dollar corporations and their faulty cybersec programs lolz. [Source](https://x.com/i/status/2126372631675093323)
+
+> third time fixing the same bug usually means they patched the input, not the sink. if geo form fields can reach a file write at all that's the thing to kill. anyone diffed the two earlier patches yet? [Source](https://x.com/i/status/2128349239298122108)
+
+**Other languages**
+
+> تحديث Cacti: الـ patch لثغرة 4HTTP2ROOT (RCE من غير login) اتعمله merge في كل الـ branches، و 1.2.32 لسه منزلش. متستناش الـ release: طبّق الـ commit بتاع الـ branch بتاعك دلوقتي، وبعدها افحص جدول settings&#95;user: أي قيمة مش رقم في إعداد رقمي [Source](https://x.com/i/status/2126971776140001373)
+
+> cacti 1.2.31'de giriş bile istemeyen rce varmış, 4 http isteği yetiyormuş. yama geldi, poc da herkese dağılmıştı zaten. izleme aracını kimsenin izlememesi klasikten öte artık. [Source](https://x.com/i/status/2127011567963176977)
+
+> لحد ما يطلع patch: عطّل حساب guest في Cacti وقيّد الوصول للواجهة بـ IP allowlist أو VPN. وراجع جدول الـ poller وشوف لو في أي command غريب مخزّن فيه، لأن الاستغلال بيعدّل صف هناك وبعدين بيتنفذ. [Source](https://x.com/i/status/2126377947221377358)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128120317352563071)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2126192232386752857)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2126956016810229805)
+
+### 6. Linux kernel flaws allow root through USB and NFS and a firewall bypass over IPv6
+
+**Why it matters:** Three Linux kernel flaws give attackers root or bypass the built-in firewall.
+
+USB2Shell, CVE-2026-98232, lets a malicious USB device get root on an unpatched Linux machine with a locked screen. CVE-2026-139281 lets remote attackers bypass firewall rules with crafted IPv6 packets, and Debian stable remains unpatched. NFS2ROOT lets an attacker take control of an unpatched NFS server without a password.
+
+Linux runs servers, kiosks and payment terminals. Some of these devices have public USB ports or exposed NFS services.
+
+**Risk:** High. An attacker with a USB port or network access can get root or reach protected internal services. Sources describe critical flaws with no login. No source reports exploitation in the wild. [x2127672234202599662](https://x.com/TheHackersNews/status/2127672234202599662), [x2128556910370771006](https://x.com/TheHackersNews/status/2128556910370771006), [x2126639239232131549](https://x.com/The_Cyber_News/status/2126639239232131549)
+
+**Recommended actions**
+
+- Install kernel updates that fix USB2Shell and NFS2ROOT. Priority: this week. Audience: Linux administrators (general step). [x2127672234202599662](https://x.com/TheHackersNews/status/2127672234202599662), [x2126226336322584940](https://x.com/BleepinComputer/status/2126226336322584940)
+- Limit physical access to USB ports on kiosks, payment terminals and EV chargers. Priority: this week. Audience: Device owners (general step). [x2127792432117113013](https://x.com/TheHackersNews/status/2127792432117113013)
+- Watch for a Debian stable kernel fix for CVE-2026-139281, and filter inbound IPv6 at network firewalls until it arrives. Priority: monitor. Audience: Linux administrators (general step). [x2128556910370771006](https://x.com/TheHackersNews/status/2128556910370771006)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 11
+- X interactions: 3,000
+- YouTube views: 1,213
+- Zero Wire items: 0
+- Products: Linux kernel, Debian stable, NFS servers and devices with public USB ports
+- Sectors: Server operators, retail, transport and EV charging
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `linuxk`
+- Short name: Linux kernel
+- Exploited in wild: `null`
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-139281 | null | The Hacker News reports that Debian stable remains unpatched. No retrieved source reports exploitation. | [x2128258562014998635](https://x.com/taltalon/status/2128258562014998635), [x2128556910370771006](https://x.com/TheHackersNews/status/2128556910370771006) |
+| CVE-2026-98232 | null | The Hacker News says that no target has been shown compromised. No retrieved source reports exploitation. | [x2127672234202599662](https://x.com/TheHackersNews/status/2127672234202599662), [x2127671671175999781](https://x.com/TheHackersNews/status/2127671671175999781), [ytKS6bdDi0W&#95;A](https://www.youtube.com/watch?v=KS6bdDi0W_A), [ytdIa55nFchog](https://www.youtube.com/watch?v=dIa55nFchog), [yt7P1VE8PaRJI](https://www.youtube.com/watch?v=7P1VE8PaRJI), [ytN-BFUgTDoHk](https://www.youtube.com/watch?v=N-BFUgTDoHk), [yt7fyPMRzsSP8](https://www.youtube.com/watch?v=7fyPMRzsSP8) |
+| CVE-2026-99362 | null | Only one YouTube title names this CVE. No retrieved source reports exploitation. | [ytvD9004Xf-MU](https://www.youtube.com/watch?v=vD9004Xf-MU) |
+
+- Comments analysed: 35
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions and reactions (13; 37.1%): 1 negative, 12 neutral
+- Physical access and USB risk (10; 28.6%): 9 neutral, 1 negative
+- Other languages (7; 20.0%): 7 unclassified
+- NFS and network exposure (5; 14.3%): 5 neutral
+
+</GraphStack>
+
+**Questions and reactions**
+
+> CVE-2026-98232 is rated CVSS 5.4 (medium) by OSV, isn't in CISA KEV, has a 0.2% EPSS score, and kernel fixes are available: [Source](https://x.com/i/status/2127831160084455433)
+
+> It's insane how many vulnerabilities keep surfacing. How many more are out there, just waiting to be exploited? [Source](https://x.com/i/status/2127659904328732704)
+
+> the fix landed in 6.12.117 and 6.18.61, so uname -r against those two is the quick check on LTS boxes [Source](https://x.com/i/status/2126656577830875502)
+
+**Physical access and USB risk**
+
+> And yes this is not just "why don't you just use a Rubber Ducky (USB)".
+> 
+> A "Rubber Ducky" can do keystrokes but it cannot get past a login screen from just being plugged in. USB2Shell can bypass the login entirely and get a shell. The PoC [Source](https://x.com/i/status/2128539918008041908)
+
+> KASLR bypass is cheap here because scsi&#95;mode&#95;select() sends up to 64 bytes from past the stack buffer back to the target, so the leak lands on the attacking device itself. The same Cynthion that sent the short MODE SENSE header gets the [Source](https://x.com/i/status/2127782378030407957)
+
+> Key detail: the fix landed in the kernel in September, so only unpatched machines are exposed. The bug is the kernel trusting the length a USB disk reports about itself during the automatic scan. For school labs and kiosks, USBGuard or [Source](https://x.com/i/status/2127804958737117479)
+
+**Other languages**
+
+> Es grave (CVSS 8.4 de Red Hat): un USB malicioso da root sin login, sin montar ni clics, incluso con pantalla bloqueada. Requiere acceso físico a un puerto USB y kernel 6.5+ sin parche.
+> 
+> En escenarios reales el alcance es limitado: no es [Source](https://x.com/i/status/2127882991347138661)
+
+> Как много подобного дерьма в закрытом коде windows и macos, остаётся только гадать.
+> Ни сообществоя ни сторонние разработчики, ни ИИ агенты не могут изучить то, к чему у них нет доступа кроме как реверс-инженерингом и поиском дыр не через [Source](https://x.com/i/status/2127762852169609627)
+
+> Якщо зпалити всі порти на компі то всі проблеми зникнуть  :) [Source](https://x.com/i/status/2128174079857602619)
+
+**NFS and network exposure**
+
+> This is exactly why vulnerability management matters.
+> 
+> An exposed service, an unpatched kernel, and a privilege escalation vulnerability can turn a seemingly secure server into a serious attack surface.
+> 
+> Visibility, patching, and [Source](https://x.com/i/status/2126641422954602793)
+
+> fixed in 6.1.193, 6.6.163, 6.12.117, 6.18.61 and 7.3.2. until you can reboot, vers4.1=n and vers4.2=n in /etc/nfs.conf plus an nfs-server restart closes it, since the bug is in the 4.1+ session code [Source](https://x.com/i/status/2126651660713832745)
+
+> Spent some time digging into NFS2ROOT, a reported Linux kernel vulnerability affecting the NFS server
+> 
+> A few things i found interesting while looking into it: [Source](https://x.com/i/status/2126742688657760760)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127672234202599662)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128556910370771006)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127671671175999781)
+
+### 7. Android malware and an iPhone web exploit target phone users
+
+**Why it matters:** Attackers use active Android malware and a website exploit against older iPhones.
+
+WhatsApp detects malware that infects vulnerable iPhones through a website, and it forces affected users to update iOS. TZRat Android malware streams screens, steals lock-screen PINs and is active in the wild. Godfather Tech targets 182 banks and uses AI to pick rich victims. Google fixes a zero-click Android video decoder flaw in Android 17 QPR2. GreedyRat hijacks Android TV boxes.
+
+Phones hold messages, bank apps and one-time passwords. One infected phone can expose all of them.
+
+**Risk:** High. Attackers take over phones through websites and malicious apps, then steal messages and bank codes. WhatsApp reports detected iPhone malware. The Hacker News reports that TZRat is active in the wild. [x2128087395744530584](https://x.com/CyberInsidercom/status/2128087395744530584), [x2128058426270027794](https://x.com/TheHackersNews/status/2128058426270027794), [x2127324782039548064](https://x.com/TheHackersNews/status/2127324782039548064)
+
+**Recommended actions**
+
+- Update older iPhones to a supported iOS version. Priority: now. Audience: All iPhone users. [x2128306222864740428](https://x.com/SecurityWeek/status/2128306222864740428), [x2127807737094635828](https://x.com/TheHackersNews/status/2127807737094635828)
+- Install the latest Android security update on supported devices. Priority: this week. Audience: Android users and mobile teams (general step). [x2128150565691760894](https://x.com/TheHackersNews/status/2128150565691760894)
+- Review apps that use Accessibility Services or Wireless Debugging, because TZRat abuses both. Priority: this week. Audience: Mobile security teams (general step). [x2128058426270027794](https://x.com/TheHackersNews/status/2128058426270027794)
+- Remove unknown Android TV boxes from corporate networks. Priority: monitor. Audience: IT teams (general step). [x2127442461090054476](https://x.com/TheHackersNews/status/2127442461090054476)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 10
+- X interactions: 1,805
+- YouTube views: 25,036
+- Zero Wire items: 0
+- Products: Older iOS versions, Android phones, Android TV boxes, WhatsApp and Telegram
+- Sectors: Consumers, banks and crypto platforms
+- Regions: Global, with 182 banks in 56 countries and territories for Godfather Tech
+
+</GraphSpec>
+
+- Theme key: `mobile`
+- Short name: Mobile
+- Exploited in wild: `true`
+
+The Hacker News reports that TZRat is active in the wild. CyberInsider reports that WhatsApp detects iPhone malware.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 90
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Banking malware and SMS codes (28; 31.1%): 27 neutral, 1 negative
+- Questions and reactions (20; 22.2%): 18 neutral, 2 negative
+- Accessibility and debugging permissions (19; 21.1%): 17 neutral, 2 negative
+- Update older iPhones and Android (13; 14.4%): 13 neutral
+- Other languages (10; 11.1%): 10 unclassified
+
+</GraphStack>
+
+**Banking malware and SMS codes**
+
+> Godfather-family trojans typically abuse Android Accessibility + SMS permissions.
+> 
+> Mitigations:
+> • Official app store only
+> • Deny Accessibility to non-assistive apps
+> • Swap SMS OTP for app-based MFA or passkeys
+> 
+> Exam tip (Security+/CEH): [Source](https://x.com/i/status/2127372602691727704)
+
+> Godfather Tech deploys via sideloaded APKs from lure pages themed as adult/dating/streaming/gambling apps or fakes of Chrome/Google Play. Pages instruct users to ignore warnings and install in airplane mode. 
+> 
+> Operators use a builder for [Source](https://x.com/i/status/2127400710492860796)
+
+> You report Android malware now uses AI to pick the richest victims, hitting 182 banks in 56 countries and stealing one-time codes. AI targeting means the attack aims where the money is. The next layer is the phone itself: what stops a [Source](https://x.com/i/status/2127383715554988501)
+
+**Questions and reactions**
+
+> For families, the worry is often how apps like this get onto a phone: a call or text talking someone into installing an app from a link. Worth telling Mum or Dad to only install apps from the Google Play Store, and never because a stranger [Source](https://x.com/i/status/2128234682567553411)
+
+> the victim is entirely unaware. The forensic and legal consequence is an immediate attribution crisis. When a mobile device is compromised at this level, its internal audit trail is fundamentally [Source](https://x.com/i/status/2128205043732246532)
+
+> Imagine, even malware has an AI assistant now. Its job: read your texts and decide if you’re worth robbing. [Source](https://x.com/i/status/2127687693446373799)
+
+**Accessibility and debugging permissions**
+
+> Everything hangs on one Accessibility grant. With it, TZRat walks through Settings on its own, turns on Wireless Debugging, reads the pairing code off the screen and pairs ADB to itself. On company phones, block Developer options via MDM [Source](https://x.com/i/status/2128089060279538133)
+
+> Android Security Bulletins come at least 1 month after all of the AOSP patches are available to OEMs. We're the only ones shipping all of those patches early; not even Google does. We also ship hundreds of important Linux kernel security [Source](https://x.com/i/status/2128226839218848248)
+
+> The live-screen and PIN theft capabilities of TZRat shift the threat from data exfiltration to real-time account takeover. By abusing Android's Accessibility Services and Wireless Debugging, attackers can bypass multi-factor authentication [Source](https://x.com/i/status/2128204932168004045)
+
+**Update older iPhones and Android**
+
+> Check the patch date, not the Android version. Covered at 2026-12-01 or later. The remote no-click bugs are High: CVE-2026-59024 (MPEG-2 decoder) and CVE-2026-59039 (IMS). The Critical one is local privilege escalation, CVE-2026-45530. [Source](https://x.com/i/status/2128428015113642381)
+
+> None is perfectly safe—timely patches and careful use matter more than the brand. For phones, iOS or GrapheneOS on a Pixel currently lead in hardening and update consistency. Desktop options like Qubes OS or a locked-down Linux distro [Source](https://x.com/i/status/2128441478007394573)
+
+> Per Google's Android 17 QPR2 release notes, the decoder RCE (CVE-2026-59024) is rated High; the one Critical is an EoP, CVE-2026-45530. No reports of active exploitation. Fixed at security patch level 2026-12-01 or later, so check Settings [Source](https://x.com/i/status/2128153727328792604)
+
+**Other languages**
+
+> 🚨 TZRat, nuevo malware para Android: ve tu pantalla en directo, roba tu PIN y desbloquea el móvil a distancia. Ya circula.
+> 
+> Abusa de Accesibilidad y la depuración inalámbrica: no instales APKs raras y revisa qué apps tienen Accesibilidad 🔐 [Source](https://x.com/i/status/2128404955572605002)
+
+> Zero-click bugs keep appearing in media decoders because parsing untrusted files in native code is hard. Install the monthly Android patch fast, and disable auto-download of media in messaging apps so a malicious file is never parsed [Source](https://x.com/i/status/2128380198299300133)
+
+> Si no te han robado los datos ni secuestrado ningún dispositivo es que eres un tieso. [Source](https://x.com/i/status/2127447375677366276)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127324782039548064)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128058426270027794)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128150565691760894)
+
+### 8. AI models find an 18-year-old UEFI flaw that bypasses Secure Boot
+
+**Why it matters:** A critical UEFI flaw runs code before the operating system and bypasses Secure Boot.
+
+Google Gemini and Anthropic Claude independently find an 18-year-old UEFI flaw with a CVSS score of 9.5. The flaw lets attackers run code before the operating system loads and bypass Secure Boot. Sources track it as CVE-2026-97631 in the EDK II network boot code. Firmware patches are still rolling out.
+
+Firmware malware survives operating system reinstalls. Patches depend on each hardware vendor.
+
+**Risk:** High. Attackers can hide code below the operating system, where many security tools do not see it. Sources rate the flaw 9.5. No source reports exploitation in the wild. [x2127803043907567657](https://x.com/TheHackersNews/status/2127803043907567657), [x2128158043879919637](https://x.com/thecybersecguru/status/2128158043879919637), [x2128068110884159863](https://x.com/elhackernet/status/2128068110884159863)
+
+**Recommended actions**
+
+- Check hardware vendor firmware updates for CVE-2026-97631, and apply them when they arrive. Priority: this week. Audience: Infrastructure teams (general step). [x2127803043907567657](https://x.com/TheHackersNews/status/2127803043907567657), [x2128158043879919637](https://x.com/thecybersecguru/status/2128158043879919637)
+- Turn off UEFI network boot on systems that do not need it. Priority: this week. Audience: Infrastructure teams (general step). [x2128068110884159863](https://x.com/elhackernet/status/2128068110884159863)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 8
+- X interactions: 847
+- YouTube views: 462
+- Zero Wire items: 0
+- Products: UEFI firmware based on EDK II network boot code
+- Sectors: Server, PC and data center operators
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `uefi`
+- Short name: UEFI
+- Exploited in wild: `null`
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-97631 | null | Sources report that firmware patches still roll out. No retrieved source reports exploitation. | [x2128158043879919637](https://x.com/thecybersecguru/status/2128158043879919637), [ytAZ4C5Yt0hqc](https://www.youtube.com/watch?v=AZ4C5Yt0hqc) |
+
+- Comments analysed: 34
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Scope of affected boards and network boot (13; 38.2%): 13 neutral
+- AI as a bug finder (6; 17.6%): 6 neutral
+- Slow vendor firmware patches (6; 17.6%): 6 neutral
+- Questions and reactions (5; 14.7%): 4 neutral, 1 negative
+- Other languages (4; 11.8%): 4 unclassified
+
+</GraphStack>
+
+**Scope of affected boards and network boot**
+
+> 1. Non-server/desktop boards can include the vulnerable EDK II PXE code (via AMI/Insyde/Phoenix), but the flaw is only reachable during an actual network PXE boot. Local-disk boots are unaffected. Most home/consumer systems never hit it; [Source](https://x.com/i/status/2127955594678047136)
+
+> Most server boards using EDK II UEFI firmware (the base for AMI, Insyde, Phoenix and thus nearly all major OEMs) with PXE network boot enabled are affected. This includes HPE ProLiant Gen10–Gen12, many Supermicro X11–X14/H11–H15 boards, [Source](https://x.com/i/status/2127878704126738593)
+
+> Useful detail: the code fix already exists, the slow part is vendor firmware reaching each server model. The attacker also needs the short window while the machine is PXE booting. If your fleet never boots from the network, turning PXE off [Source](https://x.com/i/status/2128135031050666383)
+
+**AI as a bug finder**
+
+> Gemini and Claude independently uncovered an 18-year-old critical UEFI flaw (CVSS 9.5).
+> 
+> AI is accelerating vulnerability discovery, but firmware patching still takes months.
+> 
+> The real challenge? Closing the gap between discovery and [Source](https://x.com/i/status/2128238314876817519)
+
+> AI finding a flaw that predates its own career is wild. Keep an eye out for firmware patches—Secure Boot can’t patch itself. If you’re trying Claude, Codex, ChatGPT and more, there’s also a way to save up to 90% on API costs in my pinned [Source](https://x.com/i/status/2127809777908486497)
+
+> 18 years in the code, and the package holding it has had no designated maintainer since mid-2023, so the review nobody owned ended up done independently by two ai labs and an unnamed silicon vendor 🪦 [Source](https://x.com/i/status/2127820829559795815)
+
+**Slow vendor firmware patches**
+
+> An 18-year-old firmware bug that can run before the OS starts is a reminder: a Windows update is not a BIOS update. If your PC vendor has a UEFI patch, install it, reboot, and confirm the new version stuck.
+> 
+> 🛡️ CyberOpsVeteran-Stay [Source](https://x.com/i/status/2127815846118531297)
+
+> Two different models independently found the same 18-year-old bug. If it's that findable now, assume someone less friendly already ran the same prompt. Meanwhile firmware patching still moves at the speed of "next maintenance window." [Source](https://x.com/i/status/2128129287752417280)
+
+> they were holding the advisory until jan 2027 and a public pull request spilled the fix in september. after that it's really just who can ship a signed bios first. [Source](https://x.com/i/status/2127960335533428864)
+
+**Questions and reactions**
+
+> Eighteen years before anybody found it. The spare key under the mat has a similar track record. [Source](https://x.com/i/status/2127827867069452733)
+
+> How much more of this can we actually take before we just capitulate?? [Source](https://x.com/i/status/2128190592374972654)
+
+> Hardware wallet guys sweating [Source](https://x.com/i/status/2127864044904394848)
+
+**Other languages**
+
+> ثغرة عمرها 18 سنة… لقاها ذكاء اصطناعي. 🐛
+> 
+> خطأ في فيرموير UEFI موجود من 2008، ودرجته 9.5 من 10 في الخطورة.🚨🤯
+> 
+> نموذج Claude البحثي لقاه، وكتب الإصلاح بنفسه. [Source](https://x.com/i/status/2128109929458458629)
+
+> GoogleとAnthropicのAIモデルがUEFIの18年物の不具合を発見
+> Secure Bootを回避できる脆弱性
+> EDK IIのネットワークブートコードに潜んでいた
+> 両社がそれぞれ独立して見つけた
+> OSが読み込まれる前に悪意のあるコードが実行できる
+> 脆弱性探しにAIが使われ始めた [Source](https://x.com/i/status/2128120732513370288)
+
+> เดี๋ยวนี่ ช่องโหว่ไหน ต่ำ 9.5 นี่ไม่ดูเลยนะ แค่ไล่ patch 9.7-9.9 คือทุกวันอะ [Source](https://x.com/i/status/2128074753114329283)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127803043907567657)
+- [elhackernet](https://x.com/elhackernet/status/2128068110884159863)
+- [Dinosn](https://x.com/Dinosn/status/2127811233474580956)
+
+### 9. Attackers reach pCloud Pass vaults and easyDNS AWS keys
+
+**Why it matters:** Attackers copy encrypted password vaults and exposed cloud keys from two service providers.
+
+Attackers can access user email addresses and encrypted vault copies at pCloud, per the company. The company says that master passwords stay safe, and it revokes all active sessions. The Hacker News calls pCloud Pass the third password manager attack this month. At easyDNS, attackers expose customer AWS access keys and reportedly use them.
+
+Stolen vaults let attackers try to guess master passwords offline. Exposed AWS keys give direct cloud access.
+
+**Risk:** High. Attackers can use exposed AWS keys now and can attack copied vaults offline. The Hacker News reports unauthorized use of easyDNS AWS keys. pCloud confirms access to encrypted vault copies. [x2127433535703400706](https://x.com/TheHackersNews/status/2127433535703400706), [x2127725647472824668](https://x.com/TheHackersNews/status/2127725647472824668), [x2128158931407032465](https://x.com/BleepinComputer/status/2128158931407032465)
+
+**Recommended actions**
+
+- Rotate AWS access keys that easyDNS holds, as the company urges. Priority: now. Audience: easyDNS customers. [x2127433535703400706](https://x.com/TheHackersNews/status/2127433535703400706)
+- Enable 2FA and change critical account passwords, as pCloud urges. Priority: now. Audience: pCloud Pass users. [x2127725647472824668](https://x.com/TheHackersNews/status/2127725647472824668)
+- Review AWS logs for activity from the exposed keys. Priority: this week. Audience: Cloud security teams (general step). [x2127433535703400706](https://x.com/TheHackersNews/status/2127433535703400706)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 7
+- X interactions: 1,120
+- YouTube views: 16,700
+- Zero Wire items: 0
+- Products: pCloud Pass, easyDNS accounts and customer AWS access keys
+- Sectors: Consumers, small businesses and cloud customers
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `pwmgr`
+- Short name: Passwords
+- Exploited in wild: `null`
+
+The Hacker News reports unauthorized use of exposed easyDNS AWS keys. Our sources name no exploited flaw.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 88
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Rotate exposed AWS keys now (49; 55.7%): 46 neutral, 3 negative
+- Vault safety and choice of manager (18; 20.5%): 18 neutral
+- Questions and reactions (11; 12.5%): 11 neutral
+- Other languages (5; 5.7%): 5 unclassified
+- Unsalted hashes and mailbox passwords (5; 5.7%): 4 neutral, 1 negative
+
+</GraphStack>
+
+**Rotate exposed AWS keys now**
+
+> Your cloud keys are only as safe as the vendor(s) you handed them to. 
+> 
+> easyDNS was storing customer AWS keys for an integration, and attackers managed to use some of them. 
+> 
+> Quick test: Are you able to list every third party you trusted [Source](https://x.com/i/status/2127470685664493581)
+
+> easyDNS: attackers got into its AWS account and used customers' stored AWS keys (BYOK for easyRoute53). easyMail hashes were unsalted SHA-256.
+> Used it? Revoke those keys, check CloudTrail from Nov 26.
+> Better: give vendors a scoped [Source](https://x.com/i/status/2127484662700515636)
+
+> Canadian domain name registrar easyDNS says attackers stole some customers' personal information and AWS keys after breaching its AWS account last week.
+> Founded in 1998, easyDNS also provides managed DNS (Domain Name System), email [Source](https://x.com/i/status/2127341277637193876)
+
+**Vault safety and choice of manager**
+
+> Not all password managers are created equal.
+> 
+> When choosing one, take into consideration the reputation and history of them.
+> 
+> I like to favor ones made and maintained by trusted cyber security companies, as their only purpose of existance [Source](https://x.com/i/status/2127126059388743807)
+
+> Third password manager this month. The pattern is interesting, attackers keep getting emails and triggering alerts even with 2FA.
+> 
+> Makes me wonder how many orgs are still treating “we use a password manager” as a control instead of [Source](https://x.com/i/status/2126989119465091269)
+
+> pCloud says vaults stay encrypted behind the Master Password and its cloud storage isn't affected. It's warning users about phishing that asks for the Master Password or recovery words by email, phone or chat. Still unclear how attackers [Source](https://x.com/i/status/2126717512385732720)
+
+**Questions and reactions**
+
+> Good reason to check who controls your office domain. Turn on two-factor at the registrar, make sure the login email isn't one person's personal inbox, and confirm registrar lock is on. Losing the domain means losing email and the website [Source](https://x.com/i/status/2127458528214319185)
+
+> the way in was an internal monitoring tool that could run commands on servers, which is where every "read-only" dashboard ends up once somebody needed to restart one service from it, just once [Source](https://x.com/i/status/2127352115576336892)
+
+> No organization is completely immune to SECURITY BREACHES.
+> 
+> But with sophisticated defensive security practices and infrastructure, chances can be reduced to the lowest barest minimum. [Source](https://x.com/i/status/2127737555449761998)
+
+**Other languages**
+
+> انتبهوا، لو عندكم مفاتيح AWS مرتبطة بـ easyDNS، غيّروها الحين بدون تأخير. الثغرة كشفت بيانات حساسة وكلمات مرور مشفرة بشكل ضعيف. لا تنتظروا، حدّثوا مفاتيحكم على طول وتأكدوا من سجلات الوصول غير المصرح بها في حساباتكم. [Source](https://x.com/i/status/2127441644324565300)
+
+> Vụ này nguy hiểm ở hai lớp: khóa AWS bị lộ đã bị dùng trái phép, còn hash mật khẩu email không muối thì rất dễ bị dò. Ai dùng easyDNS nên xoay khóa AWS, đổi mật khẩu email, bật 2FA và kiểm tra lại bản ghi DNS xem có thay đổi lạ không. [Source](https://x.com/i/status/2127663243804164602)
+
+> 비밀번호 관리자 pCloud Pass가 해킹당함
+> 이번 달만 세 번째임 ㅎㄷ
+> 
+> 보니까 일부 사용자 이메일이 털렸고, 2단계 인증 켜 둔 사람한테도 모르는 기기 로그인 알림이 갔다는 제보까지 나옴
+> pCloud는 금고 안 비밀번호는 암호화돼 있어서 안전하다는데, 금고를 가져갔는지는 아직 안 밝힘
+> 
+> 앞선 두 건은 [Source](https://x.com/i/status/2126609795029598694)
+
+**Unsalted hashes and mailbox passwords**
+
+> The easyDNS breach exposed unsalted SHA-256 password hashes. 
+> 
+> Unsalted hashes are highly susceptible to pre-computed rainbow table attacks.
+> 
+> Time to enforce MFA everywhere and migrate to salted, slow-hashing algorithms like Argon2 or [Source](https://x.com/i/status/2127437143496638924)
+
+> If you have easyMail, change that mailbox password now. The forced reset is for the control panel, not your mailbox.
+> 
+> The mailbox hashes were SHA256 with no salt (no random extra added to each password before scrambling), so weak passwords [Source](https://x.com/i/status/2127467744199090478)
+
+> The worst line in easyDNS's own notice: the 28,941 easyMail password hashes were SHA256 with no salt.
+> Unsalted means weak passwords crack fast.
+> If you had an easyMail box, change that password today. [Source](https://x.com/i/status/2127339106761941101)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2127433535703400706)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2126589140015985117)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2126397388151554320)
+
+### 10. Iran-linked attackers target water and energy controllers, and CODESYS fixes a critical flaw
+
+**Why it matters:** Attackers move from defacing utility screens to changing safety controls on exposed controllers.
+
+Unit 42 and Siemens ProductCERT analyze a group that attacks water and energy utilities. The group now manipulates safety controls on exposed programmable logic controllers. The Hacker News says that Iran-linked attackers add AI to their attacks. A critical CODESYS flaw with a CVSS score of 9.8 lets attackers take over controllers without a password. Half of the 26 affected products still wait for patches.
+
+Changes to safety controls can cause physical harm. Many controllers stay exposed to the internet.
+
+**Risk:** Critical. Attackers can change safety controls on exposed controllers and take over unpatched CODESYS devices. Unit 42 reports active manipulation of safety controls. The Hacker News reports that half of the CODESYS products have no patch yet. [x2128337685559361616](https://x.com/Unit42_Intel/status/2128337685559361616), [x2128366679076057593](https://x.com/TheHackersNews/status/2128366679076057593), [x2128546477282857008](https://x.com/TheHackersNews/status/2128546477282857008)
+
+**Recommended actions**
+
+- Remove programmable logic controllers and HMI systems from direct internet access. Priority: now. Audience: OT and utility teams (general step). [x2128337685559361616](https://x.com/Unit42_Intel/status/2128337685559361616)
+- Apply CODESYS patches where they exist, and limit network access to controller online services. Priority: now. Audience: OT teams (general step). [x2128546477282857008](https://x.com/TheHackersNews/status/2128546477282857008)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 5
+- X interactions: 566
+- YouTube views: 38
+- Zero Wire items: 0
+- Products: Programmable logic controllers, CODESYS runtime products and utility HMI systems
+- Sectors: Water and energy utilities and industrial operators
+- Regions: United States and United Kingdom
+
+</GraphSpec>
+
+- Theme key: `ics`
+- Short name: ICS
+- Exploited in wild: `true`
+
+Unit 42 reports that the group manipulates safety controls on exposed controllers. No source reports exploitation of the CODESYS flaw.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-127148 | null | Only one YouTube title names this CVE for the CODESYS flaw. No retrieved source reports exploitation of the flaw. | [ytHfFRwUhUz-o](https://www.youtube.com/watch?v=HfFRwUhUz-o) |
+
+- Comments analysed: 22
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions and other languages (11; 50.0%): 9 neutral, 2 unclassified
+- Exposed controllers and default passwords (8; 36.4%): 8 neutral
+- Iran-linked actors and escalation (3; 13.6%): 3 neutral
+
+</GraphStack>
+
+**Questions and other languages**
+
+> You absolutely need to have a plan for water and power for you and your family.
+> 
+> A generator is a great option for power but will require either gas or propane to be stored as well. It’s great for a shorter duration event but becomes [Source](https://x.com/i/status/2128551962438177194)
+
+> Per CODESYS advisory 2026-17, the 9.8 is CVE-2026-127148, an out-of-bounds write in CmpChannelMgr. Windows/RTE fix: 3.5.22.50. Linux and embedded runtimes wait for 4.24.0.0 this month, then for OEM firmware. Until then, allow online [Source](https://x.com/i/status/2128551347842613508)
+
+> is there a fix short of the firmware update, or is it pull the controller off the network until the vendor ships? [Source](https://x.com/i/status/2128549282022109654)
+
+**Exposed controllers and default passwords**
+
+> CISA's advisory on the 2023 attacks against water utilities traced them to Unitronics PLCs reachable from the internet with default passwords. An asset inventory and taking controllers off direct internet exposure still closes a lot of [Source](https://x.com/i/status/2128382693599563835)
+
+> The AI angle is weaker. Recorded Future has not confirmed specific AI misuse.
+> 
+> Unit 42 makes the stronger point. Access needed only an internet-reachable PLC. CISA says the actors rewrote safety logic.
+> 
+> Ask operations which controllers [Source](https://x.com/i/status/2128521205288251859)
+
+> Key detail from Unit 42: it relied only on PLCs being internet-facing. The actor likely used standard engineering software, not custom malware, to pull project files, change logic and alter HMI/SCADA values. Step one: take OT off the [Source](https://x.com/i/status/2128386787202744550)
+
+**Iran-linked actors and escalation**
+
+> Moving from defacements to manipulating industrial control systems is the escalation that stands out to me — that is no longer a website, it is physical systems people rely on. What does that look like in practice, and how do operators [Source](https://x.com/i/status/2128367121583468740)
+
+> These systems are the Iranian hackers specialty. They are easy to hack. [Source](https://x.com/i/status/2128487334555595060)
+
+> Why is it always "axis of evil" country hackers?
+> 
+> Sounds like a CIA bed time story [Source](https://x.com/i/status/2128477816690036801)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128366679076057593)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2128546477282857008)
+- [Unit42&#95;Intel](https://x.com/Unit42_Intel/status/2128337685559361616)
+
+## Source index
+
+<GraphTable title="EVERY RETAINED SOURCE">
+
+| Source | Account or channel | Type | Platform | Published IST | Interactions or views |
+| --- | --- | --- | --- | --- | ---: |
+| [Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password https://t.co/LYED3L2Fje](https://x.com/Dinosn/status/2128556744116691168) | Dinosn | independent | X | 2026-12-03 23:57 | 34 |
+| [🚨 Critical CODESYS flaw (CVSS 9.8) lets hackers take over industrial controllers without a password or user interaction.  All they need is network access to the controller’s online services.  26 products affected. Half still await patches.  Full details: https://t.co/tn5eyBxz13](https://x.com/TheHackersNews/status/2128546477282857008) | TheHackersNews | media | X | 2026-12-03 23:16 | 166 |
+| [UPDATE: The Cacti zero-day (4HTTP2ROOT) is being actively exploited in the wild.  Previdian has recorded 1,841 exploitation attempts from 111 unique IP addresses since November 27.  Successful remote command execution has not been confirmed in its observations.   Read: https://t.co/zOIhnirWy2](https://x.com/TheHackersNews/status/2127720605885907183) | TheHackersNews | media | X | 2026-12-01 16:34 | 85 |
+| [🚨 SCOOP: College Board, the organization that develops and administers AP and SAT exams, confirms a data breach after threat actors used AI tools to discover a vulnerability in its professional account signup page.  🔓 Attackers accessed personal information and reset student https://t.co/F1HlylzMHv](https://x.com/BleepinComputer/status/2126734751381823585) | BleepinComputer | media | X | 2026-11-28 23:17 | 259 |
+| [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT https://t.co/i548UBP6qC  https://t.co/i548UBP6qC](https://x.com/BleepinComputer/status/2126700948793724963) | BleepinComputer | media | X | 2026-11-28 21:03 | 88 |
+| [pCloud confirms password manager hack after suspicious login alerts https://t.co/7df4L4egeF  https://t.co/7df4L4egeF](https://x.com/BleepinComputer/status/2126397388151554320) | BleepinComputer | media | X | 2026-11-28 00:56 | 150 |
+| [Unpatched Cacti zero-day with public PoC gives remote code execution https://t.co/4xH60hN29l  https://t.co/4xH60hN29l](https://x.com/BleepinComputer/status/2126362036506378425) | BleepinComputer | media | X | 2026-11-27 22:36 | 67 |
+| [US Air Force cloud platform reportedly hacked in latest federal breach https://t.co/4je5q3dQxC  https://t.co/4je5q3dQxC](https://x.com/BleepinComputer/status/2126332698624917931) | BleepinComputer | media | X | 2026-11-27 20:39 | 130 |
+| [Drupal warns of new site takeover flaw exploited in attacks https://t.co/2qitXwoauE  https://t.co/2qitXwoauE](https://x.com/BleepinComputer/status/2126257776816947687) | BleepinComputer | media | X | 2026-11-27 15:42 | 73 |
+| [SAP confirms security incident after suspicious GitHub activity https://t.co/zdk53vanbg  https://t.co/zdk53vanbg](https://x.com/BleepinComputer/status/2126253909895229873) | BleepinComputer | media | X | 2026-11-27 15:26 | 128 |
+| [New NFS2ROOT Linux flaw can let attackers gain root privileges https://t.co/B6COoKPQpl  https://t.co/B6COoKPQpl](https://x.com/BleepinComputer/status/2126226336322584940) | BleepinComputer | media | X | 2026-11-27 13:37 | 134 |
+| [CVE-2026-125812 WP Rocket, Unauthenticated path traversal to arbitrary PHP file write in WP Rocket &amp;lt; 3.24.2, when Host Fonts Locally and Automatic Font Preloading are enabled.  https://t.co/swZ1nIR7QZ https://t.co/cln7IyjF7b](https://x.com/cyber_advising/status/2127344937062846701) | cyber&#95;advising | independent | X | 2026-11-30 15:42 | 32 |
+| [𝗖𝗩𝗘-𝟮𝟬𝟮𝟲-𝟭𝟮𝟱𝟴𝟭𝟮: 𝗔𝗰𝘁𝗶𝘃𝗲𝗹𝘆 𝗲𝘅𝗽𝗹𝗼𝗶𝘁𝗲𝗱 𝘂𝗻𝗮𝘂𝘁𝗵𝗲𝗻𝘁𝗶𝗰𝗮𝘁𝗲𝗱 𝗥𝗖𝗘 𝗶𝗻 𝗪𝗣 𝗥𝗼𝗰𝗸𝗲𝘁 𝗪𝗼𝗿𝗱𝗣𝗿𝗲𝘀𝘀 𝗽𝗹𝘂𝗴𝗶𝗻, 𝟵.𝟴 𝗿𝗮𝘁𝗶𝗻𝗴 🔥  A new RCE vulnerability in the WP Rocket WordPress plugin affects websites where "LazyLoad for https://t.co/uZCZ2pIUMf](https://x.com/Netlas_io/status/2127338739059904936) | Netlas&#95;io | independent | X | 2026-11-30 15:17 | 58 |
+| [⚠️⚠️ CVE-2026-125812: WordPress WP Rocket — font optimization path traversal allows unauthenticated file writes and potential RCE (CVSS 9.8). 🔗FOFA Link: https://t.co/LM0s2UAHje 🎯1.52M+ FOFA results . FOFA Query: app="WP-Rocket" PoC: https://t.co/m90U9BsfTb 🔖Refer:](https://x.com/fofabot/status/2127295495563559044) | fofabot | independent | X | 2026-11-30 12:25 | 69 |
+| [We tracked over ten campaigns where attackers deployed autonomous AI agents via web shells. The operations compressed timelines from days into hours using standard tools while leaving distinct artifacts like script reasoning comments: https://t.co/6bnvkaIGIv https://t.co/Ie9vFtbpcK](https://x.com/Unit42_Intel/status/2126443457895965162) | Unit42&#95;Intel | vendor | X | 2026-11-28 04:00 | 184 |
+| [‼️ Google patches a zero-click Android video decoder flaw that could let attackers execute malicious code remotely — without any user interaction.  The Android 17 QPR2 update also fixes a critical privilege escalation vulnerability.  Full details: https://t.co/jt3U4f4XLG](https://x.com/cat3lyst/status/2128171606275154155) | cat3lyst | independent | X | 2026-12-02 22:27 | 48 |
+| [‼️ Google patches a zero-click Android video decoder flaw that could let attackers execute malicious code remotely — without any user interaction.  The Android 17 QPR2 update also fixes a critical privilege escalation vulnerability.  Full details: https://t.co/XdL67YpW1z https://t.co/BHWX9rEIYz](https://x.com/TheHackersNews/status/2128150565691760894) | TheHackersNews | media | X | 2026-12-02 21:03 | 351 |
+| [WhatsApp to block sign-ins on vulnerable iPhones until users update iOS  WhatsApp detected malware that can infect a vulnerable iPhone simply by visiting a website — no app install or click required. Once the phone is compromised, attackers can take over apps running on it,](https://x.com/CyberInsidercom/status/2128087395744530584) | CyberInsidercom | independent | X | 2026-12-02 16:52 | 30 |
+| [Fast but Noisy CyberStrikeAI-Assisted Attack Hits ISP https://t.co/RHYg3th2Aj by Alexander Culafi](https://x.com/DarkReading/status/2128548428623786108) | DarkReading | media | X | 2026-12-03 23:24 | 5 |
+| [Governments, Tech Giants Urge Faster Transition to Post-Quantum Cryptography https://t.co/iXY6iya88d](https://x.com/SecurityWeek/status/2128487911507251201) | SecurityWeek | media | X | 2026-12-03 19:23 | 9 |
+| [Django Patches ‘Django4Shell’ Flaw Leading to RCE https://t.co/VxmBTMgEGn](https://x.com/SecurityWeek/status/2128463191164297583) | SecurityWeek | media | X | 2026-12-03 17:45 | 10 |
+| [Telegram, WhatsApp Urge Users to Immediately Update Older iPhones https://t.co/5uNhTKCWJo](https://x.com/SecurityWeek/status/2128306222864740428) | SecurityWeek | media | X | 2026-12-03 07:22 | 22 |
+| [Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat https://t.co/AitcxCwoGq](https://x.com/SecurityWeek/status/2128286845385810332) | SecurityWeek | media | X | 2026-12-03 06:05 | 13 |
+| [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching https://t.co/nd1no0sWD7](https://x.com/SecurityWeek/status/2128202539703132400) | SecurityWeek | media | X | 2026-12-03 00:30 | 5 |
+| [Artex Flaw Turns Websites Into Platforms for Attacker Commands https://t.co/wF1IJgTmVX by Elizabeth Montalbano](https://x.com/DarkReading/status/2128193742154743944) | DarkReading | media | X | 2026-12-02 23:55 | 11 |
+| [pCloud Says Hackers Accessed Encrypted Password Manager Data https://t.co/IVdJaeNPD8](https://x.com/SecurityWeek/status/2127624983891308570) | SecurityWeek | media | X | 2026-12-01 10:15 | 5 |
+| [pCloud Says Hackers Accessed Encrypted Password Manager Data https://t.co/IVdJaeOnsG](https://x.com/SecurityWeek/status/2127477010243207646) | SecurityWeek | media | X | 2026-12-01 00:27 | 9 |
+| [SAT Administrator College Board Breached in AI-Assisted Attack https://t.co/FDmo7d82nG](https://x.com/SecurityWeek/status/2127469642704630147) | SecurityWeek | media | X | 2026-11-30 23:57 | 1 |
+| [College Board, the nonprofit behind the SAT and AP exams, said it suffered a cyberattack last week involving hackers using “sophisticated AI tools" https://t.co/7rLYwVuWmx](https://x.com/TheRecord_Media/status/2127445082114834638) | TheRecord&#95;Media | media | X | 2026-11-30 22:20 | 11 |
+| [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted https://t.co/yvnzZxT6LH](https://x.com/SecurityWeek/status/2127093230323781812) | SecurityWeek | media | X | 2026-11-29 23:02 | 18 |
+| [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted https://t.co/yvnzZxTEBf](https://x.com/SecurityWeek/status/2126957370224095585) | SecurityWeek | media | X | 2026-11-29 14:02 | 43 |
+| [100,000 Potentially Impacted by Colorado Data Breach https://t.co/xJN7rIBAo2](https://x.com/SecurityWeek/status/2126654844995874888) | SecurityWeek | media | X | 2026-11-28 18:00 | 16 |
+| [SAP Confirms Cyberattack, Source Code Reportedly Compromised   https://t.co/frhJvDjrcy](https://x.com/SecurityWeek/status/2126639743358369841) | SecurityWeek | media | X | 2026-11-28 17:00 | 128 |
+| [Hex Package Manager Warns of Potential Data Breach https://t.co/GD2Z8q6CKG](https://x.com/SecurityWeek/status/2126526501592146356) | SecurityWeek | media | X | 2026-11-28 09:30 | 7 |
+| [German software giant SAP confirmed a cybersecurity incident following reports that hackers infiltrated its software development infrastructure, potentially gaining access to the company’s source code https://t.co/ruvn7vQkbZ](https://x.com/TheRecord_Media/status/2126328175206564194) | TheRecord&#95;Media | media | X | 2026-11-27 20:21 | 29 |
+| [100,000 Potentially Impacted by Colorado Data Breach https://t.co/xJN7rIBAo2](https://x.com/SecurityWeek/status/2126247608855167355) | SecurityWeek | media | X | 2026-11-27 15:01 | 11 |
+| [Hex Package Manager Warns of Potential Data Breach https://t.co/GD2Z8q6CKG](https://x.com/SecurityWeek/status/2126220976258204143) | SecurityWeek | media | X | 2026-11-27 13:15 | 18 |
+| [משתמשים בלינוקס? משתמשים ב IPV6 ? ברוב המקרים ברירת המחדל זה כן. אז קבלו בעיטה לפיירוול המובנה בלינוקס. אפשר להכנס מרחוק. לעקוף את חומות האש המובנות למיניהם בלינוקס. כמעט כל הגרסאות של לינוקס פגיעות. כולל כל ההפצות השונות.   חולשת אבטחה קריטית (CVE-2026-139281) ב-Linux Kernel https://t.co/PrH3AwKM2j](https://x.com/taltalon/status/2128258562014998635) | taltalon | independent | X | 2026-12-03 04:12 | 82 |
+| [‼️ A critical 21-year-old Linux kernel flaw lets remote attackers bypass firewalls using crafted IPv6 packets.  CVE-2026-139281 (CVSS 9.1) requires no credentials or user interaction.  Debian stable remains unpatched.  Read more: https://t.co/WI5ScxjwSg https://t.co/HNp5k7vNal](https://x.com/TheHackersNews/status/2128556910370771006) | TheHackersNews | media | X | 2026-12-03 23:58 | 587 |
+| [Canada says AI-driven attack breached its export permit system https://t.co/YYZc3kpAJ2  https://t.co/YYZc3kpAJ2](https://x.com/BleepinComputer/status/2127827115286392977) | BleepinComputer | media | X | 2026-12-01 23:38 | 78 |
+| [Anthropic cryptography disclosure draws backlash after RSA panic https://t.co/aZMNWe5Hdw  https://t.co/aZMNWe5Hdw](https://x.com/BleepinComputer/status/2127822689909735494) | BleepinComputer | media | X | 2026-12-01 23:20 | 83 |
+| [CISA orders federal agencies to patch HFS servers by Thursday https://t.co/ODYKZrhOv1  https://t.co/ODYKZrhOv1](https://x.com/BleepinComputer/status/2127751887961141527) | BleepinComputer | media | X | 2026-12-01 18:39 | 159 |
+| [Hackers exploit critical WordPress WP Rocket flaw to breach sites https://t.co/Hsw0CBN6U1  https://t.co/Hsw0CBN6U1](https://x.com/BleepinComputer/status/2127437632971956277) | BleepinComputer | media | X | 2026-11-30 21:50 | 99 |
+| [AI-powered React2Keys campaign steals secrets from 400 organizations https://t.co/S1GBTzvg1U  https://t.co/S1GBTzvg1U](https://x.com/BleepinComputer/status/2127382186567324014) | BleepinComputer | media | X | 2026-11-30 18:10 | 96 |
+| [easyDNS data breach exposes customer personal info, AWS keys https://t.co/VG9dl55vty  https://t.co/VG9dl55vty](https://x.com/BleepinComputer/status/2127325303974359436) | BleepinComputer | media | X | 2026-11-30 14:24 | 131 |
+| [Today's reports of a theoretical, AI-discovered attack on post-quantum encryption are a reminder that quantum computers aren't the only clock CISOs need to watch.   In his 2027 predictions, #Fortinet CISO Carl Windsor flagged AI-driven cryptanalysis as a real risk to post-quantum https://t.co/TozWfkLyx6](https://x.com/Fortinet/status/2127560866593673409) | Fortinet | vendor | X | 2026-12-01 06:00 | 15 |
+| [We discovered four Trojanized apps on the Microsoft Store and coordinated with Microsoft for takedown. These apps bypassed sandboxing, used #Telegram XOR markers for #C2 &amp;amp; deployed persistent Trojans. Details at https://t.co/EZfC1LEEGa https://t.co/sDzoef6do7](https://x.com/Unit42_Intel/status/2127536165737611564) | Unit42&#95;Intel | vendor | X | 2026-12-01 04:22 | 155 |
+| [One year ago, I did this video with David Bombal and predicted that our RSA and ECC encryption would be broken in three years.  Today, NSA warned everyone to transition to post quantum cyryptography (PQC) NOW!  All Encryption Hacked in 3 Years? https://t.co/mAGQJDYGDF via](https://x.com/three_cube/status/2128215862532600053) | three&#95;cube | independent | X | 2026-12-03 01:22 | 41 |
+| [🚨 Vinci RAT Campaign Uses Electron Backdoor and PowerShell Stager  https://t.co/6egAeluuWf  A newly uncovered malware campaign is delivering Vinci RAT through a fake Snipping Tool website.  Victims download a Microsoft-signed installer called Snipping-Tool.exe, which leads to](https://x.com/Huntio/status/2126359135646077435) | Huntio | independent | X | 2026-11-27 22:24 | 31 |
+| [🚨 A Microsoft Store app has been caught delivering malware.  Hackers used “Setup Assistant” to deploy Vinci RAT, enabling remote control of Windows PCs and execution of malicious payloads.  Microsoft initially dismissed the abuse report.  Read: https://t.co/p01hcYV5aL](https://x.com/TheHackersNews/status/2126292454026736026) | TheHackersNews | media | X | 2026-11-27 18:00 | 577 |
+| [BREAKING: Canada says hackers using AI got INSIDE its government networks.  First the EU. Then the UK. Now Canada. All in under 6 weeks.  Everything we know right now:  - Ottawa says it has been detecting "unauthorised activity" on its networks for several WEEKS - One confirmed](https://x.com/InTheAssembly/status/2127620778900254792) | InTheAssembly | independent | X | 2026-12-01 09:58 | 401 |
+| [🔐 Anthropic’s Claude Discovers Theoretical Attack on NIST Post-Quantum Cryptography Standards  Details: https://t.co/cTjR2gA94j  Anthropic has published research from an unreleased Claude model that identifies a theoretical quantum attack on some of the mathematics behind two https://t.co/2Nfq7DsLDr](https://x.com/The_Cyber_News/status/2127692095271932107) | The&#95;Cyber&#95;News | independent | X | 2026-12-01 14:41 | 138 |
+| [Google y Anthropic detectan un fallo de 18 años en UEFI que permite saltarse el Secure Boot  Modelos de IA de Google y Anthropic detectaron independientemente un fallo crítico de 18 años en el código de arranque de red de EDK II (UEFI)  Esta vulnerabilidad permite ejecutar código](https://x.com/elhackernet/status/2128068110884159863) | elhackernet | independent | X | 2026-12-02 15:35 | 166 |
+| [Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot https://t.co/sbiWW1KJFD](https://x.com/Dinosn/status/2127811233474580956) | Dinosn | independent | X | 2026-12-01 22:35 | 59 |
+| [‼️ BREAKING: Anthropic’s unreleased Claude AI has discovered a new quantum attack on the mathematics behind NIST’s post-quantum cryptography standards (ML-KEM &amp;amp; ML-DSA).  No practical threat today, but long-term security concerns are mounting.  Details: https://t.co/7trbbIiXS7](https://x.com/TheHackersNews/status/2127591560510623791) | TheHackersNews | media | X | 2026-12-01 08:02 | 643 |
+| [🛑 Hackers are making an estimated 500,000 RMB a month from hijacked #Android TV boxes.  The GreedyRat botnet has 100,000+ daily active nodes, secretly selling victims’ internet bandwidth through legitimate money-making apps.  See how it works: https://t.co/p4MMEKBjaA](https://x.com/TheHackersNews/status/2127442461090054476) | TheHackersNews | media | X | 2026-11-30 22:09 | 161 |
+| [‼️WARNING: #easyDNS breached — customer AWS access keys exposed, with unauthorized use already reported.  The breach also exposed customer data and unsalted SHA-256 email password hashes.  Affected users urged to rotate AWS keys immediately.  Details ↓ https://t.co/Ndn1o0FVlH](https://x.com/TheHackersNews/status/2127433535703400706) | TheHackersNews | media | X | 2026-11-30 21:34 | 297 |
+| [‼️ ThreatBook has pulled #CyberStrikeAI from GitHub after hackers weaponized the open-source AI pentesting tool to automate cyberattacks at scale.  The project had 7,400+ stars and 1,300+ forks before its removal. Independent forks remain online.  Read: https://t.co/LxoZ1fxIu0](https://x.com/TheHackersNews/status/2127373518409199936) | TheHackersNews | media | X | 2026-11-30 17:35 | 302 |
+| [‼️ RubyGems patches a critical 9.0-rated flaw that could have let anyone with a gem publishing API key execute code on the registry itself.  The registry has recorded over 278 billion downloads.  No confirmed exploitation, but earlier attempts cannot be ruled out.  Read more → https://t.co/95pcMpXmSy](https://x.com/TheHackersNews/status/2127353041615790088) | TheHackersNews | media | X | 2026-11-30 16:14 | 123 |
+| [🚨 Android malware now uses AI to identify the richest victims.  Dubbed Godfather Tech, it targets 182 banks across 56 countries and territories, plus 38 crypto and payment platforms.  It steals OTPs, hijacks phones, and analyzes SMS messages to find high-value victims.  Full https://t.co/OZTNfnUZP0](https://x.com/TheHackersNews/status/2127324782039548064) | TheHackersNews | media | X | 2026-11-30 14:22 | 524 |
+| [🚨 UPDATE: Cacti patches #4HTTP2ROOT zero-day.  Fixes have been merged across all active branches to address the unauthenticated RCE vulnerability chain in Cacti 1.2.31.  Version 1.2.32 is pending. Don't wait — apply the patches now.  Patch links &amp;amp; mitigations: https://t.co/PwZe2jWLb9](https://x.com/TheHackersNews/status/2126956016810229805) | TheHackersNews | media | X | 2026-11-29 13:56 | 278 |
+| [🚨 pCloud Pass becomes the third password manager hit by a cyberattack this month.  User emails were exposed, and users reported suspicious sign-in alerts despite having 2FA enabled.  pCloud denies vault data was compromised.  Full story: https://t.co/6Q9AcpMkG9](https://x.com/TheHackersNews/status/2126589140015985117) | TheHackersNews | media | X | 2026-11-28 13:38 | 264 |
+| [🚨 Hackers have poisoned official Q-Dir and DesktopOK downloads and updates to secretly install remote access malware.  The Windows tools run normally while attackers gain the ability to execute commands, access files, and capture screenshots.  Read ↓ https://t.co/nGH9IA1SSE](https://x.com/TheHackersNews/status/2126247405414944983) | TheHackersNews | media | X | 2026-11-27 15:00 | 174 |
+| [🛑 Switzerland confirms AI agents have helped hackers breach two critical infrastructure operators.  4 of 5 confirmed AI-assisted attacks succeeded.  The agents can exploit flaws, launch parallel attacks and adapt to defenses autonomously.  Full story → https://t.co/muTqBKZbGw](https://x.com/TheHackersNews/status/2126195719325499560) | TheHackersNews | media | X | 2026-11-27 11:35 | 793 |
+| [‼️ BREAKING: Just 4 HTTP requests to compromise a Cacti server.  A newly disclosed, UNPATCHED zero-day in Cacti 1.2.31 enables remote code execution (RCE) via guest access — no login or valid API key required.  ⚠️ PoC is public. No patch yet.  Details ↓ https://t.co/FwFh3sYAEX](https://x.com/TheHackersNews/status/2126192232386752857) | TheHackersNews | media | X | 2026-11-27 11:21 | 493 |
+| [‼️ 12-Year-Old NFS2ROOT Linux Flaw Lets Hackers Take Full Control of Servers Without a Password   Details: https://t.co/n0eSk6l4gJ  A critical Linux kernel flaw called NFS2ROOT could let an attacker take full control of an unpatched Network File System (NFS) server without https://t.co/sc55541HWE](https://x.com/The_Cyber_News/status/2126639239232131549) | The&#95;Cyber&#95;News | independent | X | 2026-11-28 16:58 | 445 |
+| [🚨 3 servers compromised in just 13 minutes.  Microsoft reveals an AI-assisted attack on an ISP where hackers accessed subscriber records within 7 minutes and rapidly adapted their tactics when blocked.  The operation was linked to CyberStrikeAI.  Read: https://t.co/9yY2cvua6B](https://x.com/TheHackersNews/status/2128012192406790247) | TheHackersNews | media | X | 2026-12-02 11:53 | 455 |
+| [‼️ Google’s Gemini and Anthropic’s Claude independently discovered an 18-year-old critical UEFI vulnerability (CVSS 9.5).  The flaw enables attackers to execute code before the OS loads and can bypass Secure Boot.  Firmware patches are still rolling out.  Details: https://t.co/8yiDUrputX](https://x.com/TheHackersNews/status/2127803043907567657) | TheHackersNews | media | X | 2026-12-01 22:02 | 583 |
+| [🚨 BREAKING: GOOGLE AND ANTHROPIC'S AI MODELS INDEPENDENTLY DISCOVERED AN 18-YEAR-OLD CRITICAL UEFI VULNERABILITY THAT CAN BYPASS SECURE BOOT.  Full technical breakdown, affected systems and patch status ↓ https://t.co/w4DxvlAuCw  Tracked as CVE-2026-97631 (CVSS 9.5) and dubbed https://t.co/g5WTtiKhNc](https://x.com/thecybersecguru/status/2128158043879919637) | thecybersecguru | independent | X | 2026-12-02 21:33 | 39 |
+| [🚨 A critical path traversal vulnerability in WP Rocket can allow unauthenticated attackers to achieve remote code execution on WordPress websites; CVE-2026-125812  PoC: https://t.co/iY7KIp0uze  The flaw stems from improper path validation in WP Rocket's font optimization https://t.co/i34mCEhFMr](https://x.com/DarkWebInformer/status/2127884175814328781) | DarkWebInformer | independent | X | 2026-12-02 03:24 | 185 |
+| [🚨 8 malicious PyPI packages caught using developers’ own Python dependencies to unlock hidden malware.  Dubbed DevGating, the technique evades security scanners and enables malware to persist even after package removal.  See how it works ↓ https://t.co/u4UxHbThmd](https://x.com/TheHackersNews/status/2128541788843692132) | TheHackersNews | media | X | 2026-12-03 22:58 | 75 |
+| [⚠️ WARNING: Hackers are manipulating #GitHub's popularity signals to distribute malware through AI coding tools.  Fake MCP servers are targeting #Claude, Cursor and Cline users with crypto-stealing malware that executes before the AI agent makes its first tool call.  Read how the https://t.co/p4HlBQhM4C](https://x.com/TheHackersNews/status/2128539157706523113) | TheHackersNews | media | X | 2026-12-03 22:47 | 250 |
+| [‼️Eight of the world's largest tech companies just issued a joint statement urging organizations to accelerate their transition to quantum-resistant cryptography.  &amp;gt; Amazon &amp;gt; Anthropic &amp;gt; Apple &amp;gt; Cloudflare &amp;gt; Google &amp;gt; Microsoft &amp;gt; OpenAI &amp;gt; Oracle  The statement follows private https://t.co/uAgBMWZism](https://x.com/TheHackersNews/status/2128473286439006596) | TheHackersNews | media | X | 2026-12-03 18:25 | 171 |
+| [‼️ ARTEX, an open-source agentic AI framework, has let operators reach privileged access in under three hours, per Microsoft. It plans, runs real tools and picks its next move with little human input.  See how ↓ https://t.co/KVexX0A7L2 https://t.co/kCawvdoYFb](https://x.com/TheHackersNews/status/2128471906504642701) | TheHackersNews | media | X | 2026-12-03 18:20 | 395 |
+| [‼️ One request. No login required.  A public exploit is now available for #vBulletin2Shell (CVE-2026-137330), a critical 9.8-rated flaw that lets attackers execute arbitrary OS commands on unpatched vBulletin servers.  Read ↓ https://t.co/FJuszO7o2X https://t.co/6Oe5shmZz6](https://x.com/TheHackersNews/status/2128422896511135833) | TheHackersNews | media | X | 2026-12-03 15:05 | 75 |
+| [🛑 An autonomous AI agent targeted Perplexity and reportedly breached two other companies.  The agent sent 48,000 requests in 13 minutes, hunted cloud credentials, and adapted when blocked.  Perplexity's systems remained uncompromised.  Full story: https://t.co/P6YdGJ16bI](https://x.com/TheHackersNews/status/2128415543405502541) | TheHackersNews | media | X | 2026-12-03 14:36 | 154 |
+| [🛑 Perplexity uncovers an autonomous AI hacking campaign that reportedly breached two other companies.  The AI agent fired 48,000 requests in 13 minutes, hunted cloud credentials, and adapted when blocked.  Full story: https://t.co/P6YdGJ16bI](https://x.com/TheHackersNews/status/2128413712981881032) | TheHackersNews | media | X | 2026-12-03 14:29 | 8 |
+| [🚨 UPDATE: Microsoft confirms the Q-Dir and DesktopOK supply chain attack deployed not just a Python RAT (DeviceSync) but also a separate native backdoor.  Hackers were also observed probing infected systems for AI/ML tools, including Ollama, vLLM and LangChain.  Reinstalling the https://t.co/suqjDDPBoe](https://x.com/TheHackersNews/status/2128408647910961206) | TheHackersNews | media | X | 2026-12-03 14:09 | 72 |
+| [‼️ BREAKING - AI firms have privately disclosed discoveries that threaten some of today's cryptographic systems.  The NSA is now urging an immediate post-quantum migration for U.S. national security systems.  Which algorithms are affected? Still undisclosed.  Read full report → https://t.co/dnjC9TPnrN](https://x.com/TheHackersNews/status/2128385681928212705) | TheHackersNews | media | X | 2026-12-03 12:37 | 1,496 |
+| [⚠️ Critical JetBrains TeamCity flaw (CVE-2026-136858, CVSS 9.1) lets attackers hijack build agents, steal build secrets, and tamper with software artifacts — without authentication.  All unpatched on-premises versions are affected.  Details: https://t.co/s0ZcZX9KCX](https://x.com/TheHackersNews/status/2128380126123762067) | TheHackersNews | media | X | 2026-12-03 12:15 | 81 |
+| [🚨 Iran-linked hackers are escalating cyberattacks against U.S. and U.K. water and energy systems.  They're moving beyond simple defacements to manipulating industrial control systems — and are now incorporating AI into their attacks.  Full report: https://t.co/yMX3HYlo7v](https://x.com/TheHackersNews/status/2128366679076057593) | TheHackersNews | media | X | 2026-12-03 11:22 | 283 |
+| [🚨 BREAKING: Django's security fix has failed twice.  A new critical flaw dubbed #Django4Shell (CVE-2026-124827, CVSS 9.0) allows attackers to turn GeoDjango form inputs into arbitrary file writes and potential remote code execution.  Who's exposed? ↓ https://t.co/WpjFiLRdnB https://t.co/I7Z9Lb3WhF](https://x.com/TheHackersNews/status/2128120317352563071) | TheHackersNews | media | X | 2026-12-02 19:03 | 812 |
+| [🚨 New Android malware TZRat lets hackers watch victims’ screens LIVE, steal lock-screen PINs, and remotely unlock infected phones.  Already active in the wild, it abuses Android’s Accessibility Services and Wireless Debugging to take control.  How it works ↓ https://t.co/pDUmN3J2fg](https://x.com/TheHackersNews/status/2128058426270027794) | TheHackersNews | media | X | 2026-12-02 14:57 | 391 |
+| [Autonomous AI attack targeted Perplexity to steal cloud credentials https://t.co/vHIKXI1Xdn  https://t.co/vHIKXI1Xdn](https://x.com/BleepinComputer/status/2128235058179801209) | BleepinComputer | media | X | 2026-12-03 02:39 | 72 |
+| [New TZRat Android malware silently livestreams victims’ screens https://t.co/SRPVdXVqLr  https://t.co/SRPVdXVqLr](https://x.com/BleepinComputer/status/2128232148742160467) | BleepinComputer | media | X | 2026-12-03 02:27 | 32 |
+| [pCloud confirms hackers accessed encrypted password vaults https://t.co/j8HNRwfCRX  https://t.co/j8HNRwfCRX](https://x.com/BleepinComputer/status/2128158931407032465) | BleepinComputer | media | X | 2026-12-02 21:36 | 115 |
+| [Docker Sandboxes bug could leak AI API keys via malicious updates https://t.co/MZ8KZYfysB  https://t.co/MZ8KZYfysB](https://x.com/BleepinComputer/status/2127885278022980024) | BleepinComputer | media | X | 2026-12-02 03:29 | 46 |
+| [Fake 2FA and AI apps on Microsoft Store hide backdoors https://t.co/axVfcwLUQf  https://t.co/axVfcwLUQf](https://x.com/BleepinComputer/status/2127864236428648917) | BleepinComputer | media | X | 2026-12-02 02:05 | 73 |
+| [UK probes suspected AI-powered cyberattack on pensions department https://t.co/pa80yYvrz5  https://t.co/pa80yYvrz5](https://x.com/BleepinComputer/status/2127855236182061094) | BleepinComputer | media | X | 2026-12-02 01:29 | 29 |
+| [Our OT Threat Research Lab worked with Siemens ProductCERT to analyze threat activity targeting water and energy utilities. This threat group has evolved from defacing interfaces to manipulating safety controls on exposed programmable logic controllers: https://t.co/4FOnyTDC6K https://t.co/9YE7W6n7AP](https://x.com/Unit42_Intel/status/2128337685559361616) | Unit42&#95;Intel | vendor | X | 2026-12-03 09:27 | 63 |
+| [Microsoft’s analysis of the recently reported software supply chain compromise involving tampered Q-Dir and DesktopOK installers details how the packages delivered the expected Windows utilities alongside a Python remote access trojan (RAT), giving operators remote access to](https://x.com/MsftSecIntel/status/2128319121188147678) | MsftSecIntel | vendor | X | 2026-12-03 08:13 | 147 |
+| [Today on Capitol Hill, Palo Alto Networks Unit 42 SVP Sam Rubin testified before the House Oversight Committee on defending against AI-enabled cyber threats.  With autonomous AI agents accelerating breaches, driving median data exfiltration down to just 72 minutes — 4x faster https://t.co/4gF2yG7zBP](https://x.com/PaloAltoNtwks/status/2128247529347162271) | PaloAltoNtwks | vendor | X | 2026-12-03 03:28 | 146 |
+| [Microsoft has linked infrastructure used in a rapid, adaptive intrusion at an internet service provider to an AI-native security testing platform, with the operation querying subscriber records about seven minutes after the first recovered command. https://t.co/GZAlzjNKfN    The](https://x.com/MsftSecIntel/status/2127899681858478393) | MsftSecIntel | vendor | X | 2026-12-02 04:26 | 186 |
+| [🚨 Joomla admins: Patch NOW.  Joomla has issued an URGENT security update to fix a PHP object injection vulnerability in its core file-cache mechanism.  Update to Joomla 6.2.2 or 5.4.12. https://t.co/dgR7PvxBqG](https://x.com/TheHackersNews/status/2127810478252704050) | TheHackersNews | media | X | 2026-12-01 22:32 | 96 |
+| [🚨 WhatsApp will force #iPhone users running vulnerable iOS versions to update or lose access.  Hackers can infect iPhones simply by getting users to visit a malicious website. No downloads or further clicks required.  Full story ↓ https://t.co/JpBWlX3WIU](https://x.com/TheHackersNews/status/2127807737094635828) | TheHackersNews | media | X | 2026-12-01 22:21 | 238 |
+| [Publicly accessible USB ports are a particular concern with #USB2Shell.  Researchers highlighted payment terminals, self-service kiosks, and EV chargers as potential risk scenarios. None has been shown compromised. https://t.co/VuuiKHKfKx](https://x.com/TheHackersNews/status/2127792432117113013) | TheHackersNews | media | X | 2026-12-01 21:20 | 130 |
+| [🚨 Docker Sandboxes flaw exposes the very API keys it was designed to protect.  A malicious AI agent kit update could steal developers’ OpenAI, Anthropic, and GitHub credentials — without a fresh approval prompt.  Patched in v0.55.0.  Here's how → https://t.co/XnOkkK8c6M](https://x.com/TheHackersNews/status/2127791937038242176) | TheHackersNews | media | X | 2026-12-01 21:18 | 221 |
+| [🚨 Hackers flood Hugging Face and GitHub with 5,000+ fake game-cheat lures, using 340,000 artificially inflated GitHub stars to appear legitimate.  The malware? A Windows infostealer targeting browser passwords, cookies, and Steam and Roblox sessions.  Story ↓ https://t.co/hfDUcm9cNa](https://x.com/TheHackersNews/status/2127744313673277569) | TheHackersNews | media | X | 2026-12-01 18:09 | 212 |
+| [The internet spent days preparing for the death of post-quantum cryptography.  The paper finally dropped. The attack is more expensive than existing ones, and 21 cryptographers recommend continuing the migration.  So much for the cryptographic apocalypse.  https://t.co/7trbbIiXS7 https://t.co/Sj3dLz4svJ https://t.co/zb9kufGzqH](https://x.com/TheHackersNews/status/2127732370216489299) | TheHackersNews | media | X | 2026-12-01 17:21 | 123 |
+| [The internet spent days preparing for the death of post-quantum cryptography.  The paper finally dropped. The attack is more expensive than existing ones, and 21 cryptographers recommend continuing the migration.  So much for the cryptographic apocalypse. https://t.co/OzYUbmCdk9 https://t.co/zb9kufGzqH](https://x.com/TheHackersNews/status/2127731743474245652) | TheHackersNews | media | X | 2026-12-01 17:19 | 2 |
+| [Days of speculation about #Claude breaking post-quantum cryptography.  Turns out, its new attack is more computationally expensive than existing attacks on the deployed standards.  And the advice from 21 independent cryptographers? Keep migrating to post-quantum cryptography. https://t.co/2XNorHn7Sq https://t.co/zb9kufGzqH](https://x.com/TheHackersNews/status/2127731670245941307) | TheHackersNews | media | X | 2026-12-01 17:18 | 0 |
+| [Canada took a mission-critical military trade system offline after discovering a breach.  The system, which processed 5,724 export permit applications in 2025, was restored after protective measures were tested. https://t.co/a7H9IZwS6Y](https://x.com/TheHackersNews/status/2127727181954715796) | TheHackersNews | media | X | 2026-12-01 17:01 | 99 |
+| [UPDATE: pCloud confirms attackers could access users’ email addresses and encrypted copies of their password vaults.  Master Passwords were not compromised.  The company has revoked all active sessions and urges users to enable 2FA and change critical account passwords.  Read: https://t.co/Bua20HIbte](https://x.com/TheHackersNews/status/2127725647472824668) | TheHackersNews | media | X | 2026-12-01 16:55 | 136 |
+| [🚨 A malicious USB device can gain root access to an unpatched #Linux machine — even with the screen locked.  Dubbed #USB2Shell (CVE-2026-98232), the kernel flaw requires no login, no clicks, and no drive mounting.  See how it works → https://t.co/zNJlAp2i0h https://t.co/XHwp8gLBz9](https://x.com/TheHackersNews/status/2127672234202599662) | TheHackersNews | media | X | 2026-12-01 13:22 | 1,103 |
+| [🚨 A malicious USB device can gain root access to an unpatched #Linux machine — even with the screen locked.  Dubbed #USB2Shell (CVE-2026-98232), the kernel flaw requires no login, no clicks, and no drive mounting.  See how it works → https://t.co/zNJlAp2i0h](https://x.com/TheHackersNews/status/2127671671175999781) | TheHackersNews | media | X | 2026-12-01 13:20 | 519 |
+| [🛑 Hackers breach Canada’s military export permit system in a suspected AI-assisted cyberattack.  Officials detected weeks of unauthorized activity across federal networks. The extent of the breach remains unknown.  Full story → https://t.co/6Hf1CIgj0O](https://x.com/TheHackersNews/status/2127657824662761701) | TheHackersNews | media | X | 2026-12-01 12:25 | 282 |
+| [⚠️ Hackers are mass-exploiting a critical WP Rocket flaw (CVSS 9.8) that allows remote code execution on vulnerable WordPress sites — no login required.  Tens of thousands of attempts blocked in a single day.  Patching alone may not be enough.  Details ↓ https://t.co/q0pwOjOn5r](https://x.com/TheHackersNews/status/2127650231559074022) | TheHackersNews | media | X | 2026-12-01 11:55 | 265 |
+| [🚨 Hackers are hijacking Rejetto HFS servers to launch AI-powered attacks against Check Point Security Management servers.  CISA has flagged two actively exploited flaws in Rejetto HFS and TYPO3, including a critical unauthenticated RCE (CVSS 9.3).  Details ↓ https://t.co/RsN6RXi73z](https://x.com/TheHackersNews/status/2127631758988599729) | TheHackersNews | media | X | 2026-12-01 10:41 | 65 |
+| [𝟬𝗱𝗮𝘆: 𝗨𝗻𝗮𝘂𝘁𝗵𝗲𝗻𝘁𝗶𝗰𝗮𝘁𝗲𝗱 𝗥𝗖𝗘 𝗶𝗻 𝗖𝗮𝗰𝘁𝗶 (𝟰𝗛𝗧𝗧𝗣𝟮𝗦𝗛𝗘𝗟𝗟), 𝗻𝗼 𝗖𝗩𝗘 𝗮𝘀𝘀𝗶𝗴𝗻𝗲𝗱 𝘆𝗲𝘁 ❗️  Researcher ek0ms savi0r disclosed an unpatched Cacti zero-day RCE vulnerability named 4HTTP2ROOT/4HTTP2SHELL, which allows an unauthenticated attacker https://t.co/FMACLqlPeb](https://x.com/Netlas_io/status/2126262698107175079) | Netlas&#95;io | independent | X | 2026-11-27 16:01 | 42 |
+| [SAP Confirms Cyberattack, Source Code Reportedly Compromised   https://t.co/frhJvDiTn0](https://x.com/SecurityWeek/status/2126219160577319099) | SecurityWeek | media | X | 2026-11-27 13:08 | 184 |
+| [Mitel MiCollab Zero-Days Exploited in Suspected AI-Assisted Attacks https://t.co/c89JNa9jbH](https://x.com/SecurityWeek/status/2126171657756963161) | SecurityWeek | media | X | 2026-11-27 10:00 | 12 |
+| [Canada Spots AI Threats to Government Networks https://t.co/8bdbuvbnZT  by Jai Vijayan](https://x.com/DarkReading/status/2128189576074154352) | DarkReading | media | X | 2026-12-02 23:38 | 5 |
+| [Telegram, WhatsApp Urge Users to Immediately Update Older iPhones https://t.co/5uNhTKCWJo](https://x.com/SecurityWeek/status/2128094838700794334) | SecurityWeek | media | X | 2026-12-02 17:22 | 8 |
+| [Canada Confirms Government Data Stolen in Cyberattack as Carney Warns of AI Threat https://t.co/AitcxCvQQS](https://x.com/SecurityWeek/status/2128090727154430031) | SecurityWeek | media | X | 2026-12-02 17:05 | 11 |
+| [Federal Agencies Targeted in AI-Assisted Attacks as CISA, FBI Release Guidance https://t.co/7NvfEzmtiK](https://x.com/SecurityWeek/status/2128085770393039116) | SecurityWeek | media | X | 2026-12-02 16:46 | 7 |
+| [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC https://t.co/MBuUDNk36v](https://x.com/SecurityWeek/status/2127964723522212271) | SecurityWeek | media | X | 2026-12-02 08:45 | 3 |
+| [Pro-Iran Adversary Builds Attack Platform to Target US Water Systems https://t.co/arV4hAPcfi by Elizabeth Montalbano](https://x.com/DarkReading/status/2127827582192128387) | DarkReading | media | X | 2026-12-01 23:40 | 20 |
+| ['React2Keys' Campaign Plunders Org Credentials via React2Shell https://t.co/hxCCnatkQp by Alexander Culafi](https://x.com/DarkReading/status/2127822716673667554) | DarkReading | media | X | 2026-12-01 23:20 | 9 |
+| [easyDNS Data Breach Impacts Customer Information https://t.co/n3s3s1t6ON](https://x.com/SecurityWeek/status/2127779766262735315) | SecurityWeek | media | X | 2026-12-01 20:30 | 13 |
+| [Typo3 CMS Vulnerability Exploited in Attacks https://t.co/HC1pwQhbai](https://x.com/SecurityWeek/status/2127760880502763917) | SecurityWeek | media | X | 2026-12-01 19:15 | 20 |
+| [Amid Encryption Rumors, Anthropic Reveals AI-Found Attack on PQC https://t.co/MBuUDNjvgX](https://x.com/SecurityWeek/status/2127754405063668073) | SecurityWeek | media | X | 2026-12-01 18:49 | 13 |
+| [React2Keys Campaign Steals 50,000 Credentials via React2Shell Exploitation https://t.co/euWnRDMZcl](https://x.com/SecurityWeek/status/2127740495376130446) | SecurityWeek | media | X | 2026-12-01 17:54 | 5 |
+| [Canadian Government Detects Suspected AI-Assisted Cyberattack, Warns Some Services May Go Offline https://t.co/Cbrsj8PFSO](https://x.com/SecurityWeek/status/2127724185896063391) | SecurityWeek | media | X | 2026-12-01 16:49 | 10 |
+| [Critical WordPress WP Rocket Vulnerability Exploited Days After Patching https://t.co/nd1no0tusF](https://x.com/SecurityWeek/status/2127720317376455080) | SecurityWeek | media | X | 2026-12-01 16:33 | 21 |
+| [What we know about the cyberattack on the Canadian government](https://www.youtube.com/watch?v=3CMdqVmdAq0) | CityNews | media | YouTube | 2026-12-01 21:33 | 43,171 |
+| [Who — and what — was impacted by the cyberattack on government websites? \| Power &amp; Politics](https://www.youtube.com/watch?v=5TKQxIogptA) | CBC News | media | YouTube | 2026-12-02 05:37 | 94,436 |
+| [Cyberattack on the Canadian government: What was compromised by the AI hack?](https://www.youtube.com/watch?v=-Yk03XnJiLc) | CTV News | media | YouTube | 2026-12-02 05:52 | 55,224 |
+| [Canadian Government Networks Targeted In AI-Assisted Cyber Attack \| 10’s Late News](https://www.youtube.com/watch?v=TshD8lj9PIc) | 10 News | media | YouTube | 2026-12-01 15:56 | 13,033 |
+| [Canadians brace for more AI cyberattacks \| The Current](https://www.youtube.com/watch?v=J4aF-9-avvE) | CBC News | media | YouTube | 2026-12-03 03:14 | 18,317 |
+| [AI-assisted cyberattack 'contained' but government mum on extent of damage](https://www.youtube.com/watch?v=c5qkZlrdBtU) | CBC News: The National | media | YouTube | 2026-12-03 08:31 | 14,593 |
+| [At least 125,000 files stolen from Global Affairs Canada system in cyberattack](https://www.youtube.com/watch?v=NrKIoILFXGc) | CBC News: The National | media | YouTube | 2026-12-02 08:30 | 56,347 |
+| ['Patch It Before They Hack It': AI-Powered Cyberattacks Rock Canada, UK \| Firstpost Live \| 4K](https://www.youtube.com/watch?v=Mn3w-k3mKng) | Firstpost | media | YouTube | 2026-12-01 14:00 | 10,410 |
+| [AI-powered cyberattacks hit Canadian government websites amid global wave of breaches](https://www.youtube.com/watch?v=t9KdBcshln0) | Global News | media | YouTube | 2026-12-02 08:45 | 26,420 |
+| [Carney confirms “some data” compromised in cyberattack on government website](https://www.youtube.com/watch?v=PUeWgVEBJHU) | Global News | media | YouTube | 2026-12-01 21:07 | 27,399 |
+| ['Some data compromised' in AI-powered cyber hacks, PM Carney says 'patches and fixes' needed](https://www.youtube.com/watch?v=8fXfvQZgvX8) | CTV News | media | YouTube | 2026-12-01 20:24 | 13,336 |
+| [National defence recruitment site impacted by cyberattacks, McGuinty reveals](https://www.youtube.com/watch?v=H9cjd7d2PXA) | Global News | media | YouTube | 2026-12-02 23:33 | 11,000 |
+| [Global National: Dec. 1, 2026 \| Cyberattack hits Canadian government websites](https://www.youtube.com/watch?v=FoCEnxvKDRg) | Global News | media | YouTube | 2026-12-02 08:30 | 106,562 |
+| [Hackers breach Air Force's 'Cloud One' platform: What we know so far \| NewsNation Live](https://www.youtube.com/watch?v=FU5Gv0vDsFQ) | NewsNation | media | YouTube | 2026-11-28 05:25 | 71,299 |
+| [BREAKING: Hackers reportedly breach US Air Force 'Cloud One' platform](https://www.youtube.com/watch?v=BpFQYVTdpg0) | Fox News | media | YouTube | 2026-11-28 02:00 | 275,179 |
+| [AI JUST HACKED CANADA?! Are We Still in Control?](https://www.youtube.com/watch?v=8MnkpB8Qv6c) | Outagery | independent | YouTube | 2026-12-01 18:30 | 4,607 |
+| [Who's Behind The AI Cyberattack On Canada's Government? Ottawa May Never Say](https://www.youtube.com/watch?v=gMJeDSbKjbg) | Canada Next | independent | YouTube | 2026-12-03 04:44 | 1,201 |
+| [Artex framework could be behind government hack, security expert says. Here's how it works](https://www.youtube.com/watch?v=fg1iQhDUBXw) | CBC News | media | YouTube | 2026-12-02 02:56 | 41,036 |
+| [Can ARTEX AI Find Critical Bugs in 1 Prompt?](https://www.youtube.com/watch?v=ynWdFhmCdsE) | TechChip | independent | YouTube | 2026-12-01 18:00 | 13,126 |
+| [Hacking with AI - ARTEX - DeepSeek - Walkthrough](https://www.youtube.com/watch?v=NQtskZHcNs0) | Zero Day Wade | independent | YouTube | 2026-11-30 04:05 | 45,919 |
+| [A Free AI Hacking Tool Ended Up Everywhere](https://www.youtube.com/watch?v=OH1NkbsAuWE) | Dinjik | independent | YouTube | 2026-12-01 19:00 | 9,737 |
+| [An AI Agent Attacked Perplexity, Then Left Its Own Server Open](https://www.youtube.com/watch?v=y3Dii12Mglc) | Lone Striker | independent | YouTube | 2026-12-03 20:41 | 21 |
+| [Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes](https://www.youtube.com/watch?v=bH_6zxVOPcs) | Rene Garcia | independent | YouTube | 2026-12-02 21:38 | 1 |
+| [Microsoft Says an AI-Assisted Attack Reached ISP Customer Records in 7 Minutes](https://www.youtube.com/watch?v=DrvqqLth3vE) | Behind the Curtain | independent | YouTube | 2026-12-03 13:55 | 1 |
+| [Did Anthropic's AI Just Break Quantum-Proof Encryption?](https://www.youtube.com/watch?v=ZDNppqQgpVY) | Destination Certification | independent | YouTube | 2026-12-01 18:05 | 4,255 |
+| [Anthropic Papers Find A Theoretical Attack On Lattices Behind ML-KEM And ML-DSA](https://www.youtube.com/watch?v=PDRqalM6wBI) | AIM Network | independent | YouTube | 2026-12-01 20:30 | 23,459 |
+| [The RSA Rumor Was Wrong. The Real Paper Is Weirder](https://www.youtube.com/watch?v=tBnrv8sVezc) | Better Stack | independent | YouTube | 2026-12-01 09:00 | 119,459 |
+| [The Encryption Attack Claude Found Breaks Nothing. So Why Was It Secret for 14 Days?](https://www.youtube.com/watch?v=i5Ca-fLL0nI) | Adem B10 | independent | YouTube | 2026-12-03 22:00 | 6,041 |
+| [Anthropic’s “Open Secret” Sparked a Crypto Panic - Scott Aaronson](https://www.youtube.com/watch?v=Kz4X-1Yu40g) | The Pretrained Pod | independent | YouTube | 2026-12-02 16:30 | 17,933 |
+| [RSA-2048 Cracked by AI? Musk Heard It Too, Claude Delayed to January : Tech News](https://www.youtube.com/watch?v=c87H7SPGozc) | Lapaas Tech | independent | YouTube | 2026-12-02 12:50 | 40,988 |
+| [Claude Just Found a Crack in the Encryption Built to Protect Your Future](https://www.youtube.com/watch?v=btIBwPbMKus) | Cybersecurity Learning | independent | YouTube | 2026-12-03 19:36 | 833 |
+| [Did Claude Just Break Post-Quantum Encryption?](https://www.youtube.com/watch?v=j8yjWcVeo6M) | Bitwise AI | independent | YouTube | 2026-12-01 22:44 | 495 |
+| [USB2Shell: How a USB Stick Gets Root on Linux (CVE-2026-98232)](https://www.youtube.com/watch?v=KS6bdDi0W_A) | SecureTechIn | independent | YouTube | 2026-12-02 02:56 | 80 |
+| [USB2Shell (CVE-2026-98232): Plug In a USB, Get Root on Linux - Explained](https://www.youtube.com/watch?v=dIa55nFchog) | Future Road \| KA | independent | YouTube | 2026-12-01 15:48 | 224 |
+| [Can a USB Device Get Root on a Locked Linux PC?](https://www.youtube.com/watch?v=thyVm3spp2Y) | Mr and Mrs Linux | independent | YouTube | 2026-12-02 18:02 | 171 |
+| [USB2Shell Explained: Plug In a USB, Get Root on Linux (CVE-2026-98232)](https://www.youtube.com/watch?v=7P1VE8PaRJI) | FineShotAI | independent | YouTube | 2026-12-02 01:57 | 216 |
+| [USB2Shell: Is Your Linux PC Safe From a Plugged-In USB?](https://www.youtube.com/watch?v=EapMhU0Oso8) | Plain Spoken Tech | independent | YouTube | 2026-12-02 05:50 | 205 |
+| [USB2Shell Linux Kernel Flaw! (CVE-2026-98232: Plug a USB, Get Root Without Login)](https://www.youtube.com/watch?v=N-BFUgTDoHk) | TechIn60 | independent | YouTube | 2026-12-02 01:30 | 194 |
+| [NFS2ROOT Explained: Port 2049 to Root on Linux (CVE-2026-99362)](https://www.youtube.com/watch?v=vD9004Xf-MU) | FineShotAI | independent | YouTube | 2026-12-03 01:25 | 52 |
+| [USB2Shell (CVE-2026-98232): A USB Device vs the Linux Kernel \| CVE Deep Dive](https://www.youtube.com/watch?v=7fyPMRzsSP8) | Leviathan Decoded | independent | YouTube | 2026-12-02 15:00 | 71 |
+| [Cacti 4HTTP2SHELL Zero-Day Explained — GHSA-5x85-g4vc-gq53 Guest-to-Shell Chain](https://www.youtube.com/watch?v=brNkAD9_G_8) | Kandi Brian | independent | YouTube | 2026-12-01 17:37 | 25 |
+| [WP Rocket Flaw Under Attack: Plugin on 5.6M WordPress Sites. Why Expired Licenses Miss the Fix](https://www.youtube.com/watch?v=xvOrdIMhGto) | hackerme | independent | YouTube | 2026-11-29 14:49 | 16 |
+| [CVE-2026-125812: WP Rocket RCE Explained](https://www.youtube.com/watch?v=Bh8JpOHDiQs) | SecureTechIn | independent | YouTube | 2026-11-30 05:06 | 49 |
+| [WP Rocket Is Being Hacked Right Now — Check Your Version (CVE-2026-125812)](https://www.youtube.com/watch?v=7EtsnJL9YUo) | Store Armory | independent | YouTube | 2026-12-01 01:01 | 12 |
+| [WP Rocket Flaw Exploited: Update to 3.24.2, Then Check WordPress for Planted Files](https://www.youtube.com/watch?v=szWfqkROvVM) | Patch Watch | independent | YouTube | 2026-12-01 19:40 | 5 |
+| [Django4Shell (CVE-2026-124827): How a GeoDjango Form Field Can Write Files \| Tech News](https://www.youtube.com/watch?v=T5nTXbxOFm4) | CodeInRealLife | independent | YouTube | 2026-12-03 11:35 | 3 |
+| [SAP Confirms Cyberattack Targeting GitHub Source Code \| NewsX World](https://www.youtube.com/watch?v=ToJZA_586PI) | NewsX World | media | YouTube | 2026-11-27 13:26 | 105,793 |
+| [🚨 SAP Hacked? "Project Granite" Explained for Beginners](https://www.youtube.com/watch?v=1iNhx3eheu4) | Liv4IT | independent | YouTube | 2026-11-28 01:44 | 1,624 |
+| [SAP HACKED? Major Cybersecurity Incident \| GitHub Breach, AI Hackers &amp; Data Security Alert!](https://www.youtube.com/watch?v=VXiFUsnhhZU) | Cyberverse Explored | independent | YouTube | 2026-11-28 11:22 | 272 |
+| [SAP Hacked? Code Reportedly Changed: What Is Confirmed and What Is  Not](https://www.youtube.com/watch?v=9zL0QDKse3M) | Hype Inspector | independent | YouTube | 2026-11-27 21:57 | 280 |
+| [SAP Cyberattack Explained: Project Granite, Stolen GitHub Tokens &amp; What To Do](https://www.youtube.com/watch?v=lxnufGFYCew) | Olseatech Solutions | independent | YouTube | 2026-11-29 19:24 | 181 |
+| [Hackers Got Into SAP's Source Code, Possibly With AI](https://www.youtube.com/watch?v=8qoPYqQuIwE) | AI&amp;Other-Tech | independent | YouTube | 2026-11-28 20:30 | 179 |
+| [Q-Dir and DesktopOK Hacked: Official Downloads Planted a Python RAT (How to Check)](https://www.youtube.com/watch?v=Bbrx7_butIU) | Threatium | independent | YouTube | 2026-11-29 20:30 | 26 |
+| [Hackers Infect Official Software Downloads! \| Q-Dir &amp; DesktopOK Malware Alert](https://www.youtube.com/watch?v=H99Hvps1gko) | BreachScopeX | independent | YouTube | 2026-11-27 17:10 | 11 |
+| [Fake 2FA and AI apps on Microsoft Store hide backdoors](https://www.youtube.com/watch?v=hW-fJjVsRZY) | Skillversitas | independent | YouTube | 2026-12-02 10:38 | 4 |
+| [WHATSAPP ISSUES SECURITY WARNING FOR IPHONE USERS](https://www.youtube.com/watch?v=87MtfremHzw) | HornbillTV | independent | YouTube | 2026-12-01 19:22 | 20,427 |
+| [iPhone यूजर्स सावधान! WhatsApp CEO ने जारी की बड़ी चेतावनी, जानें फोन को सेफ रखने के 7 जरूरी उपाय](https://www.youtube.com/watch?v=al3snzuEJKY) | Jagran Josh | media | YouTube | 2026-12-01 18:30 | 2,282 |
+| [iPhone यूजर्स सावधान! एक वेबसाइट से हो सकता है फोन हैक? WhatsApp की बड़ी चेतावनी](https://www.youtube.com/watch?v=u32PdbrWy-g) | Dainik Jagran - दैनिक जागरण | media | YouTube | 2026-12-01 20:30 | 919 |
+| [Apps On Your iPhone, Are Going To Lock Out This Week If You Don't Do This](https://www.youtube.com/watch?v=MC0sTV5PIAU) | Both Sides of the Tech | independent | YouTube | 2026-12-03 04:30 | 430 |
+| [iPhone Hacked? सिर्फ Website खोलने से खतरा! WhatsApp Security Alert, तुरंत करें ये काम](https://www.youtube.com/watch?v=3RaybSvASjU) | News Nation | media | YouTube | 2026-12-01 18:30 | 978 |
+| [Another Password Manager Has Been Hacked – Are Your Passwords Safe?](https://www.youtube.com/watch?v=i-dsUTPx70w) | Tech, Privacy, News  - Explained | independent | YouTube | 2026-12-03 20:14 | 2,816 |
+| [1Password breach: what's new, what I got wrong, and what to do now](https://www.youtube.com/watch?v=Lj3jCJFr1w8) | Defensive Podcasts -  Cyber Security &amp; Infosec. | independent | YouTube | 2026-12-01 10:30 | 13,585 |
+| [Hackers Broke Into 3 Password Managers This Month. Here's What They Actually Got](https://www.youtube.com/watch?v=PJV0SU_nwjU) | ShellCodeX | independent | YouTube | 2026-11-30 22:32 | 278 |
+| [pCloud Pass Was Breached. Hackers Could Reach Encrypted Copies of Your Vault](https://www.youtube.com/watch?v=cJ8M8ZMtnIY) | Intellectual Era Solutions | independent | YouTube | 2026-12-01 10:47 | 21 |
+| [An AI found an 18-year-old bug. Patching it will take months.](https://www.youtube.com/watch?v=gHHBxZbWP3k) | Context Window | independent | YouTube | 2026-12-01 10:58 | 153 |
+| [Two Labs' AIs Found the Same 18-Year-Old Server Bug, Anthropic Says](https://www.youtube.com/watch?v=IHJvGCurbCs) | LLMs Explained | independent | YouTube | 2026-12-01 08:22 | 214 |
+| [Claude Found an 18-Year-Old Firmware Flaw — CVE-2026-97631, Rated 9.5/10](https://www.youtube.com/watch?v=AZ4C5Yt0hqc) | Under 10 Minute Truths | independent | YouTube | 2026-12-01 00:32 | 39 |
+| [PXECUTE: The Pre-Boot Bug Secure Boot Can't Stop](https://www.youtube.com/watch?v=HwluVU4UT8I) | Prompt Injection | independent | YouTube | 2026-12-02 21:22 | 56 |
+| [CVE-2026-127148: CODESYS PLC RCE Explained](https://www.youtube.com/watch?v=HfFRwUhUz-o) | SecureTechIn | independent | YouTube | 2026-12-01 07:58 | 38 |
+
+</GraphTable>
+
+## Method and access limits
+
+We convert source timestamps to IST and exclude items outside the window. We verify vendor and media handles before account searches. X searches cover vendor posts, media posts and security keywords. We page the main searches and add targeted searches. This is a sample, not a complete archive. We review every Cloudflare Radar Zero Wire RSS item. The feed now lives at radar.cloudflare.com/zero-wire/rss. We keep an item when its publish, update or last-reviewed date falls in the window. No item qualifies this week. We rank themes by distinct account and channel names first, then X engagement. Coverage from both vendors and media breaks remaining ties. X engagement adds likes, reposts, replies and quotes. YouTube reach uses watch-page view counts, not search-result estimates. We leave out product launches and mixed breach lists as themes. We list them under also observed. We keep each item in one theme. Some themes group separate incidents by a shared operational concern. We do not add independent posts with fewer than 30 X interactions. We read replies and quotes on the two or three highest-engagement X posts in each theme. We sample one page per endpoint, with up to 25 results. We exclude out-of-window comments, reposts, empty text, unrelated text, abuse and product promotion. We use reviewed keyword rules for English clusters and sentiment. We leave other languages unclassified. Percentages describe the retained sample, not all readers. Samples use exact source fragments and omit usernames. Risk levels and actions come only from cited sources. Actions with the basis type generic are safe general steps, not vendor instructions. We preserve retrieved titles and post text. We do not independently verify every linked article. A source claim remains that source's claim.
+
+- X capture: 2026-12-04 09:12:31 IST to 2026-12-04 09:22:43 IST
+- YouTube capture: 2026-12-04 09:19:09 IST to 2026-12-04 09:19:24 IST
+- Zero Wire capture: 2026-12-04 09:15:52 IST to 2026-12-04 09:15:53 IST
+
+- YouTube comments remain unread. Watch-page retrieval does not provide a usable comment collection. Comment analysis uses X only.
+- Transcript fetches fail with HTTP 429 for CBC News: The National, NewsX World, Fox News and SecureTechIn.
+- We retry each failed transcript once. Their titles, descriptions and watch-page metadata remain available.
+- We retrieve transcripts for Better Stack, CBC News, HornbillTV, Defensive Podcasts, Future Road and Context Window.
+- We do not fetch every video transcript.
+- YouTube search results contain relative dates, and some titles change before the watch-page capture. Only watch-page dates, titles and views enter the source index.
+- Some YouTube searches return no results data, including one search about Iranian attacks on water systems.
+- Cloudflare Radar Zero Wire moves from /security/zero-wire to /zero-wire. The old address redirects to the new one.
+- No Zero Wire RSS item has a publish, update or last-reviewed date in this window. The brief has no Zero Wire sources.
+- Comment sampling reaches different totals per theme. Four themes stay below 50 comments. The source file records the real count.
+- Some X threads contain more pages. We do not claim complete reply or quote coverage.
+- X returns some reply and quote pages without conversation IDs. We match those pages to parent posts by reply and quote references.
+- X returns many replies without a language code. We use a short English word check for those replies.
+- X returns long posts as note text. We classify with the note text and keep the standard post text in the source index.
+- We do not retrieve the full articles behind every X link. Claims remain attributed to the retrieved posts.
+
+- Breach reports form a mixed cluster with five accounts and 913 X interactions. It covers Foxconn, JERA, Boston Scientific, Osaic Wealth, AFP and the Port of Rotterdam.
+- This mixed breach cluster ties the ICS theme on accounts and has more engagement. We keep it out because it has no single storyline.
+- Enterprise software flaws stay outside the themes. They include Erlang/OTP CVE-2026-124286, a RabbitMQ OAuth2 flaw and HPE Networking Central hard-coded credentials.
+- BleepingComputer reports Entra ID MFA checks, zero-click data theft in Microsoft 365 Copilot and device-code phishing in 305 Entra tenants.
+- The UK announces a ransomware payment ban for public sector organizations, per BleepingComputer and The Record.
+- Zero Wire lists thirteen RSS items. The newest items date from November 18 and 19, before this window.
+- Some multi-topic news videos cover several themes. They stay outside the themes because they have no single primary subject.
