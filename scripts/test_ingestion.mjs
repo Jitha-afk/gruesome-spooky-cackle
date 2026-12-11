@@ -39,7 +39,7 @@ import {
   windowLabel,
   withPositionalRanks,
 } from "../lib/brief.mjs"
-import { LIMITS, checkWeek } from "../lib/check.mjs"
+import { LIMITS, WEEK_TITLE, checkWeek } from "../lib/check.mjs"
 import { loadSchema, schemaErrors } from "../lib/schema.mjs"
 
 const ROOT = path.join(import.meta.dirname, "..")
@@ -151,6 +151,22 @@ test("the examples and every published week match the schema", () => {
   assert.deepEqual(describe(schemaErrors(COMPLETE)), [])
   assert.deepEqual(describe(schemaErrors(MINIMAL)), [])
   for (const week of weekFolders()) assert.deepEqual(describe(schemaErrors(week.data)), [], week.name)
+})
+
+test("every published week and example uses the one week title", () => {
+  assert.equal(COMPLETE.meta.title, WEEK_TITLE)
+  assert.equal(MINIMAL.meta.title, WEEK_TITLE)
+  for (const week of weekFolders()) assert.equal(week.data.meta.title, WEEK_TITLE, week.name)
+})
+
+test("a week title other than WEEK_TITLE is an error that names the fix", () => {
+  for (const title of ["Weekly cybersecurity threat-intel brief", "Weekly threat intel report", "weekly cybersecurity threat-intel report", `${WEEK_TITLE} `]) {
+    const data = structuredClone(COMPLETE)
+    data.meta.title = title
+    const [finding] = gateErrors(data).filter((item) => item.path === "meta.title")
+    assert.ok(finding, title)
+    assert.ok(finding.message.includes(JSON.stringify(WEEK_TITLE)), finding.message)
+  }
 })
 
 test("complete.json passes the gate with no warnings and uses every optional field", () => {
