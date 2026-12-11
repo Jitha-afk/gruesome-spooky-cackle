@@ -28,6 +28,7 @@ import {
   heroLead,
   whyText,
 } from "../lib/brief.mjs"
+import { WEEK_TITLE } from "../lib/check.mjs"
 import { logIntensityLevel } from "../lib/scale.mjs"
 import { ACCENT_KEY, DEFAULT_ACCENT, accentBoot, accents } from "../lib/accent.mjs"
 
@@ -207,7 +208,7 @@ test("week graphs use only data.json", () => {
   assert.equal(stats.sources, data.meta.counts.x_posts + data.meta.counts.youtube_videos)
   assert.equal(stats.exploited, 7)
   assert.equal(stats.cves, 8)
-  assert.equal(data.meta.title, "Weekly threat intel report")
+  assert.equal(data.meta.title, WEEK_TITLE)
   const heat = heatmapModel(data)
   assert.deepEqual(heat.columns, ["Fri", "Sat", "Sun", "Mon", "Tue", "Wed", "Thu"])
   assert.equal(heat.rows.length, 10)
