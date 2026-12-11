@@ -7,6 +7,7 @@
     "build": "node scripts/build_site.mjs",
     "test": "node --test scripts/test_brief.mjs scripts/test_ingestion.mjs",
     "test:site": "node --test scripts/test_site.mjs",
+    "test:phone": "node --test scripts/test_phone.mjs",
     "check:week": "node scripts/check_week.mjs",
     "lint": "eslint"
   },
@@ -34,6 +35,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.3",
+    "playwright": "^1.65.2",
     "tailwindcss": "^4",
     "typescript": "^5"
   },

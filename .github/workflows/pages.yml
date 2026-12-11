@@ -113,6 +113,12 @@ jobs:
       - name: Test built site
         run: node --test scripts/test_site.mjs
 
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps chromium
+
+      - name: Test phone layout
+        run: node --test scripts/test_phone.mjs
+
       - name: Configure Pages
         if: github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v6
