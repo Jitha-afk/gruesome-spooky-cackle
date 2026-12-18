@@ -2366,7 +2366,7 @@
     },
     {
       "rank": 8,
-      "key": "supplychain",
+      "key": "devsupply",
       "name": "Attackers compromise GitHub, Redis and software update channels",
       "short_name": "Supply chain",
       "why_line": "GitHub confirms customer data exposure, and attackers hijack Redis accounts to target a signing key.",
@@ -2999,7 +2999,7 @@
       "yt_views": 5728
     },
     {
-      "key": "supplychain",
+      "key": "devsupply",
       "name": "Attackers compromise GitHub, Redis and software update channels",
       "short_name": "Supply chain",
       "accounts": 7,
@@ -6460,7 +6460,7 @@
         "quotes": 77
       },
       "engagement": 1576,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null,
       "note_text": "‼️ BREAKING: GitHub confirms enterprise customer data was exposed in its May supply chain breach.\n\n→ ~4,300 internal repositories stolen\n→ Customer contact and administrative data exposed\n→ Enterprise Server signing key compromised\n\nFull breach details ↓ https://t.co/F3H4Fom6ai"
     },
@@ -6482,7 +6482,7 @@
         "quotes": 37
       },
       "engagement": 712,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": "https://pbs.twimg.com/media/HZqX6iBawAA4pHy.jpg"
     },
     {
@@ -6503,7 +6503,7 @@
         "quotes": 11
       },
       "engagement": 400,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": "https://pbs.twimg.com/media/HZrtDaIbYAAlnZs.jpg",
       "note_text": "🚨 UPDATE: Redis confirms the GitHub supply chain attack exposed customer data.\n\nThe attacker stole 8.4 MB of backup data from 26 customer databases using a compromised access key.\n\nGitHub Actions was disabled across 208 repositories. Investigation ongoing.\n\nRead: https://t.co/C16mEcrEQq"
     },
@@ -6525,7 +6525,7 @@
         "quotes": 7
       },
       "engagement": 228,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null,
       "note_text": "Microsoft’s investigation into the supply chain attack involving the SerDia diagnostic software updater, initially reported by Field Effect, suggests that the threat actor used an agentic offensive framework (AOF), potentially an ARTEX derivative, to deliver credential-stealing malware across hundreds of organizations. https://t.co/ARHT0E7gBi\n\nThe threat actor revised and redelivered the collection script seven times in under two hours, a pace consistent with agentic tooling. Each revision was delivered through the compromised updater, allowing the threat actor to change and rerun credential collection logic on affected devices at scale without a new intrusion step.\n\nThis blog provides technical analysis, Microsoft Defender detections, hunting queries, and IOCs, with guidance to contain affected devices, disable the affected updater, remove persistence, rotate credentials, and revoke potentially exposed sessions."
     },
@@ -6547,7 +6547,7 @@
         "quotes": 6
       },
       "engagement": 100,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null
     },
     {
@@ -6568,7 +6568,7 @@
         "quotes": 2
       },
       "engagement": 71,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null
     },
     {
@@ -6589,7 +6589,7 @@
         "quotes": 1
       },
       "engagement": 43,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": "https://pbs.twimg.com/media/HZsSy0xXQAEqUlI.jpg"
     },
     {
@@ -6610,7 +6610,7 @@
         "quotes": 0
       },
       "engagement": 13,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null
     },
     {
@@ -6631,7 +6631,7 @@
         "quotes": 0
       },
       "engagement": 11,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": null
     },
     {
@@ -6650,7 +6650,7 @@
         "views": 10
       },
       "engagement": 10,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": "https://i.ytimg.com/vi/B4yICW4phMc/hqdefault.jpg"
     },
     {
@@ -6669,7 +6669,7 @@
         "views": 4
       },
       "engagement": 4,
-      "theme": "supplychain",
+      "theme": "devsupply",
       "image": "https://i.ytimg.com/vi/0kQXr3YhF1U/hqdefault.jpg"
     },
     {
