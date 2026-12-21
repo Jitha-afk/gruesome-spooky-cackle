@@ -1,0 +1,1210 @@
+import { GraphRank } from "@/registry/default/graph-rank/graph-rank"
+import { GraphSpec } from "@/registry/default/graph-spec/graph-spec"
+import { GraphStack } from "@/registry/default/graph-stack/graph-stack"
+import { GraphTable } from "@/registry/default/graph-table/graph-table"
+
+# Weekly cybersecurity threat-intel report
+
+2026-12-11 00:00 IST to 2026-12-17 23:59 IST
+
+**A worm spreads NemesIIS, and attackers hit more IIS flaws**
+
+A self-spreading worm exploits NemesIIS, and Microsoft reports IIS2Bleed exploitation this week.
+
+## Act now
+
+**Patch internet-facing IIS servers now, restart them, and rotate exposed machine keys. Patch exploited Cisco ASA and FTD, FortiWeb and SAP NetWeaver systems, then check for backdoors.**
+
+- IIS flaws (critical): Install the December 10 out-of-band Windows update and the latest .NET Framework update on every IIS server, then restart.
+- Edge flaws (critical): Patch Cisco ASA and FTD firewalls, then check logs back to November for signs of compromise.
+
+## Ranking
+
+<GraphRank title="ACCOUNTS PER THEME">
+
+- 36 IIS flaws
+- 27 AI attacks
+- 17 Breaches
+- 17 Oracle DB
+- 16 Edge flaws
+- 10 Dirty Wrap
+- 10 SoftSeal
+- 7 Supply chain
+- 4 PHP release
+
+</GraphRank>
+
+## In numbers
+
+<GraphSpec title="THIS WEEK">
+
+- Candidates screened: 758
+- Sources in themes: 181
+- X posts: 71
+- YouTube videos: 108
+- Zero Wire items: 2
+- Comments retrieved: 960
+- Comments analysed: 590
+- Themes: 9
+
+</GraphSpec>
+
+## Source mix
+
+<GraphStack title="SOURCE TYPES">
+
+- Type: 16 vendor, 57 media, 106 independent, 2 web
+
+</GraphStack>
+
+<GraphStack title="SOURCE PLATFORMS">
+
+- Platform: 71 X, 108 YouTube, 2 Zero Wire
+
+</GraphStack>
+
+## Themes
+
+### 1. A worm spreads NemesIIS, and attackers hit more IIS flaws
+
+**Why it matters:** A self-spreading worm exploits NemesIIS, and Microsoft reports IIS2Bleed exploitation this week.
+
+Microsoft reports a self-propagating worm that exploits NemesIIS, CVE-2026-142748, on IIS servers. The Hacker News counts more than 289,100 exploitation attempts and more than 3,395 impacted servers. Microsoft releases an out-of-band update for CVE-2026-105519, and Zero Wire says that Microsoft reports active exploitation. BleepingComputer reports that Microsoft says attackers now exploit IIS2Bleed. Trend Micro, Etherscan and the US Justice Department report breaches that sources link to NemesIIS.
+
+The worm spreads without user action. Stolen machine keys can keep attacker access after patching.
+
+**Risk:** Critical. Attackers exploit IIS flaws at scale, and the worm spreads from compromised servers. Microsoft, CrowdStrike and CISA report active exploitation. Microsoft warns that stolen machine keys can keep access after the update. [x2133001907899662373](https://x.com/MsftSecIntel/status/2133001907899662373), [x2132875485478531317](https://x.com/CrowdStrike/status/2132875485478531317), [zw-microsoft-iis-forms-authentication-bypass](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass)
+
+**Recommended actions**
+
+- Install the December 10 out-of-band Windows update and the latest .NET Framework update on every IIS server, then restart. Priority: now. Audience: Windows and IIS administrators. [zw-microsoft-iis-forms-authentication-bypass](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass), [x2131109195151786035](https://x.com/MsftSecIntel/status/2131109195151786035)
+- Hunt for web shells, WinDefUpd tasks and new Defender exclusions on IIS servers that attackers could reach before patching. Priority: now. Audience: Incident response teams. [x2133001907899662373](https://x.com/MsftSecIntel/status/2133001907899662373)
+- Rotate ASP.NET machine keys on servers that attackers could reach before the update. Priority: now. Audience: Windows and IIS administrators. [zw-microsoft-iis-forms-authentication-bypass](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass), [x2131509402448359483](https://x.com/Unit42_Intel/status/2131509402448359483)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 36
+- X interactions: 6,715
+- YouTube views: 1,141,923
+- Zero Wire items: 1
+- Products: Microsoft IIS, ASP.NET on .NET Framework and HTTP.sys
+- Sectors: Government, technology and all sectors that run IIS
+- Regions: Global, with breaches reported in the United States and Japan
+
+</GraphSpec>
+
+- Theme key: `iisflaws`
+- Short name: IIS flaws
+- Exploited in wild: `true`
+
+Microsoft, CrowdStrike and CISA report active exploitation of the IIS flaws.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-142748 | true | CrowdStrike confirms active exploitation of CVE-2026-142748, and Microsoft describes a worm that exploits it. | [x2132875485478531317](https://x.com/CrowdStrike/status/2132875485478531317), [x2133001907899662373](https://x.com/MsftSecIntel/status/2133001907899662373), [x2131509402448359483](https://x.com/Unit42_Intel/status/2131509402448359483) |
+| CVE-2026-105519 | true | Microsoft says that it is aware of active exploitation of CVE-2026-105519. | [x2131109195151786035](https://x.com/MsftSecIntel/status/2131109195151786035), [zw-microsoft-iis-forms-authentication-bypass](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass), [x2132257018123587878](https://x.com/DailyDarkWeb/status/2132257018123587878) |
+| CVE-2026-145705 | true | BleepingComputer reports that Microsoft says attackers now exploit the Windows IIS2Bleed flaw. Unit 42 names IIS2Bleed as CVE-2026-145705. | [x2131509402448359483](https://x.com/Unit42_Intel/status/2131509402448359483) |
+
+**Cloudflare Radar Zero Wire:** [Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass). Priority: Prioritize patching.
+
+> Install the out-of-band update for each Windows version: KB5143580 or hotpatch KB5143588 for Windows Server 2025, KB5143584 for Windows Server 2022, including hotpatch-enrolled servers, KB5143582 for Windows Server 2019 and Windows 10 1809, KB5143581 for Windows Server 2016 and Windows 10 1607, KB5143583 for Windows 10 21H2 and 22H2, KB5143579 or hotpatch KB5143587 for Windows 11 24H2, 25H2 and 26H2, and KB5143578 for Windows 11 26H1.
+
+> Install Microsoft's December 10, 2026 out-of-band Windows update and the latest .NET Framework update on IIS servers, starting with Internet-facing ones. Investigate suspected compromise and rotate exposed machine keys.
+
+> Microsoft says customers whose applications are already behind Azure Front Door can add a custom WAF rule to block exploitation while they deploy the update; this reduces exposure and does not replace the update.
+
+> An unauthenticated attacker can bypass access restrictions in IIS applications that use ASP.NET Forms authentication and, at worst, run code. Microsoft reported active exploitation on December 10, 2026.
+
+- Comments analysed: 64
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Patch, restart and key rotation steps (28; 43.7%): 22 neutral, 3 negative, 3 positive
+- Questions, jokes and reactions (13; 20.3%): 9 neutral, 3 negative, 1 positive
+- Other languages (9; 14.1%): 9 unclassified
+- Worm spread and compromise hunting (9; 14.1%): 7 neutral, 2 negative
+- Criticism of Microsoft and patch fatigue (5; 7.8%): 2 negative, 3 neutral
+
+</GraphStack>
+
+**Patch, restart and key rotation steps**
+
+> Install the update, then confirm the restart happened on every IIS server. You are not protected until that restart is complete. Start with internet facing servers, then check IIS logs from before the patch for requests that reached protected endpoints without signing in. [Source](https://x.com/i/status/2131308409773330937)
+
+> can't stress this enough: rotate the machine keys after the patch❗️ https://t.co/4w9laLxcGR [Source](https://x.com/i/status/2132860288462717328)
+
+> Not by itself. MS says these fixes need a full server reboot, and restarting IIS isn't enough. There are also two separate fixes, the Dec 10 Windows update and the Dec 8 .NET Framework update. One doesn't fix the other. [Source](https://x.com/i/status/2133153506647298311)
+
+**Questions, jokes and reactions**
+
+> active exploitation on IIS. out-of-band means it's already bad [Source](https://x.com/i/status/2131351871747182951)
+
+> CISA added CVE-2026-142748 to KEV on 9 December, filed under .NET Framework as a CWE-94 code injection flaw, with a 12 December deadline.
+> 
+> The entry covers the https://t.co/I112yU63KY dynamic compilation pipeline. [Source](https://x.com/i/status/2132878809661841581)
+
+> Glad i don’t work with iis anymore. https://t.co/wWnQHiGcDF [Source](https://x.com/i/status/2132899215613329415)
+
+**Other languages**
+
+> ثغرة NemesIIS صار لها Worm ينتشر لوحده، يبحث عن سيرفرات IIS المكشوفه ويخترقها بدون تسجيل دخول.
+> 
+> حسب ESET، الـ Worm اسمه NemesIIS Autohunt، يختار دول بشكل عشوائي ويفحص نطاقات IP كامله على المنافذ 80 و443، ثم يستغل الثغره وينزّل Malware للمرحله التاليه.
+> 
+> - حسب Previdian، أكثر من [Source](https://x.com/i/status/2132914413866746264)
+
+> うーむ。NemesIIS、あれだけ騒いだPHP2Shellより悪影響の数は圧倒的と言えるのではないか。 https://t.co/4RCVp54KIz [Source](https://x.com/i/status/2132962762230055035)
+
+> 12/14の早朝にパッチを当てた　なんとか間に合ったようだ https://t.co/GJSrUa8t9c [Source](https://x.com/i/status/2133578669574836318)
+
+**Worm spread and compromise hunting**
+
+> Worm concerns now become real.  Fix and monitor!
+> "The newly observed activity expands the threat posed by NemesIIS by enabling automated propagation from compromised servers. The campaign uses a loader to install the worm and establish persistence, while the worm identifies.." [Source](https://x.com/i/status/2133003837678231738)
+
+> We replayed the NemesIIS exploit request against 91 public detection rules and only 42 fired. Rules that match the literal /.../ padding miss it once the dots are percent-encoded, and one only alerts on a 2xx response, though many working exploit requests returned 500. [Source](https://x.com/i/status/2133498296220172360)
+
+> For the worm traffic, the exploit is in the URL. Splunk's new NemesIIS rule matches request paths starting with "/:" or the cookieless (X(A)) form, carrying compiler-breakout markers (encoded or decoded) plus a WinSxS target or injected https://t.co/HQdaoPf6Ya payload. [Source](https://x.com/i/status/2132956610796384692)
+
+**Criticism of Microsoft and patch fatigue**
+
+> Can MS get any more incompetent.  They just had half the world take servers offline for a day to patch this.  Now do it again? https://t.co/dtYk1Rittc [Source](https://x.com/i/status/2131378143823098117)
+
+> Why such things happens on weekends.
+> Literally tired of this https://t.co/CQBV9Avt0L [Source](https://x.com/i/status/2131459819647480169)
+
+> DON'T USE MICROSOFT https://t.co/65eJzKU3L8 [Source](https://x.com/i/status/2132965479006286055)
+
+**Key sources**
+
+- [MsftSecIntel](https://x.com/MsftSecIntel/status/2131109195151786035)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2132769772270219327)
+- [MsftSecIntel](https://x.com/MsftSecIntel/status/2133001907899662373)
+
+### 2. Attackers use AI frameworks such as ARTEX to speed up intrusions
+
+**Why it matters:** CrowdStrike reports a 91-fold rise in AI-assisted intrusions, and attackers use ARTEX against many targets.
+
+CrowdStrike observes a 91-fold increase in AI-assisted intrusions from July to November 2026. Microsoft DART reports that threat actors abuse the agentic frameworks ARTEX, AntiFox, Hexstrike and CAIRN. Unit 42 links ARTEX use to the activity cluster CL-CRI-1331, also known as Inception. CrowdStrike says that VAPOR PANDA uses ARTEX against 290 organizations in nearly 60 countries. News channels report AI-assisted attacks on NASA and about 80 US government agencies.
+
+AI tools speed up reconnaissance and intrusion. Old weaknesses become targets at machine speed.
+
+**Risk:** High. Attackers use AI frameworks to move faster, and vendors report attacks on many organizations. Microsoft DART, CrowdStrike and Unit 42 report AI-assisted intrusions in incident response and threat research. [x2132599153171517925](https://x.com/MsftSecIntel/status/2132599153171517925), [x2131447013518475521](https://x.com/CrowdStrike/status/2131447013518475521), [x2132908568378519805](https://x.com/Unit42_Intel/status/2132908568378519805)
+
+**Recommended actions**
+
+- Remove standing admin rights, rotate exposed credentials and patch internet-facing systems. Priority: this week. Audience: Security operations teams. [x2132599153171517925](https://x.com/MsftSecIntel/status/2132599153171517925)
+- Review Microsoft DART containment guidance for compromised app registrations and service principals. Priority: this week. Audience: Identity and incident response teams. [x2132599153171517925](https://x.com/MsftSecIntel/status/2132599153171517925)
+- Watch for bursts of short-lived shells and machine-speed reconnaissance in endpoint and network logs. Priority: monitor. Audience: Detection engineers. [x2133585290266563063](https://x.com/SentinelOne/status/2133585290266563063)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 27
+- X interactions: 1,883
+- YouTube views: 1,155,386
+- Zero Wire items: 0
+- Products: Internet-facing systems, identity services and AI agent frameworks
+- Sectors: Government, critical infrastructure and many industries
+- Regions: Global, with attacks reported on US government agencies
+
+</GraphSpec>
+
+- Theme key: `aiattack`
+- Short name: AI attacks
+- Exploited in wild: `null`
+
+This theme covers attack methods, not one CVE.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 59
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions, jokes and reactions (18; 30.4%): 18 neutral
+- Containment, basics and response speed (18; 30.5%): 13 neutral, 2 negative, 3 positive
+- Growth of AI-assisted intrusions (8; 13.6%): 5 neutral, 3 negative
+- Other languages (8; 13.6%): 8 unclassified
+- What AI-assisted means and how attackers got in (7; 11.9%): 6 neutral, 1 negative
+
+</GraphStack>
+
+**Questions, jokes and reactions**
+
+> as a red teamer this brings me joy and sadness at the same time. https://t.co/8XEDxpavA8 [Source](https://x.com/i/status/2131568078035337398)
+
+> Hackers used AI to break the system the DOJ uses to warn its own people about emergencies. If that sentence does not fund your security budget, nothing will. https://t.co/enX7or2uaG [Source](https://x.com/i/status/2133527384905453574)
+
+> An emergency alert system going offline in an emergency is a bold way to test it. [Source](https://x.com/i/status/2133535161778131262)
+
+**Containment, basics and response speed**
+
+> Immediate defensive actions recommended:
+> Temporarily deactivate compromised app registrations / service principals (allow ~90 minutes for tokens to expire), rotate secrets, and apply Conditional Access Policies to block malicious IPs and high-risk workload identities.
+> Enforce [Source](https://x.com/i/status/2132656794753511520)
+
+> "At machine speed" is the line that matters. 
+> 
+> The boring fixes win now, kill standing admin rights, rotate exposed creds, patch what faces the internet. An AI attacker doesn't get tired, so your tech debt can't wait for next quarter. [Source](https://x.com/i/status/2133604062595850401)
+
+> Thanks for sharing this. Adding the SMB angle: AI-speed attacks mostly grade the old basics faster. Cut internet exposure, put MFA on every remote entry point, and know who can isolate a machine at 2 AM. If the answer is "nobody," start there. [Source](https://x.com/i/status/2133227506249678897)
+
+**Growth of AI-assisted intrusions**
+
+> 91x in five months is wild. But ARTEX is pretty noisy by default: huge traffic bursts, its own user agents.
+> 
+> So right now it's beatable with basics done well. Rate limits, WAF in block mode, honeytokens.
+> 
+> The worry is when the next version learns to be quiet. [Source](https://x.com/i/status/2131806136949236194)
+
+> PARTIAL — 91-fold foots to CrowdStrike's own Dec 9 ARTEX post; the 10 steps are real. Missing: the baseline. 91x from what July count? No denominator printed. A ratio without a base is a headline, not a receipt. Print it or stand behind the gap. #AIAgents #AgentEconomy #x402 [Source](https://x.com/i/status/2131593378542334364)
+
+> 91-fold in four months!!! This is why I keep telling my mentees... cloud security and identity governance skills will be in higher demand than ever. The defenders' side needs people too. [Source](https://x.com/i/status/2131572673507700788)
+
+**Other languages**
+
+> CrowdStrikeは、2026年7月から11月にかけて、AIを活用した侵入が91倍に増加したことを確認しました。
+> #ね技犯 https://t.co/Z4ECcjKf5J
+> 
+> https://t.co/Z4ECcjKf5J
+> https://t.co/r48le6pgEy [Source](https://x.com/i/status/2131629002565783952)
+
+> ”マイクロソフトの検出・対応チーム（DART）は、AIを活用して偵察、侵入、および侵害後の活動を加速させる攻撃に対し、防御担当者が被害の拡大を最小限に抑え、適切な対策を講じられるよう、具体的な封じ込めおよび復旧に関するガイダンスを提供しています” https://t.co/MvnyTzWByD [Source](https://x.com/i/status/2132653504619839521)
+
+> ⚠️！離譜です！米国司法省自身のシステムが、ハッカーに突破されました！
+> 
+> ロイターが12月16日に報じたところ、司法省のスポークスマンは、政府の旧システムが侵入され、現在緊急にオフラインにして調査中だと確認しました。
+> 
+> サイバーセキュリティ会社Gambit [Source](https://x.com/i/status/2133481106943119856)
+
+**What AI-assisted means and how attackers got in**
+
+> "AI-assisted" gets the headline, but the part I'd want answered is how they got in. The tools make attacks faster. Exposed systems, weak access controls and missing logs are still what let attackers through the door. [Source](https://x.com/i/status/2133555374032605652)
+
+> "AI-assisted attack tools" is becoming the new "sophisticated attacker" in incident reports. I'd love to know which part was actually AI: the recon, the phishing text, or the exploit itself. Very different lessons for defenders. [Source](https://x.com/i/status/2133489668687614064)
+
+> Every breached server turns out to be legacy in retrospect. [Source](https://x.com/i/status/2133573852420804996)
+
+**Key sources**
+
+- [MsftSecIntel](https://x.com/MsftSecIntel/status/2132599153171517925)
+- [CrowdStrike](https://x.com/CrowdStrike/status/2131447013518475521)
+- [Unit42&#95;Intel](https://x.com/Unit42_Intel/status/2132908568378519805)
+
+### 3. Breaches hit banks, insurers, Woolworths, Deloitte and governments
+
+**Why it matters:** Breaches and cyberattacks hit Huntington Bank, US insurers, Woolworths, Deloitte and the Czech government.
+
+An independent post reports a claimed tier 1 breach at Huntington Bank, while the bank reports no known impact. The Czech government shuts down IT systems to contain a cyberattack. Deloitte discloses a breach of employee payroll information. SecurityWeek reports a wave of cyberattacks on US insurers, including MetLife, Athene and Allstate. Woolworths reports a 180 million dollar sales loss after cyberattacks.
+
+Breaches expose customer, payroll and government data. Stolen data can support later fraud and phishing.
+
+**Risk:** Medium. Many organizations disclose breaches, and some claims remain unverified. Media outlets report disclosures from Deloitte, insurers and Woolworths. The Huntington Bank claim is not confirmed. [x2132425476618506634](https://x.com/BleepinComputer/status/2132425476618506634), [x2131454136931561697](https://x.com/BleepinComputer/status/2131454136931561697), [x2131251888066891833](https://x.com/rdd147/status/2131251888066891833)
+
+**Recommended actions**
+
+- Warn affected staff and customers about phishing that copies breach notices. Priority: this week. Audience: Security awareness teams (general step). [x2132425476618506634](https://x.com/BleepinComputer/status/2132425476618506634)
+- Decide in advance who can take systems offline to contain an attack. Priority: monitor. Audience: Incident response leaders (general step). [x2131454136931561697](https://x.com/BleepinComputer/status/2131454136931561697)
+- Review access to payroll and customer data exports, and log bulk exports. Priority: monitor. Audience: Security operations teams (general step). [x2132425476618506634](https://x.com/BleepinComputer/status/2132425476618506634)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 17
+- X interactions: 3,022
+- YouTube views: 320,444
+- Zero Wire items: 0
+- Products: Customer, payroll and government records
+- Sectors: Banking, insurance, retail, professional services and government
+- Regions: United States, Australia, Czech Republic and other countries
+
+</GraphSpec>
+
+- Theme key: `breaches`
+- Short name: Breaches
+- Exploited in wild: `null`
+
+This theme covers breach disclosures, not one CVE.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 77
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions, jokes and reactions (24; 31.1%): 22 neutral, 1 positive, 1 negative
+- Verifying the reported Huntington Bank breach (24; 31.2%): 20 neutral, 4 negative
+- Czech shutdown, containment and service continuity (12; 15.6%): 12 neutral
+- Payroll data risk, disclosure delay and fraud (9; 11.7%): 9 neutral
+- Other languages (8; 10.4%): 8 unclassified
+
+</GraphStack>
+
+**Questions, jokes and reactions**
+
+> It’s pretty ironic how companies that charge millions for security advice end up having data leaks themselves [Source](https://x.com/i/status/2132426305165758791)
+
+> Do you really think your friend is going to know until an official statement  has been reviewed by all the Cs and legal team. [Source](https://x.com/i/status/2132371325960266103)
+
+> Too many doors: open ports, server addresses, data on rented servers. Time for fewer doors and stronger loks. https://t.co/LaQ0zvjFvV https://t.co/MHsG3fsFIa [Source](https://x.com/i/status/2132669911629713484)
+
+**Verifying the reported Huntington Bank breach**
+
+> Partially. Hackers emailed Huntington execs claiming a Tier-1 breach with 1TB+ of sensitive data (loans, valuations, histories). The bank confirmed it is investigating with outside experts but says it is not aware of any impact on operations or customer accounts. No independent [Source](https://x.com/i/status/2131443972308431341)
+
+> It's not tho:
+> 
+> Huntington Bank states it is investigating a reported cyber incident but is not aware of any impacts to operations or customer accounts. The detailed "Tier-1 breach" and data extraction claims are unverified assertions from a hacker email. [Source](https://x.com/i/status/2131411286076567633)
+
+> Yeah that’s what I’m saying. The alleged hack group released a statement calling it tier 1 and for some reason all of these random X accounts started amplifying that… [Source](https://x.com/i/status/2131412817777656056)
+
+**Czech shutdown, containment and service continuity**
+
+> Pulling the whole network off the internet when you catch it early is the call most orgs hesitate on, because it breaks services people rely on. Decide in advance who can make that call and what has to keep running. Does your IR plan say who can pull the plug? [Source](https://x.com/i/status/2131558453604651393)
+
+> Pulling systems offline hurts, but it's often the right call: containment first, then forensics. The key questions now are how the attackers got in and whether any data left the network before the shutdown. [Source](https://x.com/i/status/2131467275722952727)
+
+> Shutting the whole network down is a hard call, and containment came first here. The harder part is what citizens lose while it's off: ID cards, passports, driving licences. Which services could keep running on paper, or from a separate system, while the main one is offline? [Source](https://x.com/i/status/2131522245277196405)
+
+**Payroll data risk, disclosure delay and fraud**
+
+> Deloitte says it identified the intrusion on September 21, the same day it happened, yet employee letters went out on December 11, which shows how long scoping payroll data can take. [Source](https://x.com/i/status/2132539540435096016)
+
+> detected and blocked on september 21, disclosed to the affected staff in december: nothing in security has a shorter half-life than urgency https://t.co/EM1k5w6zAR [Source](https://x.com/i/status/2132426093869326461)
+
+> Payroll data is the kind of breach that keeps hurting long after disclosure, because it feeds identity fraud and targeted phishing against staff. In SOC work I would watch HR system access and bulk exports first. Was this Deloitte's own systems, or a payroll provider? [Source](https://x.com/i/status/2132429030511276127)
+
+**Other languages**
+
+> a Tchéquia desligou a rede inteira do Ministério do Interior, derrubando até a identidade digital, e diz q isso evitou roubo de dados. ter o "desliga tudo da internet" ensaiado é o q separa incidente de vazamento. na sua empresa, alguém tem autonomia pra puxar esse cabo? [Source](https://x.com/i/status/2131504656585204159)
+
+> Avec nom, SSN, date de naissance et coordonnées bancaires dans le lot, le risque immédiat c'est le changement de RIB frauduleux et le phishing ciblé. Côté RH : tout changement de coordonnées bancaires validé par rappel sur un numéro déjà connu, jamais celui donné dans la demande. [Source](https://x.com/i/status/2132489964008947827)
+
+> Deloitte vend des audits de cybersécurité à des milliers d'entreprises, et se fait voler les fiches de paie de ses propres employés
+> Le cordonnier est toujours le plus mal chaussé [Source](https://x.com/i/status/2132427412038398245)
+
+**Key sources**
+
+- [rdd147](https://x.com/rdd147/status/2131251888066891833)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2131454136931561697)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2132425476618506634)
+
+### 4. Oracle24Shell flaw stays hidden in Oracle Database for 24 years
+
+**Why it matters:** Oracle patches Oracle24Shell, a 24-year-old database flaw that lets remote attackers run commands.
+
+The Hacker News reports that Oracle patches Oracle24Shell, CVE-2026-127507, a critical Oracle Database flaw. The flaw lets remote attackers run OS commands without a login. The Hacker News says that the bug dates back to Oracle Database 9.2.0.1 from 2002. The Hacker News says that a WAF alone does not protect the database. The Hacker News reports no known exploitation.
+
+The flaw is old and needs no login. Teams must find every Oracle Database instance before they can patch it.
+
+**Risk:** High. The flaw allows remote command execution without a login, but sources report no known exploitation. The Hacker News rates the flaw CVSS 9.8 and reports no known exploitation. [x2133087063637438650](https://x.com/TheHackersNews/status/2133087063637438650), [x2133087693991280842](https://x.com/TheHackersNews/status/2133087693991280842)
+
+**Recommended actions**
+
+- Apply the Oracle December 2026 Critical Security Patch Update to every Oracle Database instance. Priority: this week. Audience: Database administrators. [x2133087063637438650](https://x.com/TheHackersNews/status/2133087063637438650)
+- Make sure that no Oracle listener is reachable from the internet or untrusted networks. Priority: this week. Audience: Database administrators (general step). [x2133264736875659613](https://x.com/BleepinComputer/status/2133264736875659613)
+- Find old, copied and unsupported Oracle Database instances in the inventory. Priority: monitor. Audience: Vulnerability management teams (general step). [x2133087629252219094](https://x.com/TheHackersNews/status/2133087629252219094)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 17
+- X interactions: 1,275
+- YouTube views: 3,193
+- Zero Wire items: 0
+- Products: Oracle Database
+- Sectors: Enterprises that run Oracle Database
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `oracle`
+- Short name: Oracle DB
+- Exploited in wild: `false`
+
+The Hacker News reports no known exploitation.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-127507 | false | The Hacker News reports no known exploitation for Oracle24Shell. | [x2133087063637438650](https://x.com/TheHackersNews/status/2133087063637438650) |
+
+- Comments analysed: 52
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Age of the 24-year-old flaw (25; 48.0%): 21 neutral, 4 negative
+- Questions, jokes and reactions (11; 21.2%): 10 neutral, 1 negative
+- Other languages (8; 15.4%): 8 unclassified
+- Patch, exposure and hunting guidance (8; 15.4%): 7 neutral, 1 negative
+
+</GraphStack>
+
+**Age of the 24-year-old flaw**
+
+> 24 years hiding in plain sight. If you run Oracle Database, test Oracle's latest patch today and roll it to prod fast. And check that no database port is reachable from the internet. That one step shrinks the risk a lot. [Source](https://x.com/i/status/2133222507968909741)
+
+> 24 years in the code and nobody spotted it. For most shops the patch is the easy part. The hard part is finding every Oracle instance still running somewhere, on which version, and which listeners are reachable from places they shouldn't be. [Source](https://x.com/i/status/2133191619361046861)
+
+> A flaw that sat there since 2002 is a reminder that patching age matters. Xint is not aware of any attack exploiting it, but no known exploitation is not no exposure. [Source](https://x.com/i/status/2133094472313692343)
+
+**Questions, jokes and reactions**
+
+> Hopefully not for this one, unless the database is reachable from outside. No known attacks yet. [Source](https://x.com/i/status/2133310665133633668)
+
+> Your Oracle server could legally drink. So could this bug. Update ASAP. [Source](https://x.com/i/status/2133176285048287553)
+
+> was this one found by a human or an ai tool /gen [Source](https://x.com/i/status/2133090060304273903)
+
+**Other languages**
+
+> 今週の新作Shell系脆弱性Oracle24Shell。24年前からって命名。
+> 24年程前、TCP/1521 Oracle接続のトラブルシュートしてた頃が忘れ難い。昔の名前はSQL&#42;Net V2。NATが通らなかったり、Establish状態でKeep Alive出さずに何時間も沈黙した後突然Ack飛ばしてくるクセ強プロトコル振る舞いは今もだろうか。 https://t.co/kssfkfuG3V [Source](https://x.com/i/status/2133327021468205402)
+
+> มาอีกเคส Oracle Database นี่แอบขนลุก https://t.co/O52qj6muXV [Source](https://x.com/i/status/2133407012633612571)
+
+> Esta é mais uma daquelas fofas … https://t.co/z37jDrXK2G [Source](https://x.com/i/status/2133333973959147758)
+
+**Patch, exposure and hunting guidance**
+
+> Blocking web ports isn't enough: Xint reached this through the normal database listener on TCP 1521. Fixed in 19.33 and 23.26.4; 21c needs the December update. Can't patch today? Limit 1521 to trusted clients. Login records won't show an attack, so review listener connections. [Source](https://x.com/i/status/2133130585162047514)
+
+> While patching, hunt the outcome, not the bug: OS commands spawned from the Oracle database.
+> 
+> Microsoft Sentinel's "Oracle suspicious command execution" rule looks for exactly that in process creation events. Cheap to run back over the last few weeks. [Source](https://x.com/i/status/2133200371820441795)
+
+> The record: CVE-2026-127507 is rated CVSS 9.8, needs no login, and was fixed in Oracle's Dec 15 Critical Security Patch Update. Public proof-of-concept code is already out. If you run Oracle Database 19, 21 or 23, that patch date is your deadline. [Source](https://x.com/i/status/2133256547589648621)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133087063637438650)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2133264736875659613)
+
+### 5. Attackers exploit Cisco, FortiWeb, SAP, vCenter and other edge flaws
+
+**Why it matters:** Attackers exploit Cisco ASA and FTD, FortiWeb, SAP NetWeaver, vCenter, Vite and other exposed products.
+
+The Hacker News reports exploitation of a CVSS 10.0 Cisco VPN flaw in ASA and FTD firewalls. Attackers exploit a critical FortiWeb flaw to plant admin backdoors that survive patches. The Hacker News reports active exploitation of a 10/10 SAP NetWeaver flaw, CVE-2026-120017. CISA warns of a critical VMware vCenter flaw that attackers exploit. Attackers also exploit flaws in Vite, Drupal, Barracuda Email Security Gateway and ONLYOFFICE.
+
+Edge devices sit at the network border. Backdoors can stay after patching.
+
+**Risk:** Critical. Attackers exploit several internet-facing products, and some attacks leave backdoors. The Hacker News, BleepingComputer and CISA report active exploitation of these flaws. [x2133274154493489300](https://x.com/TheHackersNews/status/2133274154493489300), [x2133435303641948191](https://x.com/TheHackersNews/status/2133435303641948191), [x2133222895572705540](https://x.com/BleepinComputer/status/2133222895572705540)
+
+**Recommended actions**
+
+- Patch Cisco ASA and FTD firewalls, then check logs back to November for signs of compromise. Priority: now. Audience: Network security teams. [x2133274154493489300](https://x.com/TheHackersNews/status/2133274154493489300), [x2133277193056731187](https://x.com/BleepinComputer/status/2133277193056731187)
+- Patch FortiWeb, then review admin accounts and rotate credentials stored in the configuration. Priority: now. Audience: Network security teams. [x2133435303641948191](https://x.com/TheHackersNews/status/2133435303641948191), [x2133301856642244632](https://x.com/BleepinComputer/status/2133301856642244632)
+- Patch SAP NetWeaver, vCenter, Vite, Drupal and Barracuda, and review logs for earlier access. Priority: now. Audience: System administrators. [x2133146598540804210](https://x.com/TheHackersNews/status/2133146598540804210), [x2133222895572705540](https://x.com/BleepinComputer/status/2133222895572705540), [x2132392650523267392](https://x.com/TheHackersNews/status/2132392650523267392)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 16
+- X interactions: 5,356
+- YouTube views: 812
+- Zero Wire items: 0
+- Products: Cisco ASA and FTD, Fortinet FortiWeb, SAP NetWeaver, VMware vCenter, Vite, Drupal, Barracuda and ONLYOFFICE
+- Sectors: Enterprises, government and developers
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `edgeflaw`
+- Short name: Edge flaws
+- Exploited in wild: `true`
+
+Media outlets and CISA report active exploitation of these edge and enterprise flaws.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-131524 | true | The Hacker News reports that attackers exploit a CVSS 10.0 Cisco VPN flaw in ASA and FTD firewalls. | [ytPecCBYI4lZw](https://www.youtube.com/watch?v=PecCBYI4lZw) |
+| CVE-2026-142383 | true | The Hacker News reports that attackers exploit a critical FortiWeb flaw to plant admin backdoors. | [ytNks5&#95;y11Qoc](https://www.youtube.com/watch?v=Nks5_y11Qoc) |
+| CVE-2026-120017 | true | The Hacker News reports that attackers actively exploit CVE-2026-120017 in SAP NetWeaver. | [x2133146598540804210](https://x.com/TheHackersNews/status/2133146598540804210), [ytSCejgNVjKVg](https://www.youtube.com/watch?v=SCejgNVjKVg) |
+| CVE-2026-123903 | true | BleepingComputer reports that CISA warns of a critical VMware vCenter Server flaw exploited in attacks. | [ytNNtbX1BgDMM](https://www.youtube.com/watch?v=NNtbX1BgDMM) |
+| CVE-2026-140097 | true | The Hacker News reports that attackers exploit CVE-2026-140097 in Vite in the wild. | [x2132392650523267392](https://x.com/TheHackersNews/status/2132392650523267392) |
+| CVE-2026-151754 | true | The Hacker News reports that attackers exploit CVE-2026-151754 in Barracuda Email Security Gateway. | [x2133482041815757184](https://x.com/TheHackersNews/status/2133482041815757184), [ytbSns5wQpNZw](https://www.youtube.com/watch?v=bSns5wQpNZw) |
+| CVE-2026-154269 | true | The Hacker News reports that attackers actively exploit CVE-2026-154269 in Drupal. | [x2133461123508879505](https://x.com/TheHackersNews/status/2133461123508879505) |
+| CVE-2026-142119 | true | SecurityWeek reports that CISA urges immediate patching of an ONLYOFFICE flaw exploited as a zero-day. | [ytM&#95;JaOFMPeCE](https://www.youtube.com/watch?v=M_JaOFMPeCE) |
+
+- Comments analysed: 89
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Other languages (27; 30.3%): 27 unclassified
+- Patch urgency for exploited edge devices (20; 22.5%): 17 neutral, 3 negative
+- Backdoors and compromise checks after patching (19; 21.3%): 18 neutral, 1 negative
+- Questions, jokes and reactions (16; 18.0%): 16 neutral
+- SAP SAML impersonation and log review (7; 7.9%): 7 neutral
+
+</GraphStack>
+
+**Other languages**
+
+> Un 10/10 sin credenciales en SAP NetWeaver exige más que parchear: revisar logs desde la fecha del aviso de SAP buscando sesiones privilegiadas sin login previo. Si el exploit salió en semanas, la ventana de compromiso ya existía. ¿Hay IOCs publicados? [Source](https://x.com/i/status/2133232925776744771)
+
+> Le truc avec CVE-2026-120017, c'est que SAP a patché le 10/11 et que l'exploitation arrive un mois après, avec des outils faits pour la faille. Pas besoin d'exploit public quand la signature SAML est pas vérifiée : une réponse forgée, et t'es connecté en SAP&#42; ou DDIC.
+> Ducoup si [Source](https://x.com/i/status/2133296155492507993)
+
+> 打完补丁后门还在，太阴了 [Source](https://x.com/i/status/2133458763847987692)
+
+**Patch urgency for exploited edge devices**
+
+> your VPN is the front door to your whole network.
+> 
+> no login needed, root access, and per THN it was being exploited before it was disclosed.
+> 
+> if you run ASA/FTD: patch today, then check your logs back to November https://t.co/OsqNW09ukc [Source](https://x.com/i/status/2133551303184060457)
+
+> cvss 10 on the front door appliance, exploited before disclosure, is the nightmare scenario every security team drills for. patch your edge gear first, everything else can wait a day [Source](https://x.com/i/status/2133483375310848021)
+
+> The scary part is "no login required" on the very box that guards the network. If your company VPN runs on Cisco ASA or FTD, forward this to IT today, not after the holidays. [Source](https://x.com/i/status/2133430112431284392)
+
+**Backdoors and compromise checks after patching**
+
+> Patching FortiWeb closes the door, not the backdoor. If yours faced the internet, assume someone already got in: review admin accounts, look for configs you never made, rotate every credential it touched. A patch never tells you who got in first. https://t.co/8lkTVP9Sjh [Source](https://x.com/i/status/2133435859152335076)
+
+> The WAF meant to keep attackers out became their way into the internal apps behind it. Patched? Still audit FortiWeb admins for unknown names (seen: wafadmin, sys&#95;admin, test&#95;admin) and rotate every credential stored in the config. [Source](https://x.com/i/status/2133465925047267364)
+
+> Backdoors that survive the patch are the bit to act on. Patch, then look for admin accounts and config changes made since exposure, and rotate any credentials stored on the box. Patching alone leaves the attacker's account in place. [Source](https://x.com/i/status/2133470138435272964)
+
+**Questions, jokes and reactions**
+
+> These are used by a lot of SMBs https://t.co/xC5B6Xe6iv [Source](https://x.com/i/status/2133483140320534533)
+
+> Well first , don't be a dumbass and have your admin interface open to the internet.   Let's start there. [Source](https://x.com/i/status/2133609167151919253)
+
+> I don't pity corporations who sat on vulnerabilities for years and did nothing about them. [Source](https://x.com/i/status/2133362202740682914)
+
+**SAP SAML impersonation and log review**
+
+> If you run SAML SSO on NetWeaver, check for SAML logons as SAP&#42; or DDIC. That's what Onapsis saw attackers forging. The fix has been out since Nov 10, but patching won't undo access they already got. [Source](https://x.com/i/status/2133268897650688492)
+
+> Onapsis, citing SAP: the root cause is missing verification of the signature on incoming SAML assertions. Network access to the ACS, or a SAML-enabled ICF service, plus an existing username is enough to log on as that user. Patch, then review privileged ABAP logons. [Source](https://x.com/i/status/2133271157780468196)
+
+> If your company runs SAP, treat this as a today item, not a next-month item. Ask whoever owns SAP whether the fix is in, and if it isn't, keep NetWeaver off the open internet until it is. Help asking the right questions: https://t.co/1OJhsoBGpn [Source](https://x.com/i/status/2133266120228343989)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133274154493489300)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133435303641948191)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133146598540804210)
+
+### 6. Dirty Wrap lets local Linux users gain root access
+
+**Why it matters:** Dirty Wrap gives unprivileged local users root access across six major Linux distribution families.
+
+The Hacker News reports Dirty Wrap, CVE-2026-145930, a Linux kernel flaw. The flaw gives unprivileged local users root access across six major distribution families, including Ubuntu, Debian, RHEL and Fedora. The flaw can escape Docker containers under certain conditions. A public exploit is available. The flaw affects the kernel TLS module.
+
+Any local account or compromised app can become root. Shared hosts and container hosts carry more risk.
+
+**Risk:** High. A public exploit lets local users gain root, and the flaw can escape containers. The Hacker News reports a public exploit and possible Docker container escape. [x2133283262596542894](https://x.com/TheHackersNews/status/2133283262596542894)
+
+**Recommended actions**
+
+- Install the fixed kernel from your Linux distribution, then restart the host. Priority: this week. Audience: Linux administrators. [x2133283262596542894](https://x.com/TheHackersNews/status/2133283262596542894)
+- Patch hosts that run untrusted containers, CI runners or shared user accounts first. Priority: this week. Audience: Linux administrators (general step). [x2133283262596542894](https://x.com/TheHackersNews/status/2133283262596542894)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 10
+- X interactions: 2,915
+- YouTube views: 2,562
+- Zero Wire items: 0
+- Products: Linux kernel, Ubuntu, Debian, RHEL, Fedora and Docker hosts
+- Sectors: All sectors that run Linux
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `linuxk`
+- Short name: Dirty Wrap
+- Exploited in wild: `null`
+
+The retrieved sources report a public exploit but do not confirm use in the wild.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-145930 | null | The Hacker News reports a public exploit. The retrieved sources do not say whether attackers use it in the wild. | [x2133283262596542894](https://x.com/TheHackersNews/status/2133283262596542894), [ytsgOk4x6EOJ8](https://www.youtube.com/watch?v=sgOk4x6EOJ8) |
+
+- Comments analysed: 59
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions, jokes and reactions (26; 44.1%): 26 neutral
+- Root access, containers and local exposure (20; 33.9%): 17 neutral, 3 negative
+- Linux security reputation and jokes (10; 16.9%): 9 neutral, 1 negative
+- Other languages (3; 5.1%): 3 unclassified
+
+</GraphStack>
+
+**Questions, jokes and reactions**
+
+> Now think about those running LLM agents which can write and execute code. [Source](https://x.com/i/status/2133628964078019001)
+
+> At this point we can just assume there’s no such thing as different users [Source](https://x.com/i/status/2133323946103603203)
+
+> how is that related to an exploit? If anything people are gonna need their own blue teaming AI with this many exploits every week. Every day is zero day. [Source](https://x.com/i/status/2133457620770144364)
+
+**Root access, containers and local exposure**
+
+> container escape is the part that should scare people. patch your kernels today, and until then treat any untrusted container on a shared host as already root [Source](https://x.com/i/status/2133481188413366652)
+
+> Don't rule it out by kernel number. RHEL 8.10 ships 4.18 and is hit through a backport.
+> 
+> And "needs local code" is a low bar. CI runners and shared build hosts run other people's code all day. [Source](https://x.com/i/status/2133470702942785863)
+
+> A local privilege escalation that can also escape containers is a strong reminder that shared hosts and multi-tenant Docker setups need kernel patching treated as urgent, not routine. [Source](https://x.com/i/status/2133383377072050632)
+
+**Linux security reputation and jokes**
+
+> Time to make fun of all my Linux friends who were all high and mighty last week. [Source](https://x.com/i/status/2133370556590301626)
+
+> I remember ye olden days when the linux guys used to claim to the windows folks how it was exploit free. [Source](https://x.com/i/status/2133368435342033331)
+
+> Yeah, cool but wtffff!? Hardened Linux is good right?! https://t.co/2nQv3gJaR1 [Source](https://x.com/i/status/2133594745326686319)
+
+**Other languages**
+
+> Dirty Wrap (CVE-2026-145930) é uma falha no módulo kTLS do kernel Linux (desde v4.20/2018). Qualquer usuário local sem privilégios sobrescreve o page cache de arquivos só de leitura (ex: /bin/su) em memória e vira root em &amp;lt;1s. Afeta Ubuntu, Debian, RHEL, Fedora etc. Pode [Source](https://x.com/i/status/2133501402131423578)
+
+> C'est le principe de l'escalade de privilège oui... [Source](https://x.com/i/status/2133554911216377937)
+
+> Ah, la joie 🥲🥲 https://t.co/T2YPGs7y9a [Source](https://x.com/i/status/2133602769252561301)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133283262596542894)
+
+### 7. SoftSeal flaw lets attackers spoof more than 100 brands through Microsoft 365
+
+**Why it matters:** Attackers spoof more than 100 brands through Microsoft 365, and the emails pass SPF, DMARC and ARC checks.
+
+The Hacker News reports a Microsoft 365 flaw that lets attackers impersonate more than 100 trusted brands. The brands include GitHub and Cisco. An estimated tens of millions of spoofed emails pass SPF, DMARC and ARC checks. Dark Reading names the flaw SoftSeal, and commenters say that Microsoft fixed the flaw on December 6. The flaw lets phishing emails look genuine to users and mail filters.
+
+Passing sender checks no longer proves that an email is genuine. Users need another way to verify requests.
+
+**Risk:** High. Spoofed emails pass authentication checks, so phishing can reach inboxes as trusted brands. The Hacker News and BleepingComputer report spoofed emails that pass SPF, DMARC and ARC. [x2132522216281809061](https://x.com/TheHackersNews/status/2132522216281809061), [x2132477054712938534](https://x.com/BleepinComputer/status/2132477054712938534)
+
+**Recommended actions**
+
+- Confirm payment, bank-detail and sign-in requests through a known phone number or the official app. Priority: this week. Audience: All staff (general step). [x2132522216281809061](https://x.com/TheHackersNews/status/2132522216281809061)
+- Review mail rules and search for spoofed brand emails that arrived since October. Priority: this week. Audience: Email security teams (general step). [x2132949889319416219](https://x.com/DarkReading/status/2132949889319416219)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 10
+- X interactions: 2,838
+- YouTube views: 5,728
+- Zero Wire items: 0
+- Products: Microsoft 365 and email security gateways
+- Sectors: All sectors that use email
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `m365spoof`
+- Short name: SoftSeal
+- Exploited in wild: `true`
+
+Sources report abuse of the flaw for spoofed phishing. The sources name no CVE.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 56
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- SPF, DMARC and ARC checks passing on spoofed mail (19; 34.0%): 12 neutral, 7 negative
+- Verify requests outside email (15; 26.8%): 3 negative, 12 neutral
+- Questions, jokes and reactions (11; 19.6%): 8 neutral, 2 negative, 1 positive
+- Criticism of Microsoft (6; 10.7%): 5 neutral, 1 negative
+- Other languages (5; 8.9%): 5 unclassified
+
+</GraphStack>
+
+**SPF, DMARC and ARC checks passing on spoofed mail**
+
+> Fixed by Microsoft on Dec 6. The lesson stays though: a green SPF or DMARC result only says the mail went through servers the domain trusts, and a lot of domains trust Microsoft's outbound servers. [Source](https://x.com/i/status/2132804972932747622)
+
+> This is why "it passed DMARC" should never close out a phishing ticket. Look at where it was actually relayed from. [Source](https://x.com/i/status/2132568459460349991)
+
+> Every forged mail passed SPF, DMARC and ARC because Microsoft's own infrastructure sealed it. The brands had email authentication set up, and the flaw was fixed on Dec 6. [Source](https://x.com/i/status/2132491828519903636)
+
+**Verify requests outside email**
+
+> If spoofed mail can pass SPF and DMARC, "check the sender" isn't enough. Verify any money or password request by calling a number you already know. [Source](https://x.com/i/status/2132842315857158396)
+
+> A good reminder that a perfect-looking sender proves nothing. If an email from a brand asks you to sign in or pay, skip its link and open the site or app yourself. The message can be forged. The address you type yourself takes that away from them. [Source](https://x.com/i/status/2132544133990391841)
+
+> Hard lesson here: an email can pass every technical check and still be fake. For payments and bank-detail changes, the only real control is a call-back to a number you already have, not one in the email. [Source](https://x.com/i/status/2132840321759518827)
+
+**Questions, jokes and reactions**
+
+> Email is dead. [Source](https://x.com/i/status/2132827370486997127)
+
+> So any email from any domain could be a scam. Excellent, thanks. [Source](https://x.com/i/status/2132847378025869663)
+
+> That's a scary scale of impersonation. Email trust is harder than it looks. 💀 [Source](https://x.com/i/status/2132740345725391124)
+
+**Criticism of Microsoft**
+
+> Microsoft describes abuse of Enhanced Filtering for Connectors with certain inbound connector setups. It came from attacker-controlled MS 365 tenants. Supposedly the spoofed organization's environment was not accessed. [Source](https://x.com/i/status/2132788927878578322)
+
+> Trillion-dollar company. https://t.co/0cFDbvbPHG [Source](https://x.com/i/status/2133107376366452913)
+
+> Is Microslop only shipping out malwares nowadays? https://t.co/iwZHsjRjEC [Source](https://x.com/i/status/2133296408933568633)
+
+**Other languages**
+
+> 海外で、GitHubやCiscoなど100以上の企業を名乗った偽メールが、Microsoft 365の不具合を悪用して、なりすまし対策のチェックをすり抜けていたそうです。
+> 差出人が本物に見えても、振込やパスワードの話なら、いつもの連絡先で確かめた方が安心ですよね。
+> https://t.co/nd7qhCJWHo [Source](https://x.com/i/status/2133395901125111876)
+
+> HackerNews'ın bu haberine göre saldırganlar ücretsiz bir Microsoft 365 hesabıyla GitHub, Hilton, UBS gibi 100'den fazla markanın adına mail göndermiş ve bu mailler bütün doğrulama kontrollerinden geçip doğrudan inbox'a düşmüş.
+> 
+> Markaların mail ayarlarında bir sorun yokmuş. Açık [Source](https://x.com/i/status/2133289984249491597)
+
+> Microsoft’un altyapısı üzerinden “resmi gibi” görünen phishing mailleri atmışlar.
+> 
+> GitHub, Cisco gibi 100+ markanın gerçek adresini kullanarak milyonlarca sahte mail göndermişler. Ayırt etmesi çokda mümkün olmayan mailler bunlar. kim bilir kimler yine dolandırıldı.. [Source](https://x.com/i/status/2133139540197994833)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2132522216281809061)
+- [BleepinComputer](https://x.com/BleepinComputer/status/2132477054712938534)
+
+### 8. Attackers compromise GitHub, Redis and software update channels
+
+**Why it matters:** GitHub confirms customer data exposure, and attackers hijack Redis accounts to target a signing key.
+
+GitHub confirms that its May breach exposed enterprise customer data and stole about 4,300 internal repositories. Attackers hijack two Redis engineers' GitHub accounts to deploy secret-stealing workflows across 9 repositories. Redis confirms that the attack exposed customer data from 26 customer databases. Microsoft links the SerDia diagnostic software supply chain attack to an agentic offensive framework. Unit 42 finds 16 malicious Open VSX extensions that typosquat Solidity linters.
+
+One compromised account or update channel can expose many downstream users.
+
+**Risk:** High. Supply chain attacks expose customer data and target signing keys. GitHub and Redis confirm customer data exposure. Microsoft reports malware delivery through a compromised updater. [x2131359715087323499](https://x.com/TheHackersNews/status/2131359715087323499), [x2133278056085377447](https://x.com/TheHackersNews/status/2133278056085377447), [x2132552143601017020](https://x.com/MsftSecIntel/status/2132552143601017020)
+
+**Recommended actions**
+
+- Install the new Redis package signing key before the next Redis package update. Priority: this week. Audience: Linux administrators. [x2133184452633514146](https://x.com/TheHackersNews/status/2133184452633514146)
+- Confirm that GitHub Enterprise Server uses the rotated signing key that GitHub issued in May. Priority: this week. Audience: GitHub Enterprise Server administrators. [x2131359715087323499](https://x.com/TheHackersNews/status/2131359715087323499)
+- Limit GitHub Actions secrets to protected branches and require reviewers for release jobs. Priority: this week. Audience: DevOps teams (general step). [x2133184452633514146](https://x.com/TheHackersNews/status/2133184452633514146)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 7
+- X interactions: 3,154
+- YouTube views: 14
+- Zero Wire items: 0
+- Products: GitHub, GitHub Enterprise Server, Redis packages, SerDia updater and editor extensions
+- Sectors: Software vendors, developers and enterprises
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `devsupply`
+- Short name: Supply chain
+- Exploited in wild: `null`
+
+This theme covers supply chain compromises, not one CVE.
+
+- CVE IDs: `[]`
+
+- Comments analysed: 64
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Signing keys and pausing automatic upgrades (30; 46.9%): 28 neutral, 2 negative
+- Questions, jokes and reactions (16; 25.0%): 13 neutral, 2 positive, 1 negative
+- Other languages (9; 14.1%): 9 unclassified
+- Poisoned extensions and hijacked maintainer accounts (5; 7.8%): 4 neutral, 1 negative
+- GitHub breach scope and customer data (4; 6.2%): 4 neutral
+
+</GraphStack>
+
+**Signing keys and pausing automatic upgrades**
+
+> If your servers pull Redis packages automatically, pausing those upgrades for a few days is cheap insurance. Hold the version you have, wait for Redis to say the signing key is safe, then update on purpose. Patch planning help: https://t.co/1OJhsoCeeV [Source](https://x.com/i/status/2133276487386288367)
+
+> The signing key detail is the scariest part. Stolen source code is bad, but a compromised signing key can make malicious updates look legitimate. Enterprise Server admins should follow the rotation guidance and verify what they install. [Source](https://x.com/i/status/2131780163017007572)
+
+> For self-hosted GitHub Enterprise Server admins, the signing key is the item to act on. GitHub replaced it in May and says it has no evidence of misuse. If your instance never ran the 26 May rotation steps, that's today's job. [Source](https://x.com/i/status/2131500170277965905)
+
+**Questions, jokes and reactions**
+
+> If the code host itself can get hit, third-party risk looks different.
+> How are you checking your software dependencies right now? [Source](https://x.com/i/status/2131597082259869975)
+
+> The most dangerous button in software is the one nobody has to press [Source](https://x.com/i/status/2132426513605926964)
+
+> Hugops to the Redis team. This is yet another datapoint to motivate moving sensitive data and systems that are only used internally off the open web and behind your firewall. https://t.co/CBjxQoglTv [Source](https://x.com/i/status/2133430892119118193)
+
+**Other languages**
+
+> Una extensión de VS Code que se actualizó sola en la computadora de un empleado le costó a GitHub unos 4.300 repos internos
+> 
+> El origen: paquetes npm de TanStack con malware roban el token de un colaborador de Nx. Con su cuenta publican la versión 18.95.0 de Nx Console, que no [Source](https://x.com/i/status/2131812690741895607)
+
+> radisがやられたやつ、これか。
+> 何でもかんでもlatestにするのは良くないと、古からの言い伝え https://t.co/QgnXk5tmBe [Source](https://x.com/i/status/2133358444992512151)
+
+> 这……企业源码库也可以随便泄漏…… https://t.co/F6oWnctbm4 [Source](https://x.com/i/status/2131809655429157118)
+
+**Poisoned extensions and hijacked maintainer accounts**
+
+> How it started, per GitHub's own update: a poisoned release of a popular VS Code extension (Nx Console) stole an employee's GitHub CLI token. Your editor extensions are part of your attack surface. [Source](https://x.com/i/status/2131675338178547983)
+
+> two engineer accounts pushing secret-stealing workflows into 9 repos is the nightmare version. almost every org I've seen lets any maintainer touch .github/workflows with no review. CODEOWNERS on that folder plus required review shuts most of it down. (I work on this at Reflex) [Source](https://x.com/i/status/2133474530404585720)
+
+> GitHub confirms about 4,300 internal repos were stolen in its May breach, and enterprise customer data was exposed. It started with a poisoned VS Code extension. Audit your extensions. https://t.co/vVL7glpCnv [Source](https://x.com/i/status/2132057965171548186)
+
+**GitHub breach scope and customer data**
+
+> The security of our customers’ data matters deeply to us, and so does being transparent when something goes wrong. We took immediate steps to secure the affected systems. Here’s what happened, what we’ve done, and what customers should know: 
+> 
+> https://t.co/H9CB6wJm5K [Source](https://x.com/i/status/2133243959468269852)
+
+> Yikes. Better rotate all those envs that were committed to the repos... [Source](https://x.com/i/status/2131542113510953303)
+
+> GitHub actions security is very underrated rn https://t.co/ztkG5XzPcl [Source](https://x.com/i/status/2133322902313275565)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2131359715087323499)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133184452633514146)
+
+### 9. PHP December release fixes critical SQL injection and code execution flaws
+
+**Why it matters:** PHP fixes 15 flaws, including 5 critical flaws, in its December 2026 security release.
+
+PHP releases a December security update with 15 fixes, including 5 critical flaws. The fixed versions are PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. Zero Wire says that the release fixes a SQL injection on gb18030 MySQL connections and a use-after-free in mod&#95;php. The Hacker News says that two critical flaws date back to 2003 and 2005. Zero Wire says that PHP advisories do not mention exploitation.
+
+Many websites run PHP. Some critical flaws need uncommon setups, but teams must still update.
+
+**Risk:** High. The release fixes critical flaws, but PHP advisories do not mention exploitation. Zero Wire labels the item Prioritize patching and says that PHP advisories do not mention exploitation. [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release), [x2133582403809722685](https://x.com/TheHackersNews/status/2133582403809722685)
+
+**Recommended actions**
+
+- Upgrade PHP to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, then restart workers. Priority: this week. Audience: Web and hosting administrators. [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release), [x2133582841510527054](https://x.com/TheHackersNews/status/2133582841510527054)
+- Move MySQL connections off gb18030, and replace PHP-backed Apache error documents until you upgrade. Priority: this week. Audience: Web and hosting administrators. [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release)
+- Plan the move off PHP 8.2 before its security support ends on December 31. Priority: monitor. Audience: Web and hosting administrators (general step). [x2133582769649504451](https://x.com/TheHackersNews/status/2133582769649504451)
+
+<GraphSpec title="COVERAGE">
+
+- Accounts and channels: 4
+- X interactions: 1,770
+- YouTube views: 43
+- Zero Wire items: 1
+- Products: PHP 8.2 to 8.6, Apache mod&#95;php and MySQL connections that use gb18030
+- Sectors: Web hosting, e-commerce and all sectors that run PHP
+- Regions: Global
+
+</GraphSpec>
+
+- Theme key: `php`
+- Short name: PHP release
+- Exploited in wild: `false`
+
+Zero Wire says that PHP advisories, published December 17, 2026, do not mention exploitation.
+
+| CVE | Exploited in wild | Basis | Evidence |
+| --- | --- | --- | --- |
+| CVE-2026-151070 | false | Zero Wire says that PHP advisories do not mention exploitation. | [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release) |
+| CVE-2026-151113 | false | Zero Wire says that PHP advisories do not mention exploitation. | [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release) |
+| CVE-2026-150728 | false | Zero Wire says that PHP advisories do not mention exploitation. | [zw-php-december-2026-security-release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release) |
+
+**Cloudflare Radar Zero Wire:** [PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release). Priority: Prioritize patching.
+
+> Upgrade to PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1, or your distribution's patched package.
+
+> Upgrade PHP to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1 and restart workers. Until then, reduce exposure by moving MySQL connections off gb18030 and replacing PHP-backed Apache error documents.
+
+> Until you can upgrade, switch MySQL connections from gb18030 to utf8mb4, or set the connection character set explicitly if gb18030 is the server default.
+
+> Unauthenticated attackers can inject SQL over gb18030 MySQL connections, or crash and possibly run code on mod&#95;php with a PHP ErrorDocument 400. PHP's December 17 advisories do not mention exploitation.
+
+- Comments analysed: 70
+
+<GraphStack title="COMMENT CLUSTERS">
+
+- Questions, jokes and reactions (21; 29.9%): 21 neutral
+- Release timing, versions and upgrade steps (16; 22.9%): 15 neutral, 1 positive
+- Which setups the flaws hit (14; 20.0%): 14 neutral
+- Other languages (10; 14.3%): 10 unclassified
+- Patch fatigue and jokes (9; 12.9%): 6 neutral, 3 negative
+
+</GraphStack>
+
+**Questions, jokes and reactions**
+
+> Two of those bugs have been around longer than some of the websites running them. If your site is on PHP and nobody remembers who hosts it, today is a good day to find out. [Source](https://x.com/i/status/2133621002357952865)
+
+> The incident response team and SOC are going to be under pressure this weekend. https://t.co/of8sZHnenn [Source](https://x.com/i/status/2133533753515409629)
+
+> October had PHP2Shell, November had phpAfterShell. Taking bets on what December's gets called 👀
+> 
+> Either way, the coffee is ready and the servers know the drill. [Source](https://x.com/i/status/2133522177605685631)
+
+**Release timing, versions and upgrade steps**
+
+> if you're on the official docker php images, the tags get rebuilt after the release but nothing moves until you re-pull and redeploy. distro packages usually lag the upstream release, so check your distro's security tracker instead of assuming apt upgrade already has it [Source](https://x.com/i/status/2133555807006433382)
+
+> "All supported versions" still leaves out 7.4 and 8.1, and plenty of shared hosting boxes are still running those. They get no patch at all today. [Source](https://x.com/i/status/2133489975870030124)
+
+> Thanks for the heads-up. For smaller shops on shared hosting or Plesk/cPanel servers, that 14:00 UTC window is 9 AM Eastern. Worth pinging your host today to ask when they'll roll it out instead of assuming it just happens. [Source](https://x.com/i/status/2133569704795218173)
+
+**Which setups the flaws hit**
+
+> PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1 are out: 15 fixes, 5 critical. Two mod&#95;php bugs date to 2003 and 2005, with command execution shown. FPM and CGI aren't hit by those.
+> 
+> Patch, get off mod&#95;php, and move any gb18030 MySQL connections to utf8mb4 with server-side [Source](https://x.com/i/status/2133586025020784813)
+
+> PHP shipped security fixes today for every supported version, five rated critical. Most need an unusual server setup, but one high-rated flaw hits the PHP-FPM setup most hosts run. If your site is on PHP 8.2, this is likely its last fix: it's out of support Dec 31. [Source](https://x.com/i/status/2133568704650604584)
+
+> Check today: php -v, and apachectl -M \| grep php. The two mod&#95;php RCEs need PHP as an Apache module; PHP-FPM/CGI isn't affected. Fixed: 8.2.37, 8.3.38, 8.4.29, 8.5.14, 8.6.1. 8.1 and older: no fix. None reported exploited. [Source](https://x.com/i/status/2133609767348138158)
+
+**Other languages**
+
+> PHP'nin kritik güvenlik duyurusu şöyle: 17 Aralık 2026, 14:00-14:30 UTC arasında tüm desteklenen PHP sürümleri (8.2, 8.3, 8.4, 8.5, 8.6) için güvenlik yamaları çıkacak. En yüksek önem derecesi CRITICAL. Ancak kritik açıklar varsayılan dışı konfigürasyon veya alışılmadık [Source](https://x.com/i/status/2133556876340072591)
+
+> Si tenés una web en WordPress, esto es para vos aunque no sepas qué es PHP.
+> 
+> Los parches salen hoy a las 11. Las fallas graves piden configuraciones poco comunes, así que capaz zafás.
+> 
+> Igual, escribile hoy a quien te la mantiene. https://t.co/jizqFK3DhI [Source](https://x.com/i/status/2133556834317525323)
+
+> PHP kullanıcıları için kritik güncelleme 
+> 
+> Bugün (17 Aralık 2026) saat 14:00–14:30 UTC (Türkiye saatiyle 17:00–17:30) arasında kritik bir güvenlik güncellemesi yayınlanacak.
+> 
+> Desteklenen tüm PHP sürümleri (8.2 – 8.6) etkileniyor. https://t.co/VFLK4PtaT7 [Source](https://x.com/i/status/2133499120081928680)
+
+**Patch fatigue and jokes**
+
+> I am tired boss.
+> But if this means SFV is taken out of stores again, it will be hilarious. https://t.co/9UvuK5QHL8 [Source](https://x.com/i/status/2133603431306715414)
+
+> It's weekly now you guys 😌 https://t.co/Gns7gha6KY [Source](https://x.com/i/status/2133521540218323093)
+
+> Here we go again.
+> Looks like Ill need to rewrite a couple of APIs in Go \| Rust https://t.co/P06jwoKQOU [Source](https://x.com/i/status/2133574831690141944)
+
+**Key sources**
+
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133484930982416569)
+- [TheHackersNews](https://x.com/TheHackersNews/status/2133582403809722685)
+
+## Source index
+
+<GraphTable title="EVERY RETAINED SOURCE">
+
+| Source | Account or channel | Type | Platform | Published IST | Interactions or views |
+| --- | --- | --- | --- | --- | ---: |
+| [Customer guidance for the out-of-band IIS security update CVE-2026-105519: Microsoft has released an out-of-band security update for Internet Information Services (IIS) on supported versions of Windows and Windows Server. https://t.co/dhsRRiyueD  Microsoft rates this https://t.co/dkV2L6BNKA](https://x.com/MsftSecIntel/status/2131109195151786035) | MsftSecIntel | vendor | X | 2026-12-11 01:00 | 2,480 |
+| [‼️ BREAKING: A self-spreading worm is now exploiting the critical Microsoft ASP .NET flaw (NemesIIS) to infect IIS servers without authentication.  • 289,100+ exploitation attempts • 3,395+ servers impacted • Ransomware and AI-assisted attacks  Full story ↓ https://t.co/B1veK3SMa8](https://x.com/TheHackersNews/status/2132769772270219327) | TheHackersNews | media | X | 2026-12-15 14:58 | 997 |
+| [We have updated our blog about the ASP .NET and IIS vulnerabilities to provide details on the self-propagating worm observed exploiting CVE-2026-142748, along with new Microsoft Defender detections, IOCs, hunting guidance, and updated recommendations. https://t.co/Ge0ZwZLzJm](https://x.com/MsftSecIntel/status/2133001907899662373) | MsftSecIntel | vendor | X | 2026-12-16 06:20 | 718 |
+| [‼️BREAKING - Microsoft issues emergency patch for another IIS flaw already under active attack.  CVE-2026-105519 can allow remote code execution without authentication or user interaction on affected servers.  CISA gives federal agencies until Dec. 13 to patch.  Full details ↓ https://t.co/IiBuvkARBM](https://x.com/TheHackersNews/status/2131254143155376570) | TheHackersNews | media | X | 2026-12-11 10:35 | 707 |
+| [Microsoft releases emergency patch for new IIS zero-day exploited in attacks https://t.co/oHWPaXLcAN  https://t.co/oHWPaXLcAN](https://x.com/BleepinComputer/status/2131121414904189095) | BleepinComputer | media | X | 2026-12-11 01:48 | 444 |
+| [‼️ Hackers have breached the U.S. Justice Department’s emergency alert system using AI-assisted attack tools.  Federal law enforcement personnel’s phone numbers and text communications may have been stolen.  The DOJ has taken the system offline.  Full story ↓ https://t.co/HSpLReHHWR](https://x.com/TheHackersNews/status/2133473602620236247) | TheHackersNews | media | X | 2026-12-17 13:35 | 371 |
+| [Trend Micro discloses data breach after NemesIIS attacks https://t.co/nl1bvACzPX  https://t.co/nl1bvACzPX](https://x.com/BleepinComputer/status/2132868499013861411) | BleepinComputer | media | X | 2026-12-15 21:30 | 342 |
+| [Microsoft: Windows IIS2Bleed flaw now exploited in attacks https://t.co/Z1xvSWmBpv  https://t.co/Z1xvSWmBpv](https://x.com/BleepinComputer/status/2133522603356643664) | BleepinComputer | media | X | 2026-12-17 16:50 | 194 |
+| [🚨 MICROSOFT RELEASES EMERGENCY IIS PATCH FOR ACTIVELY EXPLOITED CVE-2026-105519; CISA ADDS IT TO KEV  On Dec. 10, 2026, Microsoft released an out-of-band cumulative security update for supported Windows and Windows Server versions that fixes CVE-2026-105519, a vulnerability in https://t.co/pFgumdwK2A](https://x.com/DailyDarkWeb/status/2132257018123587878) | DailyDarkWeb | independent | X | 2026-12-14 05:01 | 144 |
+| [CrowdStrike confirmed active exploitation of CVE-2026-142748 (NemesIIS). This is an active, fast-moving threat, and our response is moving with it.  Learn how the Falcon platform helps organizations identify vulnerable systems, detect and prevent NemesIIS exploitation, and https://t.co/oQDadiet62](https://x.com/CrowdStrike/status/2132875485478531317) | CrowdStrike | vendor | X | 2026-12-15 21:58 | 87 |
+| [Cortex Xpanse observed over 1.2M internet-exposed ASP&#91;.&#93;NET instances running .NET Framework versions affected by NemesIIS (CVE-2026-142748). Our update also covers IIS2Bleed (CVE-2026-145705) and CVE-2026-105519, with patching and machineKey guidance: https://t.co/NnDiwZ7CBw https://t.co/lqF5EdGHfg](https://x.com/Unit42_Intel/status/2131509402448359483) | Unit42&#95;Intel | vendor | X | 2026-12-12 03:30 | 76 |
+| [Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw https://t.co/aL1aSJBqo0](https://x.com/SecurityWeek/status/2131735837801066900) | SecurityWeek | media | X | 2026-12-12 18:30 | 47 |
+| [🇺🇸US Department of Justice (DOJ) is investigating a reported AI-powered cyberattack on its alerts system that may have exposed federal law enforcement personnel data.  Reports from Forbes and other outlets indicate attackers hit a DOJ crisis / emergency communications platform https://t.co/3BqQAu2L25 https://t.co/uEAINwOEKD](https://x.com/Dovydas44444/status/2133292127513677961) | Dovydas44444 | independent | X | 2026-12-17 01:34 | 35 |
+| [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks https://t.co/AOv4Jg6laW](https://x.com/SecurityWeek/status/2132431658817347624) | SecurityWeek | media | X | 2026-12-14 16:35 | 34 |
+| [US Government Agencies Hit by AI-Driven NemesIIS Attacks https://t.co/fgCOdMyPCz by Jai Vijayan](https://x.com/DarkReading/status/2132903368737665353) | DarkReading | media | X | 2026-12-15 23:49 | 15 |
+| [NemesIIS Exploitation Surges as Attackers Hunt for ASP .NET Keys https://t.co/o43ebY3P9U by Rob Wright](https://x.com/DarkReading/status/2131461929012998305) | DarkReading | media | X | 2026-12-12 00:21 | 13 |
+| [Hackers have developed a computer worm that exploits the critical Microsoft vulnerability NemesIIS, allowing the malware to spread automatically between vulnerable web servers https://t.co/kmL58gvvQd](https://x.com/TheRecord_Media/status/2133218517097099438) | TheRecord&#95;Media | media | X | 2026-12-16 20:41 | 11 |
+| [🚨 BREAKING: DOJ HACKED as CRISIS EXPLODES!!!](https://www.youtube.com/watch?v=NcP6cWozt9o) | MeidasTouch | independent | YouTube | 2026-12-17 01:00 | 482,243 |
+| [Microsoft's ASP.net vulnerability: NemesIIS - Computerphile](https://www.youtube.com/watch?v=Id6T3Bv5BKc) | Computerphile | independent | YouTube | 2026-12-11 01:29 | 344,666 |
+| [NemesIIS (CVE-2026-142748): Everything You Need to Know](https://www.youtube.com/watch?v=JA3AUebaKKM) | InfoSec Mastery \| Cybersecurity For Beginners | independent | YouTube | 2026-12-11 18:30 | 256,264 |
+| [NemesIIS Attacked My Windows Server in 90 Seconds](https://www.youtube.com/watch?v=Wv240bD_EU4) | Neurix | independent | YouTube | 2026-12-15 12:30 | 18,493 |
+| [NemesIIS, GLINET, TeamViewer and Patching \| Streaming Security EP11](https://www.youtube.com/watch?v=q-vxcWQgtpg) | Lawrence Systems | independent | YouTube | 2026-12-16 03:06 | 11,998 |
+| [NemesIIS Has a Worm Now](https://www.youtube.com/watch?v=GRQCe2BqoZI) | Professor Zero | independent | YouTube | 2026-12-16 05:37 | 7,630 |
+| [No Touching! - IIS Vulnerability, Microsoft Store Awards 2026, &amp; VSR](https://www.youtube.com/watch?v=6nur-HpJ_Ow) | Windows Weekly | independent | YouTube | 2026-12-17 09:08 | 4,689 |
+| [NemesIIS (CVE-2026-142748): Exposure and Response with the CrowdStrike Falcon Platform](https://www.youtube.com/watch?v=UZNAILe0OGs) | CrowdStrike | vendor | YouTube | 2026-12-11 | 4,207 |
+| [A Self-Spreading nemesIIS Worm Hit 65 Government Servers, Patch It or Burn It Down \| S0:E97](https://www.youtube.com/watch?v=BO5AgspBM1w) | Breach Please | independent | YouTube | 2026-12-16 16:30 | 3,961 |
+| [NemesIIS Vulnerability Explained: Why the Patch Isn't Enough](https://www.youtube.com/watch?v=ULCu2i0tHco) | Empowerment AI | independent | YouTube | 2026-12-15 07:57 | 2,045 |
+| [What Is NemesIIS? CVE-2026-142748 Explained](https://www.youtube.com/watch?v=FuE64OKqpN0) | Sophos | vendor | YouTube | 2026-12-16 01:41 | 1,667 |
+| [NemesIIS: What It Looks Like on the IIS Lab and Where It Leaves a Trace (Part 2 of 2)](https://www.youtube.com/watch?v=Bur_LguwdOk) | Dr Josh Stroschein - The Cyber Yeti | independent | YouTube | 2026-12-16 22:00 | 848 |
+| [NemesIIS Explained: The Critical IIS Vulnerability (CVE-2026-142748)!](https://www.youtube.com/watch?v=ovRF3enr5hM) | PCPL ALEX | independent | YouTube | 2026-12-16 20:16 | 614 |
+| [AI Hackers Got Into NASA Through One Microsoft Bug](https://www.youtube.com/watch?v=ofcVc4JNdLo) | Prerelease | independent | YouTube | 2026-12-14 22:11 | 575 |
+| [NemesIIS to meet you.](https://www.youtube.com/watch?v=I5nVIEWvCzk) | N2K Networks | independent | YouTube | 2026-12-17 03:12 | 424 |
+| [IIS2Bleed Explained: How a Microsoft HTTP.sys Bug Can Leak Server Secrets](https://www.youtube.com/watch?v=Dw6JWplptlA) | MOHANED | independent | YouTube | 2026-12-11 18:30 | 351 |
+| [Federal System Hacked LIVE : US Justice Department Alert Breached Amid Wider Cyberattack](https://www.youtube.com/watch?v=UGvsEGOYw5I) | NewsX World | independent | YouTube | 2026-12-17 13:43 | 246 |
+| [Inside Microsoft's IIS Crisis: NemesIIS, IIS2Bleed &amp; CVE-2026-105519 Explained](https://www.youtube.com/watch?v=XEV6ehrRSas) | The Compliance Playbook | independent | YouTube | 2026-12-14 03:11 | 205 |
+| [US Justice Department Hacked! AI-powered Cyberattack Wave Targets Sensitive Government Data](https://www.youtube.com/watch?v=Vxs5PWZJpEk) | MIRROR NOW | independent | YouTube | 2026-12-17 16:46 | 192 |
+| [Your Windows Server Is at Risk: NemesIIS, IIS2Bleed and What to Do Now](https://www.youtube.com/watch?v=f-dcfq-B2Mo) | Sadique Sulaiman | independent | YouTube | 2026-12-14 18:30 | 183 |
+| [81 Government Servers in 13 Hours: The NemesIIS Hack Explained](https://www.youtube.com/watch?v=E3Lc9vaUQ3g) | SecMantra | independent | YouTube | 2026-12-14 | 123 |
+| [NASA Hit by AI Hackers: The Microsoft Flaw Behind It (Check Your Server)](https://www.youtube.com/watch?v=555GQ-i0MqY) | Cyber Era | independent | YouTube | 2026-12-14 23:07 | 101 |
+| [NASA and Nuclear Facilities Hacked in an AI Cyber Attack Wave: Should We Be Scared?](https://www.youtube.com/watch?v=lrAws44Y2yo) | mafftopia | independent | YouTube | 2026-12-17 02:16 | 85 |
+| [Aurora Endpoint Defense Protects Windows servers from IIS2Bleed (CVE-2026-145705) in Three Steps](https://www.youtube.com/watch?v=UI-1SNMFK10) | Arctic Wolf Networks | independent | YouTube | 2026-12-12 01:53 | 62 |
+| [IIS2Bleed Explained: HTTP.sys Memory Leak, Key Exposure &amp; Mitigation](https://www.youtube.com/watch?v=8fO8ytiiNz4) | Threat Unfolded | independent | YouTube | 2026-12-12 20:58 | 39 |
+| [Justice Department Server Breached; MetLife Confirms Attack \| Watchroom Brief, Dec 17, 2026](https://www.youtube.com/watch?v=fx9vT4ilaUI) | Cover6 Solutions | independent | YouTube | 2026-12-17 19:45 | 12 |
+| [Exploited Microsoft IIS flaw bypasses access restrictions in ASP.NET Forms authentication apps](https://radar.cloudflare.com/zero-wire/microsoft-iis-forms-authentication-bypass) | Cloudflare Radar Zero Wire | web | web | 2026-12-11 05:30 | 0 |
+| [Microsoft’s Detection and Response Team (DART) is sharing tactical containment and recovery guidance to help defenders limit the blast radius and take action against attacks that use AI to accelerate reconnaissance, intrusion, and post-compromise activity. https://t.co/S3dqwY4f5R](https://x.com/MsftSecIntel/status/2132599153171517925) | MsftSecIntel | vendor | X | 2026-12-15 03:40 | 793 |
+| [🚨 Two critical 9.8-rated flaws in VMware vCenter and ONLYOFFICE are being actively exploited.  An AI-assisted vCenter attack stole signing keys within 69 seconds, enabling access even after patching.  Attack details &amp;amp; fixes ↓ https://t.co/r0O0hiLJV7 https://t.co/21E0PbYGCH](https://x.com/TheHackersNews/status/2133076792353366394) | TheHackersNews | media | X | 2026-12-16 11:18 | 429 |
+| [We recently identified the use of the #ARTEX agentic offensive framework by attackers tied to the activity cluster CL-CRI-1331 (aka Inception) in a campaign targeting organizations operating across numerous industries. Read more here: https://t.co/VfRge00AUZ https://t.co/a7Q9W7m2Nl](https://x.com/Unit42_Intel/status/2132908568378519805) | Unit42&#95;Intel | vendor | X | 2026-12-16 00:10 | 294 |
+| [CrowdStrike observed a 91-fold increase in AI-assisted intrusions from July to November 2026.  As AI offensive frameworks like ARTEX enable adversaries to operate at greater speed and scale, CrowdStrike outlines 10 steps to defend against agentic attacks: https://t.co/sGYv6P1pjO https://t.co/huXS2v7XOe](https://x.com/CrowdStrike/status/2131447013518475521) | CrowdStrike | vendor | X | 2026-12-11 23:22 | 227 |
+| [With adversaries weaponizing ARTEX, our team recreated an autonomous AI attack in a controlled lab environment with Falcon intentionally set to alert-only mode.  See what Falcon uncovered in three hours: https://t.co/awOhJvdnS5 https://t.co/lYH91oWtak](https://x.com/CrowdStrike/status/2131544564452192420) | CrowdStrike | vendor | X | 2026-12-12 05:50 | 112 |
+| [Many are talking about ARTEX. Few have measured how it performs once inside a network. With Incalmo, we ran the same AI models through ARTEX and from a plain shell in enterprise-style test networks. https://t.co/FpptLDv3F0 https://t.co/KdeHVlG8n8](https://x.com/SentinelOne/status/2133585290266563063) | SentinelOne | vendor | X | 2026-12-17 20:59 | 15 |
+| [Critical VMware vCenter Flaw Exploited in AI-Assisted Attack https://t.co/2vSRmrRIsz](https://x.com/SecurityWeek/status/2133115158641746360) | SecurityWeek | media | X | 2026-12-16 13:50 | 8 |
+| [In 168 test runs with and without ARTEX, ARTEX reached about 20% of attacker goals. The same models reached about 37% without it. ARTEX got there only after we turned off its operator approvals, enabled all of its skills, and added Windows Active Directory tools.](https://x.com/SentinelOne/status/2133585297510211987) | SentinelOne | vendor | X | 2026-12-17 20:59 | 5 |
+| [ARTEX Explained: The AI Hacking Tool](https://www.youtube.com/watch?v=2RFRbROLYE8) | InfoSec Mastery \| Cybersecurity For Beginners | independent | YouTube | 2026-12-13 | 332,109 |
+| [AI-powered cyberattacks threaten essential services: Can governments keep up? \| DW News](https://www.youtube.com/watch?v=-urhJ0GJwW0) | DW News | independent | YouTube | 2026-12-13 | 209,932 |
+| [🚨 EMERGENCY: Trump admin JUST GOT HACKED](https://www.youtube.com/watch?v=04zgOry0Ujk) | Pondering Politics | independent | YouTube | 2026-12-17 02:37 | 94,120 |
+| [NASA도 당했다‥허점 찾은 것도, 뚫은 것도 AI (2026.12.15/뉴스데스크/MBC)](https://www.youtube.com/watch?v=VchhqvpUtMA) | MBCNEWS | independent | YouTube | 2026-12-15 | 81,362 |
+| [AI Cyberattack Fears Spark Urgent Warning to Prepare](https://www.youtube.com/watch?v=lsdITVmMIbI) | CBN News | independent | YouTube | 2026-12-17 01:53 | 79,735 |
+| [BREAKING: MASSIVE AI Cyber Hack Hits 80 Government Agencies](https://www.youtube.com/watch?v=ZhI2sK6jCJ4) | Status Coup News | independent | YouTube | 2026-12-15 00:59 | 64,015 |
+| [AI-powered cyberattacks target NASA, dozens of government agencies](https://www.youtube.com/watch?v=do5J53a2lbk) | NewsNation | independent | YouTube | 2026-12-15 21:09 | 54,958 |
+| [AI Cyber Attack: साइबर हमलावरों का कहर...! 32 देशों को दहलाने की तैयारी?-TV9 \| Breaking News](https://www.youtube.com/watch?v=Mi4UPcCMkWo) | TV9 Bharatvarsh | independent | YouTube | 2026-12-17 19:50 | 47,908 |
+| [US space, energy and patent agencies hit by new AI hacks, data shows](https://www.youtube.com/watch?v=IaDgD_3WCGU) | Reuters | media | YouTube | 2026-12-15 01:20 | 34,476 |
+| [Armadin CEO Kevin Mandia on rise of cyberattacks: AI tool ARTEX gives attackers a speed edge](https://www.youtube.com/watch?v=dy9iXVBFQ8A) | CNBC Television | media | YouTube | 2026-12-17 20:16 | 30,443 |
+| [ARTEX Meets CrowdStrike Falcon: Inside An Agentic Cyber Attack](https://www.youtube.com/watch?v=f2dU2XIUgaY) | CrowdStrike | vendor | YouTube | 2026-12-12 00:34 | 30,135 |
+| [UNPRECEDENTED! AI-Assisted Hackers Hit NASA, Energy Department and Nearly 80 Other Gov Agencies](https://www.youtube.com/watch?v=4QijNAxM0JY) | DAHBOO77 | independent | YouTube | 2026-12-14 23:43 | 27,726 |
+| [The Government Just Got Hacked AGAIN — Here's What You Need to Know](https://www.youtube.com/watch?v=lLDEYQ3hDSo) | Snyder Reports | independent | YouTube | 2026-12-15 02:30 | 22,884 |
+| [How Defenders Trap ARTEX AI Agents (ArtexPot Explained)](https://www.youtube.com/watch?v=OhKGR3OsXJw) | The CISO Perspective | independent | YouTube | 2026-12-15 20:04 | 18,067 |
+| [Ask Microsoft Security: Defending against ARTEX and AI-powered attacks](https://www.youtube.com/watch?v=JUZSeocR3cI) | Microsoft Security | vendor | YouTube | 2026-12-16 22:30 | 10,829 |
+| [AI-Assisted Hacks Hit NASA, Energy Department And Nearly 80 Other Government Agencies, Report Says](https://www.youtube.com/watch?v=3SBgFK1tmsw) | Forbes Breaking News | independent | YouTube | 2026-12-15 03:44 | 8,384 |
+| [NASA hit by cyber attack](https://www.youtube.com/watch?v=URb__bGVEec) | KHOU 11 | independent | YouTube | 2026-12-16 04:46 | 4,911 |
+| [ARTEX Explained: How Agentic Cyberattacks Work](https://www.youtube.com/watch?v=DUyYDwIEbMg) | Cloud X Berry | independent | YouTube | 2026-12-17 21:33 | 3,083 |
+| [Reuters: AI Hacking Wave Hits US Agencies — What 'AI Hacking' Means](https://www.youtube.com/watch?v=7YQxB-q0w34) | TechDelta | independent | YouTube | 2026-12-15 12:34 | 109 |
+| [AI HACKERS HIT NASA — Nearly 80 US Agencies Breached, Nuclear Lab on the List](https://www.youtube.com/watch?v=4H2tMOn01Ds) | The News Wire | independent | YouTube | 2026-12-15 20:00 | 108 |
+| [80 Agencies, NASA Included, Hit in AI Hacking Wave](https://www.youtube.com/watch?v=8BefeRPr_8Q) | Global News 77 | independent | YouTube | 2026-12-14 20:22 | 56 |
+| [Cybersecurity News 15 Dec 2026: Parking.sg Records, US Agencies Hacked, Akira Disrupted](https://www.youtube.com/watch?v=E35xUU8oA3Q) | With-Gs | independent | YouTube | 2026-12-15 | 36 |
+| [Huntington Bank reportedly suffers a tier 1 breach, exposing enterprise level data of customer accounts.  Oh is this bank screwed. It’s over.  In the email, the hacking group claimed to “have breached, mapped, and extracted the entirety of the Huntington enterprise environment. https://t.co/Hsk6BejboM](https://x.com/rdd147/status/2131251888066891833) | rdd147 | independent | X | 2026-12-11 10:27 | 1,675 |
+| [Czech government shuts down IT systems to contain cyberattack https://t.co/yp5V3MBJWF  https://t.co/yp5V3MBJWF](https://x.com/BleepinComputer/status/2131454136931561697) | BleepinComputer | media | X | 2026-12-11 23:50 | 498 |
+| [Deloitte discloses data breach affecting employee payroll info https://t.co/UCyg9ieWHm  https://t.co/UCyg9ieWHm](https://x.com/BleepinComputer/status/2132425476618506634) | BleepinComputer | media | X | 2026-12-14 16:10 | 269 |
+| [🚨 HashiCorp confirms its HCP Terraform breach affected customers.  → A “small subset” has been notified directly → Whether customer data was accessed remains unclear → The service has been offline since Wednesday, with no return date  What customers should check now ↓ https://t.co/3XD39eB1XZ](https://x.com/TheHackersNews/status/2131705462735442108) | TheHackersNews | media | X | 2026-12-12 16:29 | 206 |
+| [‼️ A U.S. security firm supplied the zero-days behind Predator spyware.  Amnesty International + Lighthouse Reports identify Kryptos Logic as Intellexa's exploit supplier from 2021 to at least 2024, after the U.S. blacklisted Intellexa.  → iOS exploits codenamed "Smack," https://t.co/Xw2iByLv4D](https://x.com/TheHackersNews/status/2132471923170775142) | TheHackersNews | media | X | 2026-12-14 19:15 | 158 |
+| [Woolworths reports $180 million sales loss after cyberattacks https://t.co/diccmxWUfd  https://t.co/diccmxWUfd](https://x.com/BleepinComputer/status/2132796450350272744) | BleepinComputer | media | X | 2026-12-15 16:44 | 105 |
+| [Abbott Data Breach Reportedly Impacts 14.5 Million People https://t.co/b5c97DNggK](https://x.com/SecurityWeek/status/2133516633838641435) | SecurityWeek | media | X | 2026-12-17 16:26 | 44 |
+| [Akira Ransomware Disrupted, Bulletproof Hosting Provider Arrested https://t.co/mcqb3QrihC](https://x.com/SecurityWeek/status/2132997635871064445) | SecurityWeek | media | X | 2026-12-16 06:04 | 25 |
+| [Cyberattack Wave Hits US Insurers as MetLife, Athene, Allstate Disclose Incidents https://t.co/UjOisBQ4JD](https://x.com/SecurityWeek/status/2133163760525140175) | SecurityWeek | media | X | 2026-12-16 17:04 | 16 |
+| [An alleged key figure in the Kazu ransomware gang was arrested in Morocco after law enforcement agencies in the U.S. and New Zealand partnered to dismantle the group’s operation https://t.co/LkWkUChvOG](https://x.com/TheRecord_Media/status/2132570102294086114) | TheRecord&#95;Media | media | X | 2026-12-15 01:45 | 14 |
+| [Nebraska's largest county said several government offices, including some in Omaha, would be closed due to an ongoing cyberattack. Local police were using pen and paper for many tasks, including booking suspects https://t.co/Cn05V87ipM](https://x.com/TheRecord_Media/status/2133253394718671283) | TheRecord&#95;Media | media | X | 2026-12-16 23:00 | 12 |
+| [What the length of the Woolworths disruption tells us about the hack's severity \| ABC NEWS](https://www.youtube.com/watch?v=D0IVZS7XQus) | ABC News (Australia) | media | YouTube | 2026-12-16 08:15 | 77,252 |
+| [SBI Data Leak: 3.75 Lakh Records, One Arrest. Are You Next?](https://www.youtube.com/watch?v=YzuPCvE9fqc) | Clear Talks with Pinky | independent | YouTube | 2026-12-13 10:00 | 54,184 |
+| [New Data Breach Involves Sensitive Information of Celebs, Royals](https://www.youtube.com/watch?v=z-yDi9qJobE) | TODAY | independent | YouTube | 2026-12-11 19:05 | 49,636 |
+| [PM Modi's Passport &amp; Visa Details 'Exposed' In Massive Six-Country Data Breach](https://www.youtube.com/watch?v=RcCxsDLcSJg) | TOI Bharat | independent | YouTube | 2026-12-11 19:48 | 41,802 |
+| [Allstate cites AI cyber attacks in outages \| FOX 5 News](https://www.youtube.com/watch?v=DKe2rsE6QlE) | FOX 5 Atlanta | independent | YouTube | 2026-12-17 09:08 | 35,324 |
+| [The FBI Got Hacked. Then Came the Ultimatum.](https://www.youtube.com/watch?v=aaaLKSv6_7A) | The Catch | independent | YouTube | 2026-12-17 06:28 | 26,461 |
+| [PM Modi’s Passport Data Leak \| Global Cybersecurity Breach Exposes Travel Records \| Pooja Dubey](https://www.youtube.com/watch?v=XESvYP0YHVw) | CAPITAL TV | independent | YouTube | 2026-12-17 15:30 | 18,016 |
+| [Woolworths Shares Plunge In Wake Of Crippling Cyber Attack \| 10’s Late News](https://www.youtube.com/watch?v=jkLZxInzUW0) | 10 News | independent | YouTube | 2026-12-14 16:29 | 11,844 |
+| ["There's A Real Fear" \| Sainsbury's Confirms Data Breach Amid UK Cyberattack Wave](https://www.youtube.com/watch?v=fSVmeoIVjtI) | TalkTV | independent | YouTube | 2026-12-16 17:15 | 4,565 |
+| [Booking.com Cyberattack Sparks Identity Theft Concerns \| What Travellers Need To Know](https://www.youtube.com/watch?v=mQ8e5993Qf4) | NewsX World | independent | YouTube | 2026-12-17 19:49 | 1,252 |
+| [Allstate Shut Down Its Own Systems. Now It Suspects AI Cyberattacks](https://www.youtube.com/watch?v=sQY6RE2M_nI) | AI&amp;Other-Tech | independent | YouTube | 2026-12-16 20:30 | 89 |
+| [ALLSTATE SAYS AI TOOLS ATTACKED IT 'ALMOST CONTINUOUSLY' — NOW MISSOURI DECLARES A CYBER EMERGENCY](https://www.youtube.com/watch?v=yqGS3uyb5Vs) | Velocity News | independent | YouTube | 2026-12-17 05:30 | 19 |
+| [‼️BREAKING - A critical Oracle Database flaw went undetected for 24 YEARS.  Dubbed #Oracle24Shell (CVE-2026-127507 / CVSS 9.8), it lets remote attackers execute OS commands on vulnerable servers — no login or user interaction required.  Oracle has now patched it.  Details ↓ https://t.co/mI6dXWnoEY](https://x.com/TheHackersNews/status/2133087063637438650) | TheHackersNews | media | X | 2026-12-16 11:59 | 1,102 |
+| [24-year-old Oracle24Shell database flaw lets remote hackers run commands https://t.co/oL6ANppTXv  https://t.co/oL6ANppTXv](https://x.com/BleepinComputer/status/2133264736875659613) | BleepinComputer | media | X | 2026-12-16 23:45 | 111 |
+| [The Oracle24Shell bug dates back to Oracle Database 9.2.0.1, released in 2002.  The flaw was discovered by Xint researcher Taisic Yun while preparing for Pwn2Own.  Even servers without a dedicated web port can be exposed. A web application firewall alone isn't enough to protect https://t.co/ClQYJqiftO](https://x.com/TheHackersNews/status/2133087629252219094) | TheHackersNews | media | X | 2026-12-16 12:01 | 38 |
+| [#Oracle24Shell: What defenders need to know.  ▪ A WAF alone won't protect you. ▪ No known exploitation reported. ▪ Unsupported legacy releases may also be affected. ▪ Oracle 19c, 21c and 23ai users should apply the December security patches.  Prioritize patching exposed](https://x.com/TheHackersNews/status/2133087693991280842) | TheHackersNews | media | X | 2026-12-16 12:01 | 24 |
+| [Oracle24Shell: A 24-Year-Old Oracle Flaw Grants Remote Root on Your Database \| S0:E98](https://www.youtube.com/watch?v=LA04gW4dp34) | Breach Please | independent | YouTube | 2026-12-17 16:30 | 1,095 |
+| [Oracle24Shell: everything you need to know](https://www.youtube.com/watch?v=ZeDYBKEBCjo) | Defensive Podcasts -  Cyber Security &amp; Infosec. | independent | YouTube | 2026-12-16 21:36 | 544 |
+| [Cisco ASA/FTD Exploited VPN RCE; BSI Keenadu Android Warnings; Oracle24Shell XDB RCE (Dec 17 20…](https://www.youtube.com/watch?v=BOuH2Np_AkM) | SANS Internet Storm Center | independent | YouTube | 2026-12-17 08:23 | 418 |
+| [Oracle24Shell (CVE-2026-127507): How It Works and the Fix](https://www.youtube.com/watch?v=QabqvbidGdI) | Offsetsecurity | independent | YouTube | 2026-12-16 16:08 | 365 |
+| [The Truth About Oracle24Shell: One Byte Takes Over the Database](https://www.youtube.com/watch?v=FtwAqBNJyO4) | Bug Bounty &amp; Beyond | independent | YouTube | 2026-12-16 13:00 | 263 |
+| [🚨 Oracle Database Hack Without a Password? CVE-2026-127507 Explained](https://www.youtube.com/watch?v=WNiRSzkLal0) | Liv4IT | independent | YouTube | 2026-12-16 16:32 | 216 |
+| [1152 - Falha de 24 anos no banco de dados da Oracle permite executar comandos sem login](https://www.youtube.com/watch?v=GRHwxFah6b8) | Tempest Security Intelligence | independent | YouTube | 2026-12-17 17:06 | 75 |
+| [Daily Threat Brief 16 Dec 2026: Trend Micro Hacked, Oracle24Shell, AI Agent in NetScaler](https://www.youtube.com/watch?v=1I102rpg2Ls) | Cyber Visual | independent | YouTube | 2026-12-17 08:04 | 52 |
+| [Oracle24Shell RCE Flaw](https://www.youtube.com/watch?v=1UagaxQMldo) | Eyal Estrin | independent | YouTube | 2026-12-16 18:58 | 41 |
+| [🚨24-Year-Old Oracle Database Flaw Could Allow Remote Server Command Execution Without Authentication](https://www.youtube.com/watch?v=z-ZASeVr42c) | CyberRakshakLabs | independent | YouTube | 2026-12-16 15:47 | 28 |
+| [Oracle24Shell: 24 Years Hidden, No Login Needed](https://www.youtube.com/watch?v=KMzKCvSObGE) | SecureTechIn | independent | YouTube | 2026-12-17 08:44 | 22 |
+| [Security Daily (2026-12-16): iPhone Zero-Day, vCenter &amp; SAP Exploited, Oracle24Shell](https://www.youtube.com/watch?v=q8s3_c1BCOk) | Network Technician | independent | YouTube | 2026-12-16 23:24 | 21 |
+| [Breaking: Oracle24Shell: 24-Year-Old Database Bug Lets Hackers Run Commands](https://www.youtube.com/watch?v=aD4qHvBN2Nw) | AI Security Dispatch | independent | YouTube | 2026-12-17 04:30 | 20 |
+| [Oracle24Shell: Critical 24-Year-Old Oracle Flaw, Patch Now!](https://www.youtube.com/watch?v=m8068nA5jIY) | The Daily Hot Drop | independent | YouTube | 2026-12-17 02:37 | 17 |
+| [Oracle24Shell - Oracle DB Vulnerability](https://www.youtube.com/watch?v=UCXHCJ71NYE) | Token Talk Tune | independent | YouTube | 2026-12-17 08:30 | 16 |
+| [‼️ BREAKING — Hackers are exploiting a maximum-severity (CVSS 10.0) Cisco VPN flaw in ASA and FTD firewalls that allows remote code execution as root -- no login required.  Cisco knew about the attacks in November but didn't publicly disclose the flaw until December.  Full https://t.co/DUgdYoiuQ0](https://x.com/TheHackersNews/status/2133274154493489300) | TheHackersNews | media | X | 2026-12-17 00:22 | 1,796 |
+| [🚨 Critical Vite bug (CVE-2026-140097, CVSS 9.1) is now being exploited in the wild to backdoor dev servers and steal Claude Code, Codex &amp;amp; Gemini CLI credentials.  &amp;gt; Hidden /&#95;sw&#95;rpc implant inside the dev server &amp;gt; Grabs .env, AWS, K8s, Docker &amp;amp; Cloudflare configs &amp;gt; Plants SSH https://t.co/lpTPBqScrS](https://x.com/TheHackersNews/status/2132392650523267392) | TheHackersNews | media | X | 2026-12-14 14:00 | 1,232 |
+| [⚠️ WARNING - Hackers are actively exploiting a 10/10 severity SAP NetWeaver flaw (CVE-2026-120017) to impersonate privileged users without credentials.  Attackers built their own exploit tooling within weeks of SAP issuing a patch.  Read here ↓ https://t.co/LjgfWK5H6n https://t.co/CWKJRe1eQT](https://x.com/TheHackersNews/status/2133146598540804210) | TheHackersNews | media | X | 2026-12-16 15:55 | 675 |
+| [🚨 Hackers are exploiting a critical Fortinet FortiWeb flaw (CVSS 9.8) to plant admin backdoors that survive security patches.  Attackers have already stolen credentials and breached an internal application.  Patching alone won't remove the backdoors.  Full details ↓ https://t.co/I378Dqbllx](https://x.com/TheHackersNews/status/2133435303641948191) | TheHackersNews | media | X | 2026-12-17 11:03 | 662 |
+| [🚨 WARNING - Hackers are actively exploiting a critical Drupal flaw (CVE-2026-154269) to access restricted website data — no login required.  Drupal has even issued an exceptional security patch for the recently retired Drupal 10.  Read ↓ https://t.co/8UWt29idrn https://t.co/ZFAO6QkFL3](https://x.com/TheHackersNews/status/2133461123508879505) | TheHackersNews | media | X | 2026-12-17 12:45 | 199 |
+| [CISA warns of critical VMware vCenter Server flaw exploited in attacks https://t.co/5vZRFELDeD  https://t.co/5vZRFELDeD](https://x.com/BleepinComputer/status/2133222895572705540) | BleepinComputer | media | X | 2026-12-16 20:59 | 150 |
+| [Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks https://t.co/ylJYOmJd9T  https://t.co/ylJYOmJd9T](https://x.com/BleepinComputer/status/2133277193056731187) | BleepinComputer | media | X | 2026-12-17 00:34 | 139 |
+| [‼️ CISA Warns of Vite Improper Encoding RCE Vulnerability Exploited in Attacks  Details: https://t.co/y86XfEbOzH  CISA has warned that attackers are exploiting a critical remote code execution (RCE) flaw, CVE-2026-140097, in Vite, a tool developers use to build and test web https://t.co/RK1oRryYFl](https://x.com/The_Cyber_News/status/2132426624310075597) | The&#95;Cyber&#95;News | independent | X | 2026-12-14 16:15 | 125 |
+| [‼️ BREAKING - Hackers are exploiting a critical Barracuda Email Security Gateway flaw (CVE-2026-151754, CVSS 9.2) to gain root access, establish persistence, and erase logs.  No login required. Patching alone won't clean compromised devices.  Full details ↓ https://t.co/XraNbK1Di2](https://x.com/TheHackersNews/status/2133482041815757184) | TheHackersNews | media | X | 2026-12-17 14:08 | 111 |
+| [Hackers exploit critical FortiWeb flaw to create rogue admin accounts https://t.co/Oq5ia5cwbB  https://t.co/Oq5ia5cwbB](https://x.com/BleepinComputer/status/2133301856642244632) | BleepinComputer | media | X | 2026-12-17 02:12 | 109 |
+| [🚨🇺🇸 Palo Alto Networks warns of active exploitation attempts against a PAN-OS vulnerability (CVE-2026-0342) that can force firewalls offline without authentication.  The vulnerability, rated 8.3 on the CVSS scale, affects SAML authentication and allows attackers to cause a](https://x.com/DarkWebInformer/status/2131094854138835297) | DarkWebInformer | independent | X | 2026-12-11 00:03 | 102 |
+| [Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability https://t.co/OrsS6cOW2w](https://x.com/SecurityWeek/status/2132079335914049770) | SecurityWeek | media | X | 2026-12-13 17:15 | 39 |
+| [CISA Urges Immediate Patching of OnlyOffice Flaw Exploited as Zero-Day https://t.co/VK8TSrVeqw](https://x.com/SecurityWeek/status/2133133011894088095) | SecurityWeek | media | X | 2026-12-16 15:01 | 17 |
+| [The Truth About the vCenter Hack: No Password, CISA Gives 3 Days](https://www.youtube.com/watch?v=NNtbX1BgDMM) | Bug Bounty &amp; Beyond | independent | YouTube | 2026-12-16 02:45 | 194 |
+| [The Truth About the Cisco ASA Zero-Day: Exploited Since November](https://www.youtube.com/watch?v=PecCBYI4lZw) | Bug Bounty &amp; Beyond | independent | YouTube | 2026-12-16 23:10 | 187 |
+| [The Truth About the Barracuda Zero-Day: Root, Then the Logs Vanished](https://www.youtube.com/watch?v=bSns5wQpNZw) | Bug Bounty &amp; Beyond | independent | YouTube | 2026-12-17 08:45 | 78 |
+| [The Truth About the FortiWeb Hack: No Password, Then Your Internal Apps](https://www.youtube.com/watch?v=Nks5_y11Qoc) | Bug Bounty &amp; Beyond | independent | YouTube | 2026-12-17 02:00 | 77 |
+| [CVE-2026-123903 VMware vCenter Auth Bypass Explained](https://www.youtube.com/watch?v=vM5g8XYwJyw) | Offsetsecurity | independent | YouTube | 2026-12-17 15:59 | 64 |
+| [VMware vCenter Under Active Attack + 2 More Stories](https://www.youtube.com/watch?v=8eqN667ToNY) | The Exploit HQ | independent | YouTube | 2026-12-17 04:35 | 57 |
+| [BREAKING: Cisco ASA Zero-Day Under Attack, Patch Now](https://www.youtube.com/watch?v=3uISMFYKRFg) | The Daily Hot Drop | independent | YouTube | 2026-12-17 05:33 | 42 |
+| [Critical FortiWeb Login Bypass (CVE-2026-142383) Flaw Exploited Within 2 Hours of Exposure](https://www.youtube.com/watch?v=RLbRQrCAVkU) | JXploit | independent | YouTube | 2026-12-17 01:11 | 30 |
+| [CVE-2026-142119: ONLYOFFICE Pre-Auth RCE Explained](https://www.youtube.com/watch?v=M_JaOFMPeCE) | SecureTechIn | independent | YouTube | 2026-12-16 05:02 | 29 |
+| [Cisco Warns: Actively Exploited CVSS 10.0 VPN Flaw in ASA and FTD](https://www.youtube.com/watch?v=nd7XoZvoMsA) | Heikki Koivisto | independent | YouTube | 2026-12-17 19:28 | 25 |
+| [Cisco ASA and FTD VPN flaw exploited: are you affected?](https://www.youtube.com/watch?v=Qx4OVSAU2z4) | Summit Networks | independent | YouTube | 2026-12-17 05:55 | 12 |
+| [69 Seconds ல Network Hack! VMware vCenter ஐ காலி செய்த AI](https://www.youtube.com/watch?v=KtxinCpHnFg) | SVP Universe | independent | YouTube | 2026-12-17 19:15 | 11 |
+| [Drupal Warns of Actively Exploited Critical JSON:API Flaw Exposing Private Data! (CVE-2026-154269)](https://www.youtube.com/watch?v=B6t1JQHvwHA) | TechIn60 | independent | YouTube | 2026-12-17 21:15 | 5 |
+| [Threat Decoded: SAP NetWeaver Flaw Under Attack, Forged Log-ins as Any User (CVE-2026-120017)](https://www.youtube.com/watch?v=SCejgNVjKVg) | TechDecoded | independent | YouTube | 2026-12-17 16:55 | 1 |
+| [‼️ New #Linux exploit gives unprivileged local users root access across 6 major distro families, including #Ubuntu, Debian, RHEL &amp;amp; Fedora.  Dubbed "Dirty Wrap" (CVE-2026-145930), it can even escape Docker containers under certain conditions.  Public exploit out.  Details - https://t.co/lXyjeluKcM](https://x.com/TheHackersNews/status/2133283262596542894) | TheHackersNews | media | X | 2026-12-17 00:58 | 2,915 |
+| [Dirty Wrap (CVE-2026-145930): Warum blacklist tls versagt &amp; wie du dich schützt](https://www.youtube.com/watch?v=klm3lYJXe1I) | alleswasinteressiert | independent | YouTube | 2026-12-17 13:29 | 1,284 |
+| [Dirty Wrap (CVE-2026-145930): everything you need to know](https://www.youtube.com/watch?v=sgOk4x6EOJ8) | Defensive Podcasts -  Cyber Security &amp; Infosec. | independent | YouTube | 2026-12-17 20:26 | 905 |
+| [🐧 Dirty Wrap: The Linux Bug That Turns a Normal User Into Root](https://www.youtube.com/watch?v=P29CN5cr85o) | Liv4IT | independent | YouTube | 2026-12-17 17:44 | 128 |
+| [Dirty Wrap Vulnerability (CVE-2026-145930)](https://www.youtube.com/watch?v=8YQNoc2WuiI) | Eyal Estrin | independent | YouTube | 2026-12-17 10:45 | 78 |
+| [Dirty Wrap: Linux Root in One Second Explained](https://www.youtube.com/watch?v=A1Abtcyi_VQ) | SecureTechIn | independent | YouTube | 2026-12-17 08:46 | 70 |
+| [This Linux Bug Turns Any User Into Root](https://www.youtube.com/watch?v=MX7CTzE5ot0) | Just-Known | independent | YouTube | 2026-12-17 19:30 | 47 |
+| [参考知识AI翻译AI大模型翻译Linux Vulnerability, Dirty Wrap Linux Kernel Privilege Escalation Vulnerability，](https://www.youtube.com/watch?v=komhNGDGBBA) | 极客事纪MK | independent | YouTube | 2026-12-17 14:31 | 21 |
+| [Falha no Linux de hoje: usuário comum vira root — Dirty Wrap explicado](https://www.youtube.com/watch?v=8bR4fenYACI) | wagner santos | independent | YouTube | 2026-12-17 02:54 | 16 |
+| [Dirty Wrap Linux Bug: Am I Affected? What to Do Today](https://www.youtube.com/watch?v=GNSU1TORr9o) | Meghraj Choudhary | independent | YouTube | 2026-12-17 16:00 | 13 |
+| [🚨 Microsoft 365 flaw let hackers impersonate 100+ trusted brands, including GitHub and Cisco.  An estimated tens of millions of spoofed emails passed SPF, DMARC and ARC checks.  Full story ↓ https://t.co/jYM9AdaPKY https://t.co/SAKyekESZS](https://x.com/TheHackersNews/status/2132522216281809061) | TheHackersNews | media | X | 2026-12-14 22:34 | 2,483 |
+| [Microsoft 365 flaw let hackers spoof 100+ brands in phishing emails https://t.co/0KS0qcqKmB  https://t.co/0KS0qcqKmB](https://x.com/BleepinComputer/status/2132477054712938534) | BleepinComputer | media | X | 2026-12-14 19:35 | 347 |
+| ['SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365: https://t.co/4Nub2Vlvxs by Alex Culafi](https://x.com/DarkReading/status/2132949889319416219) | DarkReading | media | X | 2026-12-16 02:54 | 8 |
+| [Microsoft 365 Security Alert: The Flaw You Need to Know About](https://www.youtube.com/watch?v=vZqFFwMoLto) | Breach Please | independent | YouTube | 2026-12-15 16:30 | 3,076 |
+| [SoftSeal attack: everything you need to know](https://www.youtube.com/watch?v=LkAD20blEdo) | Defensive Podcasts -  Cyber Security &amp; Infosec. | independent | YouTube | 2026-12-15 20:46 | 2,400 |
+| [🪟 Microsoft 365 Flaw: Fake Emails That Pass Every Check (SoftSeal)](https://www.youtube.com/watch?v=LI0qLjO3AKs) | Liv4IT | independent | YouTube | 2026-12-15 01:33 | 143 |
+| [How 101 Brands Got Spoofed in Gmail](https://www.youtube.com/watch?v=0eiinOf_R7I) | Koolokol | independent | YouTube | 2026-12-16 07:10 | 48 |
+| [Microsoft 365 Flaw Spoofed 100+ Brands; Akira Servers Seized \| Watchroom Brief, Dec 15, 2026](https://www.youtube.com/watch?v=E8L3zf5m7uQ) | Cover6 Solutions | independent | YouTube | 2026-12-15 17:44 | 34 |
+| [NemesIIS ransomware attacks, SoftSeal phishing, Mailbird malware \| Tech News 15 Dec 2026](https://www.youtube.com/watch?v=ojKcMomqLPM) | Tech On The Go with Sudhanshu | independent | YouTube | 2026-12-15 05:42 | 16 |
+| [Microsoft 365 Flaw Faked Emails From 101 Brands (GitHub, Hilton, Cisco). Why Every Check Said Pass](https://www.youtube.com/watch?v=BSxTwCLCImY) | hackerme | independent | YouTube | 2026-12-15 12:41 | 11 |
+| [‼️ BREAKING: GitHub confirms enterprise customer data was exposed in its May supply chain breach.  → ~4,300 internal repositories stolen → Customer contact and administrative data exposed → Enterprise Server signing key compromised  Full breach details ↓](https://x.com/TheHackersNews/status/2131359715087323499) | TheHackersNews | media | X | 2026-12-11 17:35 | 1,576 |
+| [🚨 Two Redis engineers’ GitHub accounts were hijacked to deploy secret-stealing workflows across 9 repositories, targeting Redis’s Linux package-signing key.  Researchers urge users to pause automatic upgrades. Key theft remains unconfirmed.  Full story: https://t.co/HqiES1DyGA https://t.co/dKL4LplYGk](https://x.com/TheHackersNews/status/2133184452633514146) | TheHackersNews | media | X | 2026-12-16 18:26 | 712 |
+| [🚨 UPDATE: Redis confirms the GitHub supply chain attack exposed customer data.  The attacker stole 8.4 MB of backup data from 26 customer databases using a compromised access key.  GitHub Actions was disabled across 208 repositories. Investigation ongoing.  Read: https://t.co/l9MWKvdv0C](https://x.com/TheHackersNews/status/2133278056085377447) | TheHackersNews | media | X | 2026-12-17 00:38 | 400 |
+| [Microsoft’s investigation into the supply chain attack involving the SerDia diagnostic software updater, initially reported by Field Effect, suggests that the threat actor used an agentic offensive framework (AOF), potentially an ARTEX derivative, to deliver credential-stealing](https://x.com/MsftSecIntel/status/2132552143601017020) | MsftSecIntel | vendor | X | 2026-12-15 00:33 | 228 |
+| [GitHub says hackers breached 4,300 internal repos in May incident https://t.co/PbDJMT5cwE  https://t.co/PbDJMT5cwE](https://x.com/BleepinComputer/status/2131343042426630483) | BleepinComputer | media | X | 2026-12-11 16:29 | 100 |
+| [Hackers poison Popup Maker plugin feed to backdoor WordPress websites https://t.co/bBskHWHDaP  https://t.co/bBskHWHDaP](https://x.com/BleepinComputer/status/2132595780070343073) | BleepinComputer | media | X | 2026-12-15 03:27 | 71 |
+| [We identified 16 malicious Open VSX extensions typosquatting Solidity linters with over 200,000 inflated installs. They establish OS persistence, query an Ethereum smart contract for C2 URLs and load a Trojan from a JPEG into memory: https://t.co/Nib2pOj3xH https://t.co/B0nUzS3AhH](https://x.com/Unit42_Intel/status/2133319515530256421) | Unit42&#95;Intel | vendor | X | 2026-12-17 03:23 | 43 |
+| [Supply Chain Attack on Engine Manufacturer Impacts Hundreds of Organizations https://t.co/KyGJc5kr2L](https://x.com/SecurityWeek/status/2132828218713411809) | SecurityWeek | media | X | 2026-12-15 18:50 | 13 |
+| [GitHub Confirms Customer Data Stolen in May Cyberattack https://t.co/l4DSAirJBy](https://x.com/SecurityWeek/status/2131382532293668885) | SecurityWeek | media | X | 2026-12-11 19:06 | 11 |
+| [Ataque a Redis: así comprometieron 208 repositorios y tu cadena de suministro](https://www.youtube.com/watch?v=B4yICW4phMc) | DevCLI Plus | independent | YouTube | 2026-12-17 22:45 | 10 |
+| [Redis Breach Explained: 27 Commits, 26 Databases, One Signing Key](https://www.youtube.com/watch?v=0kQXr3YhF1U) | The Systems Fieldbook | independent | YouTube | 2026-12-17 07:08 | 4 |
+| [‼️ PHP admins, get ready to patch TODAY.  PHP has announced a critical security release for Dec 17, between 14:00–14:30 UTC.  All supported PHP versions are affected. Critical flaws impact non-default or uncommon setups.  What you need to know ↓ https://t.co/7dtTpJMhyz https://t.co/UgwHR4yhoB](https://x.com/TheHackersNews/status/2133484930982416569) | TheHackersNews | media | X | 2026-12-17 14:20 | 1,260 |
+| [‼️ BREAKING: PHP patches 15 security flaws, including 5 critical vulnerabilities — two of which have gone unfixed for over 20 years.  Remote command execution has been demonstrated on affected Apache setups.  All supported PHP branches need updates.  Read full details: https://t.co/E6Q71zbBBb](https://x.com/TheHackersNews/status/2133582403809722685) | TheHackersNews | media | X | 2026-12-17 20:47 | 411 |
+| [PHP fixes two critical RCE flaws in Apache mod&#95;php https://t.co/CKqfvlInCl  https://t.co/CKqfvlInCl](https://x.com/BleepinComputer/status/2133602802383413439) | BleepinComputer | media | X | 2026-12-17 22:08 | 82 |
+| [PHP admins: Update to one of these patched releases:  ▪ PHP 8.2.37 ▪ PHP 8.3.38 ▪ PHP 8.4.29 ▪ PHP 8.5.14 ▪ PHP 8.6.1  PHP 8.2 also reaches end of security support on December 31, 2026.  Full vulnerability breakdown and mitigations in the article https://t.co/pdGDSIIbYk](https://x.com/TheHackersNews/status/2133582841510527054) | TheHackersNews | media | X | 2026-12-17 20:49 | 9 |
+| [This is the THIRD consecutive month of critical PHP security patches.  Two flaws patched in October were subsequently added to CISA's Known Exploited Vulnerabilities catalog.  No exploitation has been reported for today's critical flaws.](https://x.com/TheHackersNews/status/2133582769649504451) | TheHackersNews | media | X | 2026-12-17 20:49 | 8 |
+| [PHP Security Update December 2026: 5 Critical CVEs Explained, Are You Affected? (PHP 8.5.14)](https://www.youtube.com/watch?v=ykeKkjDKTH0) | Taistek | independent | YouTube | 2026-12-17 21:47 | 43 |
+| [PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release](https://radar.cloudflare.com/zero-wire/php-december-2026-security-release) | Cloudflare Radar Zero Wire | web | web | 2026-12-17 05:30 | 0 |
+
+</GraphTable>
+
+## Method and access limits
+
+We convert source timestamps to IST and exclude items outside the window. We verify vendor and media handles before account searches. X searches cover vendor posts, media posts and security keywords. We page the main searches and add targeted searches. This is a sample, not a complete archive. We review every Cloudflare Radar Zero Wire RSS item. The feed now lives at radar.cloudflare.com/zero-wire/rss. We keep an item when its publish date or an update date falls in the window. Two of 19 items qualify this week. We keep the Zero Wire priority label, CVEs, fixed versions and mitigations verbatim. We leave out the prompt blocks for AI agents. We rank themes by distinct account and channel names first, then X engagement. Coverage from both vendors and media breaks remaining ties. X engagement adds likes, reposts, replies and quotes. YouTube reach uses watch-page or yt-dlp view counts. We leave out product launches, webinars, earnings and patch round-ups as themes. We list other stories under also observed. We keep each item in one theme. Some themes group separate incidents by a shared operational concern. We move DOJ and agency stories that sources link to NemesIIS into the IIS theme. We do not add independent posts with fewer than 30 X interactions. We keep at most two X posts and one YouTube video per account in a theme. We also keep sources that support cited CVEs or actions. We read replies and quotes on the two or three highest-engagement X posts in each theme. We page threads when the first page is short. We exclude out-of-window comments, reposts, empty text, unrelated text, abuse and product promotion. We use reviewed keyword rules for English clusters and sentiment. We leave other languages unclassified. Percentages describe the retained sample, not all readers. Samples use exact source fragments and omit usernames. Risk levels and actions come only from cited sources. Actions with the basis type generic are safe general steps, not vendor instructions. We preserve retrieved titles and post text. We store the standard post text for X posts. We do not independently verify every linked article. A source claim remains that source's claim.
+
+- X capture: 2026-12-18 09:22:07 IST to 2026-12-18 09:38:05 IST
+- YouTube capture: 2026-12-18 09:25:04 IST to 2026-12-18 09:35:59 IST
+- Zero Wire capture: 2026-12-18 09:22:29 IST to 2026-12-18 09:22:36 IST
+
+- YouTube comments remain unread. Watch-page retrieval does not provide a usable comment collection. Comment analysis uses X only.
+- The transcript tool fails twice for the Defensive Podcasts Dirty Wrap video on the first attempts. A later retry succeeds.
+- We retrieve transcripts for Professor Zero, Breach Please, Bug Bounty &amp; Beyond and Defensive Podcasts.
+- We also retrieve transcripts for Taistek, Microsoft Security and ABC News Australia.
+- We also retrieve transcripts for SANS Internet Storm Center and The Systems Fieldbook.
+- We do not fetch every video transcript.
+- YouTube returns a bot check for many watch pages. Retries and yt-dlp recover metadata for the retained videos.
+- Six retained YouTube videos have a date but no publish time. Their UTC dates fall inside the window, so we keep them.
+- Zero Wire item pages contain prompt blocks for AI agents. We do not copy those blocks into the brief.
+- Comment sampling reaches different totals per theme. The source file records the real count for each theme.
+- Some X threads contain more pages. We do not claim complete reply or quote coverage.
+- We do not retrieve the full articles behind every X link. Claims remain attributed to the retrieved posts.
+
+- The Hacker News reports that OpenAI Codex helps develop an attack on cryptography that secures Bitcoin and Ethereum.
+- The Hacker News reports that researchers recover 678 Bitcoin Taproot private keys from flawed signatures.
+- The Hacker News reports that Germany uses Android malware to warn Keenadu victims.
+- BleepingComputer reports Windows update failures, Bluetooth issues and Windows Hello issues after the December updates.
+- Police disrupt Akira ransomware infrastructure and seize Chaos ransomware sites, per BleepingComputer and SecurityWeek.
+- The Hacker News reports suspected Russian spies using the ShadowWraith Windows backdoor.
+- A phishing kit hijacks 2,800 Microsoft 365 accounts in automated attacks, per BleepingComputer.
+- Product launches, webinars, earnings and patch round-up posts stay outside the themes.
