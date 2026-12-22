@@ -221,6 +221,8 @@ The checker also warns about these:
 
 Deltas compare with the newest earlier week that has a `data.json`, so a missing week is skipped. Do not reuse a key for an unrelated storyline. Do not edit published weeks to rename keys.
 
+`pnpm check:week` errors when a week introduces a new `themes[].key` whose `short_name` matches a theme that dropped out of the previous data week (trimmed, lowercased, collapsed whitespace). Reuse the previous key named in the error. A continuing key may rename `short_name`. The published pair `2026-11-06_2026-11-12` / `aiattack` is left as archived.
+
 `ranking[].key` uses the theme key for themes. `sources[].theme` uses a theme key or a ranking key.
 
 ## New platforms and types

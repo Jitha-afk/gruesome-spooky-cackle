@@ -2,7 +2,7 @@
 import { spawnSync } from "node:child_process"
 import fs from "node:fs"
 import path from "node:path"
-import { BuildError, loadWeeks, reportsRoot } from "../lib/brief.mjs"
+import { BuildError, loadWeeks, previousDataWeek, reportsRoot } from "../lib/brief.mjs"
 import { accentBoot } from "../lib/accent.mjs"
 import { checkWeek } from "../lib/check.mjs"
 
@@ -45,7 +45,8 @@ for (const week of weeks) {
   if (week.kind !== "data") continue
   const file = path.join(reportsRoot(), week.name, "data.json")
   const raw = JSON.parse(fs.readFileSync(file, "utf8").replace(/^\uFEFF/, ""))
-  for (const item of checkWeek(raw, week.name)) {
+  const previous = previousDataWeek(weeks, week.name)
+  for (const item of checkWeek(raw, week.name, previous?.data ?? null)) {
     if (item.level === "error") stops.push(`${path.relative(root, file)}: ${item.path ? `${item.path} ` : ""}${item.message}`)
   }
 }

@@ -38,6 +38,38 @@ function targets() {
   })
 }
 
+/** Directory that holds sibling week folders for this target, or null. */
+function reportsDir(target) {
+  if (target.dir) return path.dirname(target.dir)
+  if (target.file) return path.dirname(path.dirname(target.file))
+  return null
+}
+
+/**
+ * Parsed data.json of the immediately preceding data week, or null.
+ * Skips folders with no data.json so a missing week does not break the comparison.
+ */
+function previousWeekData(target) {
+  if (target.folder == null || !WEEK_FOLDER.test(target.folder)) return null
+  const dir = reportsDir(target)
+  if (!dir || !fs.existsSync(dir) || !fs.statSync(dir).isDirectory()) return null
+  const earlier = fs
+    .readdirSync(dir)
+    .filter((name) => WEEK_FOLDER.test(name) && name < target.folder)
+    .filter((name) => {
+      const file = path.join(dir, name, "data.json")
+      return fs.existsSync(file) && fs.statSync(file).isFile()
+    })
+    .sort()
+  const previous = earlier.at(-1)
+  if (!previous) return null
+  try {
+    return JSON.parse(fs.readFileSync(path.join(dir, previous, "data.json"), "utf8").replace(/^\uFEFF/, ""))
+  } catch {
+    return null
+  }
+}
+
 function check(target) {
   const findings = []
   const error = (where, message) => findings.push({ level: "error", path: where, message })
@@ -70,7 +102,7 @@ function check(target) {
     return findings
   }
   const folder = target.folder != null && WEEK_FOLDER.test(target.folder) ? target.folder : null
-  findings.push(...checkWeek(data, folder))
+  findings.push(...checkWeek(data, folder, previousWeekData(target)))
   return findings
 }
 
