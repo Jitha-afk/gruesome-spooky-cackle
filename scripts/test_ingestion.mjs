@@ -39,7 +39,7 @@ import {
   windowLabel,
   withPositionalRanks,
 } from "../lib/brief.mjs"
-import { LIMITS, WEEK_TITLE, checkWeek } from "../lib/check.mjs"
+import { LIMITS, WEEK_TITLE, checkThemeKeys, checkWeek } from "../lib/check.mjs"
 import { loadSchema, schemaErrors } from "../lib/schema.mjs"
 
 const ROOT = path.join(import.meta.dirname, "..")
@@ -223,6 +223,80 @@ test("minimal.json passes the gate and only warns about optional fields", () => 
 
 test("every published week passes the gate", () => {
   for (const week of weekFolders()) assert.deepEqual(gateErrors(week.data, week.name), [], week.name)
+})
+
+const continuityErrors = (data, previous, folder = null) =>
+  checkThemeKeys(data, previous, folder).filter((item) => item.level === "error")
+
+test("a drifted theme key whose short_name matches a dropped theme is an error that names the previous key", () => {
+  const previous = structuredClone(COMPLETE)
+  const current = structuredClone(COMPLETE)
+  current.themes[0].key = "acmegw2"
+  current.themes[0].short_name = "  Acme   GW "
+  const errors = continuityErrors(current, previous, "2026-11-13_2026-11-19")
+  assert.equal(errors.length, 1, JSON.stringify(errors))
+  assert.equal(errors[0].path, "themes[0].key")
+  assert.match(errors[0].message, /"acmegw2"/)
+  assert.match(errors[0].message, /"acmegw"/)
+  assert.match(errors[0].message, /Acme {3}GW|Acme GW/)
+  assert.match(errors[0].message, /Reuse "acmegw"/)
+  assert.ok(checkWeek(current, "2026-11-13_2026-11-19", previous).some((item) => item.level === "error" && /Reuse "acmegw"/.test(item.message)))
+})
+
+test("a continuing theme key that renames its short_name passes the continuity check", () => {
+  const previous = structuredClone(COMPLETE)
+  const current = structuredClone(COMPLETE)
+  current.themes[0].short_name = "Gateway"
+  assert.deepEqual(continuityErrors(current, previous, "2026-11-13_2026-11-19"), [])
+})
+
+test("a genuinely new storyline passes the continuity check", () => {
+  const previous = structuredClone(COMPLETE)
+  const current = structuredClone(COMPLETE)
+  current.themes[0].key = "newstory"
+  current.themes[0].short_name = "New story"
+  current.themes[0].name = "A new storyline that was not on last week's board"
+  assert.deepEqual(continuityErrors(current, previous, "2026-11-13_2026-11-19"), [])
+})
+
+test("the grandfathered 2026-11-06_2026-11-12:aiattack pair passes the continuity check", () => {
+  const previous = read(path.join(REPORTS, "2026-10-30_2026-11-05", "data.json"))
+  const current = read(path.join(REPORTS, "2026-11-06_2026-11-12", "data.json"))
+  assert.ok(previous.themes.some((theme) => theme.key === "aioffence" && theme.short_name === "AI attacks"))
+  assert.ok(current.themes.some((theme) => theme.key === "aiattack" && theme.short_name === "AI attacks"))
+  assert.deepEqual(continuityErrors(current, previous, "2026-11-06_2026-11-12"), [])
+  const drifted = continuityErrors(current, previous, "2026-11-13_2026-11-19")
+  assert.ok(drifted.some((item) => /Reuse "aioffence"/.test(item.message)), JSON.stringify(drifted))
+})
+
+test("published weeks keep theme-key continuity against the previous data week", () => {
+  const weeks = weekFolders().sort((a, b) => a.name.localeCompare(b.name))
+  for (let index = 1; index < weeks.length; index += 1) {
+    assert.deepEqual(continuityErrors(weeks[index].data, weeks[index - 1].data, weeks[index].name), [], weeks[index].name)
+  }
+})
+
+test("check:week compares a single week with its preceding data week", () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), "weeks-"))
+  try {
+    const put = (name, data) => {
+      fs.mkdirSync(path.join(dir, name))
+      fs.writeFileSync(path.join(dir, name, "data.json"), JSON.stringify(data))
+    }
+    put("2026-10-30_2026-11-05", COMPLETE)
+    const drifted = structuredClone(COMPLETE)
+    drifted.meta.window.start = "2026-11-06 00:00 IST"
+    drifted.meta.window.end = "2026-11-12 23:59 IST"
+    drifted.themes[0].key = "acmegw2"
+    put("2026-11-06_2026-11-12", drifted)
+    const script = path.join(ROOT, "scripts", "check_week.mjs")
+    const single = spawnSync(process.execPath, [script, path.join(dir, "2026-11-06_2026-11-12")], { encoding: "utf8" })
+    assert.equal(single.status, 1, single.stdout + single.stderr)
+    assert.match(single.stdout, /Reuse "acmegw"/)
+    assert.match(single.stdout, /"acmegw2"/)
+  } finally {
+    fs.rmSync(dir, { recursive: true, force: true })
+  }
 })
 
 test("schema and gate agree when any field is removed", () => {

@@ -42,6 +42,7 @@ In GitHub Actions it also adds annotations to the pull request.
   - a missing required field or a wrong type
   - a source id that two posts share, or a key post that is not in `sources`
   - a day that does not exist, or a window that does not match its folder
+  - a new theme key whose `short_name` matches a theme dropped from the previous data week
 
   CI fails before the build, so GitHub Pages keeps serving the last good site. A broken week never goes live half-built.
 - **Warnings publish, but not as designed.** Long labels are cut with "…" and long paragraphs clamp. Missing optional fields use their fallbacks, and an unknown platform gets a spare colour. Each warning names the field and its effect, so fix them when you can.
