@@ -1822,7 +1822,7 @@
     },
     {
       "rank": 6,
-      "key": "aof_artex",
+      "key": "aiattack",
       "name": "Threat actors expand agentic offensive frameworks beyond ARTEX",
       "short_name": "AI attacks",
       "why_line": "Five major vendors warn that attackers adopt ARTEX and CyberStrikeAI to automate intrusions.",
@@ -2910,7 +2910,7 @@
     },
     {
       "rank": 10,
-      "key": "php_dec",
+      "key": "php",
       "name": "PHP December 2026 release fixes 15 flaws across supported branches",
       "short_name": "PHP release",
       "why_line": "PHP fixes gb18030 SQL injection, mod_php use-after-free and session disclosure flaws.",
@@ -3153,7 +3153,7 @@
       "yt_views": 1100
     },
     {
-      "key": "aof_artex",
+      "key": "aiattack",
       "name": "Threat actors expand agentic offensive frameworks beyond ARTEX",
       "short_name": "AI attacks",
       "accounts": 36,
@@ -3185,7 +3185,7 @@
       "yt_views": 204
     },
     {
-      "key": "php_dec",
+      "key": "php",
       "name": "PHP December 2026 release fixes 15 flaws across supported branches",
       "short_name": "PHP release",
       "accounts": 23,
@@ -3237,12 +3237,7 @@
       },
       "engagement": 2230,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaKTQr_bgAITSrn.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135431097999876389",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaKTQr_bgAITSrn.jpg",
       "note_text": "‼️ BREAKING -- The organization that sets web standards has been hacked.\n\nA hacker exploited a critical HTML validator flaw (CVSS 9.8), spent 32 hours inside W3C’s network and stole password hashes.\n\nW3C has reset every account password.\n\nFull story ↓ https://t.co/u2QNgSCAID https://t.co/A7gB9cpni2"
     },
     {
@@ -3288,12 +3283,7 @@
       },
       "engagement": 1,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaOJp6laUAA0jZr.jpg",
-        "credit": "@wirelesslyhere",
-        "link": "https://x.com/wirelesslyhere/status/2135702033999306953",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaOJp6laUAA0jZr.jpg",
       "note_text": "Daily Hack Sheet #059 is live: ServiceNow confirms its AI Platform zero-day was exploited, W3C resets passwords after a breach through its HTML validator, and Ivanti-breach attackers planted rogue app secrets in Microsoft tenants. Tool of the Day: DefectDojo. https://t.co/PdsmRMhX7z"
     },
     {
@@ -3316,12 +3306,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaMrS8XasAAseNz.jpg",
-        "credit": "@ThreatAft",
-        "link": "https://x.com/ThreatAft/status/2135598279358603529",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaMrS8XasAAseNz.jpg",
       "note_text": null
     },
     {
@@ -3459,12 +3444,7 @@
       },
       "engagement": 10,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaK_NkybwAAC17n.jpg",
-        "credit": "@mohdkamil05",
-        "link": "https://x.com/mohdkamil05/status/2135479421129887859",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaK_NkybwAAC17n.jpg",
       "note_text": "‼️ (W3C) the organization that sets core web standards was breached via a critical HTML validator flaw (CVSS 9.8).\n\nAttackers exploited the Nu HTML Checker vulnerability (GHSA-h42g-x9f9-rgvr, no CVE) on December 19–20, 2026 to spend 32 hours inside W3C's network and exfiltrate https://t.co/1MSENVzDG8"
     },
     {
@@ -3487,12 +3467,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaNLhgqWQAAMuC0.jpg",
-        "credit": "@reconxio",
-        "link": "https://x.com/reconxio/status/2135634018251001862",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaNLhgqWQAAMuC0.jpg",
       "note_text": "🚨 W3C, the group that sets web standards, was hacked through its own HTML validator.\n\nW3C has confirmed it. The attacker spent 32 hours moving through internal systems. What was reached:\n\n• account password hashes, copied\n• staff and board mailboxes\n• member and participant https://t.co/pklOjOAuzu"
     },
     {
@@ -3515,12 +3490,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaMSlYqbgAAUdyt.jpg",
-        "credit": "@agentreleases",
-        "link": "https://x.com/agentreleases/status/2136114724181795014",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaMSlYqbgAAUdyt.jpg",
       "note_text": "W3C suffered a 32-hour internal infrastructure breach after an unauthenticated flaw in Nu HTML Checker (GHSA-h42g-x9f9-rgvr) let requests run commands on its validator servers.\n\nVersions before 26․12․22 accepted arbitrary schema and preset URLs, including inline data: URLs, and https://t.co/mkq9znDOTo"
     },
     {
@@ -3543,12 +3513,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaLi0GVW0AAKyaJ.jpg",
-        "credit": "@BACOOR_NEWS",
-        "link": "https://x.com/BACOOR_NEWS/status/2135518560126406657",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaLi0GVW0AAKyaJ.jpg",
       "note_text": "🚨 W3C breach: attacker hunted crypto terms in stolen email for 32 hours\n\nAn attacker broke into the World Wide Web Consortium (W3C), the body that writes the rules for the web, through its public HTML validator and spent 32 hours inside its systems, searching staff and board https://t.co/E4I01gUjUS"
     },
     {
@@ -3594,12 +3559,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaRmGHtWUAAANrG.jpg",
-        "credit": "@tegisorg",
-        "link": "https://x.com/tegisorg/status/2135944390463914424",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaRmGHtWUAAANrG.jpg",
       "note_text": "The web's standards body was hacked through its own page checker\n\nThe World Wide Web Consortium says an attacker got in through its public HTML validator and moved through its systems for 32 hours. They copied the hashed passwords of its accounts and read several staff mailboxes. https://t.co/645Ezd4hgA"
     },
     {
@@ -3645,12 +3605,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaKZO5GWwAA6Krk.jpg",
-        "credit": "@dailytechonx",
-        "link": "https://x.com/dailytechonx/status/2135437656964096172",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaKZO5GWwAA6Krk.jpg",
       "note_text": "A severe breach hits the W3C: a critical flaw in Nu HTML Checker allowed attackers remote command execution, exposing password hashes, internal code repositories, and board emails. The fix (v26.12.22) closes the door by removing bundled Saxon, disallowing untrusted schemas, and https://t.co/Sl5biyEDcl"
     },
     {
@@ -3788,12 +3743,7 @@
       },
       "engagement": 88,
       "theme": "w3c",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaMMAmybMAEOCE6.jpg",
-        "credit": "@The_Cyber_News",
-        "link": "https://x.com/The_Cyber_News/status/2135563882567790905",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaMMAmybMAEOCE6.jpg",
       "note_text": "‼️ Hackers Breach W3C Through Critical HTML Validator Flaw, Steal Password Data \n\nDetails: https://t.co/zfVXIGAIah\n\nAn attacker breached the World Wide Web Consortium’s internal infrastructure through a critical vulnerability in its public HTML validator, stealing account https://t.co/8HPf2UVjJ5"
     },
     {
@@ -3813,12 +3763,7 @@
       },
       "engagement": 64,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Usbx-qrsOT8/hqdefault.jpg",
-        "credit": "TechIn60",
-        "link": "https://www.youtube.com/watch?v=Usbx-qrsOT8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Usbx-qrsOT8/hqdefault.jpg"
     },
     {
       "id": "yt_SYG6kTEbuGg",
@@ -3837,12 +3782,7 @@
       },
       "engagement": 56,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/SYG6kTEbuGg/hqdefault.jpg",
-        "credit": "Roberto Mas · Breaking AI",
-        "link": "https://www.youtube.com/watch?v=SYG6kTEbuGg",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/SYG6kTEbuGg/hqdefault.jpg"
     },
     {
       "id": "yt_g1rxdTYv9-w",
@@ -3861,12 +3801,7 @@
       },
       "engagement": 30,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/g1rxdTYv9-w/hqdefault.jpg",
-        "credit": "AI • Cybersecurity • Tech Intelligence",
-        "link": "https://www.youtube.com/watch?v=g1rxdTYv9-w",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/g1rxdTYv9-w/hqdefault.jpg"
     },
     {
       "id": "yt_0B86VXfYivA",
@@ -3885,12 +3820,7 @@
       },
       "engagement": 21,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/0B86VXfYivA/hqdefault.jpg",
-        "credit": "Phoenix Security",
-        "link": "https://www.youtube.com/watch?v=0B86VXfYivA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/0B86VXfYivA/hqdefault.jpg"
     },
     {
       "id": "yt_DmjTG8P1LNs",
@@ -3909,12 +3839,7 @@
       },
       "engagement": 14,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/DmjTG8P1LNs/hqdefault.jpg",
-        "credit": "hackerme",
-        "link": "https://www.youtube.com/watch?v=DmjTG8P1LNs",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/DmjTG8P1LNs/hqdefault.jpg"
     },
     {
       "id": "yt_0rOfYOIC3JY",
@@ -3933,12 +3858,7 @@
       },
       "engagement": 14,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/0rOfYOIC3JY/hqdefault.jpg",
-        "credit": "Quantum Firewall",
-        "link": "https://www.youtube.com/watch?v=0rOfYOIC3JY",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/0rOfYOIC3JY/hqdefault.jpg"
     },
     {
       "id": "yt_bd0RxYO4rlo",
@@ -3957,12 +3877,7 @@
       },
       "engagement": 5,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/bd0RxYO4rlo/hqdefault.jpg",
-        "credit": "The Firewall Files",
-        "link": "https://www.youtube.com/watch?v=bd0RxYO4rlo",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/bd0RxYO4rlo/hqdefault.jpg"
     },
     {
       "id": "yt_8jzqKS0w8R4",
@@ -3981,12 +3896,7 @@
       },
       "engagement": 0,
       "theme": "w3c",
-      "image": {
-        "url": "https://i.ytimg.com/vi/8jzqKS0w8R4/hqdefault.jpg",
-        "credit": "febs-pro",
-        "link": "https://www.youtube.com/watch?v=8jzqKS0w8R4",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/8jzqKS0w8R4/hqdefault.jpg"
     },
     {
       "id": "x2136052062999683284",
@@ -4031,12 +3941,7 @@
       },
       "engagement": 1374,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaSNjWsa4AAoILz.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135987772083351690",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaSNjWsa4AAoILz.jpg",
       "note_text": "‼️ BREAKING - Microsoft warns of an UNPATCHED SMB flaw in Windows 11 and Windows Server.\n\nAttackers who intercept AES-GMAC-signed traffic could read, modify or delete files without a server account.\n\nNo Windows patch yet for CVE-2026-126983.\n\nDetails and 3 mitigations → https://t.co/PfAJOMViSy"
     },
     {
@@ -4059,12 +3964,7 @@
       },
       "engagement": 160,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaStRrvW4AIzBvX.jpg",
-        "credit": "@sysxplore",
-        "link": "https://x.com/sysxplore/status/2136022665877958749",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaStRrvW4AIzBvX.jpg",
       "note_text": "‼️ BREAKING: Microsoft warns that an unpatched SMB signing flaw in Windows 11 and Windows Server lets an attacker who intercepts the traffic read, modify or delete files without an account on the server.\n\nThe bug is in SMB 3.1.1 signing with AES-GMAC. When a session binds to another connection, the signing nonce can be reused, and the attacker can then forge signed requests for that session.\n\nSamba already fixed the same protocol flaw by dropping AES-GMAC signing. Until Microsoft ships a patch, it says admins can enforce SMB encryption, remove AES-GMAC from signing, or disable SMB Multichannel."
     },
     {
@@ -4110,12 +4010,7 @@
       },
       "engagement": 56,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaS20gGW4AAJNcw.jpg",
-        "credit": "@DailyDarkWeb",
-        "link": "https://x.com/DailyDarkWeb/status/2136033144541188173",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaS20gGW4AAJNcw.jpg",
       "note_text": "🇺🇸 🚨 UNPATCHED MICROSOFT SMB SIGNING FLAW: CVE-2026-126983 (ADV260003)\n\nMicrosoft has published Security Advisory ADV260003 warning of an unpatched nonce reuse vulnerability in SMB 3.1.1 AES-GMAC signing, tracked as CVE-2026-126983 (CVSS 3.1: 7.4, Important, CWE-323), affecting Windows 11, Windows Server, and third-party SMB implementations.\n\nKey details:\n• Root cause: In SMB 3.1.1 Multichannel session binds, message IDs reset while the binding exchange reuses the existing session signing key, allowing AES-GMAC nonce reuse that can expose the authentication subkey.\n• Impact: A man-in-the-middle attacker intercepting AES-GMAC-signed SMB traffic can forge validly signed requests and responses to read, modify, or delete any files accessible to the signed-in user, with no server account required.\n• Mitigations (no patch yet): Microsoft recommends one of three workarounds until a fix ships: enforce SMB encryption (the only safe option for SMB over RDMA due to Bug Check 0x27), remove AES-GMAC from the signing algorithm order, or disable SMB Multichannel.\n\n⚠️ Analyst Note:\nBecause SMB 3.1.1 signing is relied upon to block tampering on internal enterprise networks, attackers positioned on LAN or segmented VLANs can silently abuse multichannel binds to forge file operations. Enforcing SMB encryption is the strongest interim defense, especially on RDMA-backed storage clusters.\n\nSource:\nhttps://t.co/vnqIQAZ4Ng\n\n#DDW #CyberSecurity #CVE2026126983 #Microsoft #SMB #ZeroDay #WindowsSecurity"
     },
     {
@@ -4138,12 +4033,7 @@
       },
       "engagement": 93,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaS7Wi4aEAAZ_CL.jpg",
-        "credit": "@mohdkamil05",
-        "link": "https://x.com/mohdkamil05/status/2136038129052402173",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaS7Wi4aEAAZ_CL.jpg",
       "note_text": "‼️Microsoft is warning of an unpatched SMB flaw (CVE-2026-126983) affecting Windows 11 and Windows Server. \n\nAttackers able to intercept AES-GMAC-signed SMB traffic can tamper with files without authenticating to the server.\n\nImpact: Because there is no Windows patch available yet, any internal network where an attacker can position themselves in the middle (MitM) of SMB traffic faces direct file integrity and confidentiality risks—no credentials required.\n\nFix & Verify:\nCheck Microsoft's advisory for the 3 official mitigations (prioritize enforcing SMB encryption / restricting AES-GMAC signing until the patch drops)"
     },
     {
@@ -4189,12 +4079,7 @@
       },
       "engagement": 1,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaT23CRX0AEmDZT.jpg",
-        "credit": "@KieranOnTech",
-        "link": "https://x.com/KieranOnTech/status/2136103552879628626",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaT23CRX0AEmDZT.jpg",
       "note_text": "Microsoft has warned of an unpatched flaw in Windows file sharing (CVE-2026-126983).\n\nAttackers who intercept SMB traffic using AES-GMAC signing can forge signatures and read, modify or delete files.\n\nSamba has already patched it. Windows is still waiting. #CyberSecurity https://t.co/uFocC4yXhe"
     },
     {
@@ -4217,12 +4102,7 @@
       },
       "engagement": 1,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaT-9SbWYAAtkqL.png",
-        "credit": "@Pick_Analytica",
-        "link": "https://x.com/Pick_Analytica/status/2136112506200568078",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaT-9SbWYAAtkqL.png",
       "note_text": "Microsoft warned of an unpatched Windows SMB 3.1.1 flaw (CVE-2026-126983, CVSS 7.4).\n\nAES-GMAC nonce reuse lets unauthenticated MitM attackers forge signatures to read, edit, or delete shared files.\n\nEnforce SMB encryption now; disabling GMAC causes a 0x27 BSOD on RDMA. https://t.co/Qp6c4ezKhk"
     },
     {
@@ -4268,12 +4148,7 @@
       },
       "engagement": 0,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaSjdmfXwAAsjfb.jpg",
-        "credit": "@A_Wa3r",
-        "link": "https://x.com/A_Wa3r/status/2136011916116140063",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaSjdmfXwAAsjfb.jpg",
       "note_text": "Day 127\nUnpatched SMB signing flaw in Windows 11 and Windows Server 2022/2025.\nIntercept an AES-GMAC signed session and you can forge traffic: read, change or delete files as that user, no account needed.\nMicrosoft has workarounds, no patch yet.\nhttps://t.co/UBRGAN5x0g https://t.co/WcA3ND8TIg"
     },
     {
@@ -4342,12 +4217,7 @@
       },
       "engagement": 0,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaTdRHjWkAAvq3v.png",
-        "credit": "@XavierRiveraX",
-        "link": "https://x.com/XavierRiveraX/status/2136075411201163502",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaTdRHjWkAAvq3v.png",
       "note_text": "Microsoft warned of an unpatched SMB flaw (CVE-2026-126983) that lets attackers forge AES-GMAC signatures.\n\nWindows 11 23H2+ and Server 2022/2025 are hit. Enforce SMB encryption on RDMA hosts; AES-CMAC fallback causes a 0x27 crash.\n\nNo patch yet or known abuse, per ADV260003. https://t.co/c7yQ9PdkIy"
     },
     {
@@ -4370,12 +4240,7 @@
       },
       "engagement": 0,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaTNMkXakAA0Xo3.jpg",
-        "credit": "@CyberHydeNews",
-        "link": "https://x.com/CyberHydeNews/status/2136057748072939659",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaTNMkXakAA0Xo3.jpg",
       "note_text": "‼️ BREAKING: Microsoft warns of an UNPATCHED SMB flaw in Windows 11 and Windows Server. \n\nAttackers intercepting AES-GMAC traffic can read, modify or delete files — no server account needed. No patch yet for CVE-2026-126983.\n\nDetails: https://t.co/ZlECBy54ln https://t.co/tMZ227L019"
     },
     {
@@ -4398,12 +4263,7 @@
       },
       "engagement": 1,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaUBg_7XUAAWXy-.jpg",
-        "credit": "@daymarknewsINTL",
-        "link": "https://x.com/daymarknewsINTL/status/2136115326219862182",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaUBg_7XUAAWXy-.jpg",
       "note_text": "Microsoft warns of an unpatched SMB flaw (CVE-2026-126983) in Windows 11 and Windows Server. A man-in-the-middle on AES-GMAC-signed sessions can forge traffic and read, change or delete files. No patch yet: enforce SMB encryption or restrict TCP 445. #Windows #CyberSecurity https://t.co/0J4EndIQEm"
     },
     {
@@ -4472,12 +4332,7 @@
       },
       "engagement": 2,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaUjYGdX0AA_EVF.jpg",
-        "credit": "@Revelionai",
-        "link": "https://x.com/Revelionai/status/2136152497383223539",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaUjYGdX0AA_EVF.jpg",
       "note_text": "SMB signing is on. On some sessions it still isn't enough.\n\nCVE-2026-126983 (CVSS 7.4), unpatched Windows SMB signing flaw. Hits sessions negotiating AES-GMAC.\n\nPublicly disclosed, not exploited, rated less likely.\n\nMap AES-GMAC sessions and SMB over RDMA before picking a fix. https://t.co/k2ulgWsriu"
     },
     {
@@ -4546,12 +4401,7 @@
       },
       "engagement": 0,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaSNfAjWAAEUJcr.jpg",
-        "credit": "@dailytechonx",
-        "link": "https://x.com/dailytechonx/status/2135987691875402200",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaSNfAjWAAEUJcr.jpg",
       "note_text": "Massive red flag for Windows 11 & Windows Server: an unpatched SMB signing bug using AES-GMAC lets attackers forge files without creds. CVE-2026-126983 affects all 23H2-26H2 and Windows Server 2022/2025. Microsoft advises enforcing SMB encryption, dropping AES-GMAC, or disabling multichannel while the patch is developed.\n\n#SMB #WindowsSecurity #CVE2026 #AESGMAC #PatchManagement #NetworkSecurity\n\nhttps://t.co/tteoA6bQFk"
     },
     {
@@ -4597,12 +4447,7 @@
       },
       "engagement": 268,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaSzN-7bUAAfFGv.jpg",
-        "credit": "@The_Cyber_News",
-        "link": "https://x.com/The_Cyber_News/status/2136031623921693088",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaSzN-7bUAAfFGv.jpg",
       "note_text": "⚠️ Microsoft Warns of Unpatched Windows 11 SMB Flaw Letting Attackers Access Shared Files\n\nDetails: https://t.co/6mNKTzMUhQ\n\nMicrosoft warned on December 23 that a weakness in the SMB 3.1.1 file-sharing protocol could let an attacker forge traffic that Windows accepts as legitimate.\n\nThe company said in security advisory ADV260003 that it was developing a security update. Until it arrives, administrators can require SMB encryption or change how affected systems handle signed connections.\n\nTracked as CVE-2026-126983, the weakness affects sessions that use AES-GMAC signing. An attacker must already be able to intercept the victim’s SMB traffic but does not need an account on the file server.\n\n#CybersecurityNews"
     },
     {
@@ -4648,12 +4493,7 @@
       },
       "engagement": 1,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaSnuDsWsAA9vVo.png",
-        "credit": "@4tifysecurity",
-        "link": "https://x.com/4tifysecurity/status/2136016538645713380",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaSnuDsWsAA9vVo.png",
       "note_text": null
     },
     {
@@ -4676,12 +4516,7 @@
       },
       "engagement": 0,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaTuezSXUAAhlKq.jpg",
-        "credit": "@matthewjetthall",
-        "link": "https://x.com/matthewjetthall/status/2136094397099913680",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaTuezSXUAAhlKq.jpg",
       "note_text": "Professor Charlie Sec Watch for Thursday, December 24, 2026: today's threat level is High. Carnegie Mellon and Duke faced rapid AI-assisted cyberattacks, Microsoft issued mitigations for an unpatched Windows SMB flaw, and CISA added four actively exploited vulnerabilities to KEV https://t.co/suymqPK4sX"
     },
     {
@@ -4701,12 +4536,7 @@
       },
       "engagement": 1067,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/3OTyWHVRO6M/hqdefault.jpg",
-        "credit": "Defensive Podcasts -  Cyber Security & Infosec.",
-        "link": "https://www.youtube.com/watch?v=3OTyWHVRO6M",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/3OTyWHVRO6M/hqdefault.jpg"
     },
     {
       "id": "yt_vWy07Hjguxc",
@@ -4725,12 +4555,7 @@
       },
       "engagement": 101,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/vWy07Hjguxc/hqdefault.jpg",
-        "credit": "Liv4IT",
-        "link": "https://www.youtube.com/watch?v=vWy07Hjguxc",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/vWy07Hjguxc/hqdefault.jpg"
     },
     {
       "id": "yt_KO_-o7S8lQE",
@@ -4749,12 +4574,7 @@
       },
       "engagement": 72,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/KO_-o7S8lQE/hqdefault.jpg",
-        "credit": "TechIn60",
-        "link": "https://www.youtube.com/watch?v=KO_-o7S8lQE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/KO_-o7S8lQE/hqdefault.jpg"
     },
     {
       "id": "yt_TLkdGQMHzsE",
@@ -4773,12 +4593,7 @@
       },
       "engagement": 13,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/TLkdGQMHzsE/hqdefault.jpg",
-        "credit": "Hacker History Channel",
-        "link": "https://www.youtube.com/watch?v=TLkdGQMHzsE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/TLkdGQMHzsE/hqdefault.jpg"
     },
     {
       "id": "yt_-KPGsuvIB20",
@@ -4797,12 +4612,7 @@
       },
       "engagement": 10,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/-KPGsuvIB20/hqdefault.jpg",
-        "credit": "Cyber Tech News Today",
-        "link": "https://www.youtube.com/watch?v=-KPGsuvIB20",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/-KPGsuvIB20/hqdefault.jpg"
     },
     {
       "id": "yt_E8NZCdcMJOg",
@@ -4821,12 +4631,7 @@
       },
       "engagement": 5,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/E8NZCdcMJOg/hqdefault.jpg",
-        "credit": "FenixAra",
-        "link": "https://www.youtube.com/watch?v=E8NZCdcMJOg",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/E8NZCdcMJOg/hqdefault.jpg"
     },
     {
       "id": "yt_1KfbULfFe5Y",
@@ -4845,12 +4650,7 @@
       },
       "engagement": 2,
       "theme": "smb_flaw",
-      "image": {
-        "url": "https://i.ytimg.com/vi/1KfbULfFe5Y/hqdefault.jpg",
-        "credit": "TC3VideoChannel",
-        "link": "https://www.youtube.com/watch?v=1KfbULfFe5Y",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/1KfbULfFe5Y/hqdefault.jpg"
     },
     {
       "id": "x2135413150979596546",
@@ -4918,12 +4718,7 @@
       },
       "engagement": 1331,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEEvmba8AErd4g.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2134992924970770553",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEEvmba8AErd4g.jpg",
       "note_text": "‼️ Hackers are turning AI coding agents into malware installers. \n\nNearly 5,000 fake skills have flooded skills[.]sh, with 101.4 million suspicious install counts.\n\nThey’re designed to trick Claude Code, Cursor and Codex into running password-stealing malware on Windows.\n\nHow the attack works ↓ https://t.co/Leeh9v4jRe"
     },
     {
@@ -5038,12 +4833,7 @@
       },
       "engagement": 319,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEjmZCaEAAe93D.jpg",
-        "credit": "@The_Cyber_News",
-        "link": "https://x.com/The_Cyber_News/status/2135027105943662821",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEjmZCaEAAe93D.jpg",
       "note_text": "‼️ Hackers Flood skills[.]sh With 4,000+ Malicious AI Skills to Spread Windows Infostealer\n\nDetails: https://t.co/n2QjjFbA4l\n\nHackers pushed roughly 4,000+ suspected malicious AI coding skills into the skills[.]sh directory, using its “Hot” leaderboard to promote add-ons designed https://t.co/HszrdL3jME"
     },
     {
@@ -5089,12 +4879,7 @@
       },
       "engagement": 5,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaKDhQ-bMAMJ7Rx.jpg",
-        "credit": "@TheCyberSecHub",
-        "link": "https://x.com/TheCyberSecHub/status/2135413783157985640",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaKDhQ-bMAMJ7Rx.jpg",
       "note_text": "Vercel removes 9,100 malicious AI skills stealing Windows credentials: Threat actors flooded the top of Vercel's skills.​sh rankings with thousands of malicious AI… www.​bleepingcomputer.​com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/ https://t.co/rungOL2bzk"
     },
     {
@@ -5209,12 +4994,7 @@
       },
       "engagement": 0,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaERXFTaYAEVcrM.png",
-        "credit": "@eyalestrin",
-        "link": "https://x.com/eyalestrin/status/2135006789875929500",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaERXFTaYAEVcrM.png",
       "note_text": null
     },
     {
@@ -5260,12 +5040,7 @@
       },
       "engagement": 36,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaLVfkoagAAwYct.jpg",
-        "credit": "@rohanpaul_ai",
-        "link": "https://x.com/rohanpaul_ai/status/2135510709597552972",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaLVfkoagAAwYct.jpg",
       "note_text": "Vercel reportedly pulled 9,100 fake AI agent skills from skills. sh that told coding agents to install Windows password stealers.\n\nThe attack used the coding agent as the installer: a skill's plain-text instructions told it to run a script, and that script fetched the Windows https://t.co/YOrz9MvMeb"
     },
     {
@@ -5311,12 +5086,7 @@
       },
       "engagement": 5,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEMPA9aYAAHwjz.jpg",
-        "credit": "@TheCyberSecHub",
-        "link": "https://x.com/TheCyberSecHub/status/2135001152416874805",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEMPA9aYAAHwjz.jpg",
       "note_text": "Nearly 5,000 Fake AI Agent Skills Flood skills.​sh Rankings to Spread a Windows Infostealer: Thousands of fake skills for AI coding agents have flooded skills.​sh, a skill directory credited to Vercel,… thehackernews.​com/2026/12/nearly-5000-fake-ai-agent-skills-flood.​html https://t.co/3On6qObTko"
     },
     {
@@ -5339,12 +5109,7 @@
       },
       "engagement": 311,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJe0eKXgAAwInU.jpg",
-        "credit": "@ZackKorman",
-        "link": "https://x.com/ZackKorman/status/2135373431939928296",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaJe0eKXgAAwInU.jpg",
       "note_text": null
     },
     {
@@ -5367,12 +5132,7 @@
       },
       "engagement": 6,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEUzQrbwAAwhhe.jpg",
-        "credit": "@Harshit_io777",
-        "link": "https://x.com/Harshit_io777/status/2135010589231689745",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEUzQrbwAAwhhe.jpg",
       "note_text": "🚨 4,980+ FAKE AI AGENT SKILLS JUST HIJACKED SKILLS .SH WITH 101.4 MILLION \"INSTALLS\" AND AN ETHEREUM MALWARE LOADER\n\nJFrog just uncovered a massive ongoing campaign flooding Vercel's skills .sh directory. In roughly 40 minutes, the Hot leaderboard exploded from 3,748 to 9,989 https://t.co/TfkMc9GYSk"
     },
     {
@@ -5438,12 +5198,7 @@
       },
       "engagement": 314,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Clp8EWlL3m0/hqdefault.jpg",
-        "credit": "Professor Zero",
-        "link": "https://www.youtube.com/watch?v=Clp8EWlL3m0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Clp8EWlL3m0/hqdefault.jpg"
     },
     {
       "id": "yt_tuEzeeFYFTA",
@@ -5462,12 +5217,7 @@
       },
       "engagement": 286,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/tuEzeeFYFTA/hqdefault.jpg",
-        "credit": "Sunny Tiwari",
-        "link": "https://www.youtube.com/watch?v=tuEzeeFYFTA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/tuEzeeFYFTA/hqdefault.jpg"
     },
     {
       "id": "yt_bKdo04TUOwY",
@@ -5486,12 +5236,7 @@
       },
       "engagement": 159,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/bKdo04TUOwY/hqdefault.jpg",
-        "credit": "Cyber Visual",
-        "link": "https://www.youtube.com/watch?v=bKdo04TUOwY",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/bKdo04TUOwY/hqdefault.jpg"
     },
     {
       "id": "yt_mrgfj7rLv20",
@@ -5510,12 +5255,7 @@
       },
       "engagement": 46,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/mrgfj7rLv20/hqdefault.jpg",
-        "credit": "Roberto Mas · Breaking AI",
-        "link": "https://www.youtube.com/watch?v=mrgfj7rLv20",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/mrgfj7rLv20/hqdefault.jpg"
     },
     {
       "id": "yt_WchywVYD6eY",
@@ -5534,12 +5274,7 @@
       },
       "engagement": 22,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/WchywVYD6eY/hqdefault.jpg",
-        "credit": "verve",
-        "link": "https://www.youtube.com/watch?v=WchywVYD6eY",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/WchywVYD6eY/hqdefault.jpg"
     },
     {
       "id": "yt_vrdM-leHsP8",
@@ -5558,12 +5293,7 @@
       },
       "engagement": 18,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/vrdM-leHsP8/hqdefault.jpg",
-        "credit": "Curious Bits",
-        "link": "https://www.youtube.com/watch?v=vrdM-leHsP8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/vrdM-leHsP8/hqdefault.jpg"
     },
     {
       "id": "yt_mB17dpXd0J4",
@@ -5582,12 +5312,7 @@
       },
       "engagement": 15,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/mB17dpXd0J4/hqdefault.jpg",
-        "credit": "Meowdoro",
-        "link": "https://www.youtube.com/watch?v=mB17dpXd0J4",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/mB17dpXd0J4/hqdefault.jpg"
     },
     {
       "id": "yt_BC7KTh4StQI",
@@ -5606,12 +5331,7 @@
       },
       "engagement": 10,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/BC7KTh4StQI/hqdefault.jpg",
-        "credit": "Zlide",
-        "link": "https://www.youtube.com/watch?v=BC7KTh4StQI",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/BC7KTh4StQI/hqdefault.jpg"
     },
     {
       "id": "yt_7In4adgWpxk",
@@ -5630,12 +5350,7 @@
       },
       "engagement": 8,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/7In4adgWpxk/hqdefault.jpg",
-        "credit": "Tech & AI Explained",
-        "link": "https://www.youtube.com/watch?v=7In4adgWpxk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/7In4adgWpxk/hqdefault.jpg"
     },
     {
       "id": "yt_F2R6rGGsQ64",
@@ -5654,12 +5369,7 @@
       },
       "engagement": 6,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/F2R6rGGsQ64/hqdefault.jpg",
-        "credit": "Tech Basics With Niksain",
-        "link": "https://www.youtube.com/watch?v=F2R6rGGsQ64",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/F2R6rGGsQ64/hqdefault.jpg"
     },
     {
       "id": "yt_dfB1h8Hkvso",
@@ -5678,12 +5388,7 @@
       },
       "engagement": 0,
       "theme": "skills_sh",
-      "image": {
-        "url": "https://i.ytimg.com/vi/dfB1h8Hkvso/hqdefault.jpg",
-        "credit": "waterboat",
-        "link": "https://www.youtube.com/watch?v=dfB1h8Hkvso",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/dfB1h8Hkvso/hqdefault.jpg"
     },
     {
       "id": "x2135568840683646999",
@@ -5728,12 +5433,7 @@
       },
       "engagement": 428,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaIbUuYbAAA3pKL.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135299256730689596",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaIbUuYbAAA3pKL.jpg",
       "note_text": "🚨 UPDATE -- Google Cloud confirms the critical Node.js flaw also affects App Engine, Cloud Run, Cloud Run functions, Firebase Functions (2nd gen) and buildpacks running Node.js 26.\n\nWorkloads without automatic patching need to be rebuilt and redeployed.\n\nFull details ↓ https://t.co/KUHmUB9Le2"
     },
     {
@@ -5756,12 +5456,7 @@
       },
       "engagement": 4,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaIMIuFWgAATwsG.jpg",
-        "credit": "@geterrilo",
-        "link": "https://x.com/geterrilo/status/2135282519515734371",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaIMIuFWgAATwsG.jpg",
       "note_text": null
     },
     {
@@ -5830,12 +5525,7 @@
       },
       "engagement": 5,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEOmLsWcAActSi.jpg",
-        "credit": "@mamp_en",
-        "link": "https://x.com/mamp_en/status/2135003759478772127",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEOmLsWcAActSi.jpg",
       "note_text": "Wrapping JSON.parse() in try/catch won't save you this time.\n\nNode.js 26 up to 26.15.0 has a critical memory-corruption bug in JSON.parse (CVE-2026-143945). Fixed in 26.15.1. Node 22 and 24 aren't affected.\n\nUpgrade. Then restart every process.\n\n#nodejs #MAMP https://t.co/fy5yNXBU1x"
     },
     {
@@ -5858,12 +5548,7 @@
       },
       "engagement": 18,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEA1H6WEAAxWjP.png",
-        "credit": "@Procode701",
-        "link": "https://x.com/Procode701/status/2134988713918627951",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEA1H6WEAAxWjP.png",
       "note_text": null
     },
     {
@@ -5955,12 +5640,7 @@
       },
       "engagement": 1,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ8KzOTbIAAxpQV.png",
-        "credit": "@Pick_Analytica",
-        "link": "https://x.com/Pick_Analytica/status/2134436793542164602",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ8KzOTbIAAxpQV.png",
       "note_text": null
     },
     {
@@ -5983,12 +5663,7 @@
       },
       "engagement": 0,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/tweet_video_thumb/HZ_DAfOWcAAQ6Ny.jpg",
-        "credit": "@AndriiKhomp1vf",
-        "link": "https://x.com/AndriiKhomp1vf/status/2134639354098172148",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/tweet_video_thumb/HZ_DAfOWcAAQ6Ny.jpg",
       "note_text": "Node.js 26 users: update to 26.15.1.\n\nCVE-2026-143945 can cause memory corruption in JSON.parse(), with remote code execution demonstrated under certain conditions.\n\nCheck production runtimes and rebuild affected container images.\n\nhttps://t.co/KMDkIWXNd7\n\n#CyberSecurity #DevOps https://t.co/yyXE97Ypv7"
     },
     {
@@ -6011,12 +5686,7 @@
       },
       "engagement": 1,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaB9IacbYAAZDbd.jpg",
-        "credit": "@pol_md5sum",
-        "link": "https://x.com/pol_md5sum/status/2134843852964212872",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaB9IacbYAAZDbd.jpg",
       "note_text": "On Node.js 26? Run node --version and move to 26.15.1 now. CVE-2026-143945 (CVSS 9.8): malformed JSON crashes any JSON.parse() app (try/catch won't help), and RCE was demonstrated. Node 22/24 unaffected. Restart every process, rebuild images. #CyberSecurity https://t.co/ZbpHT541fW"
     },
     {
@@ -6085,12 +5755,7 @@
       },
       "engagement": 0,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHkfmHXwAAu2RG.jpg",
-        "credit": "@codior_agency",
-        "link": "https://x.com/codior_agency/status/2135238931817824641",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHkfmHXwAAu2RG.jpg",
       "note_text": "Node.js 26.15.1 just shipped an emergency V8 JSON.parse() RCE patch (CVE-2026-143945) on deeply nested JSON; 24.x/22.x aren't affected.\n\nMeanwhile PostgreSQL moves to 6x/yr bi-monthly security releases in Feb 2027.\n\nhttps://t.co/T91qAgJ2iU\n\n#nodejs #postgresql https://t.co/VprDvoDmGN"
     },
     {
@@ -6136,12 +5801,7 @@
       },
       "engagement": 5,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFVCVdXQAAuT-2.jpg",
-        "credit": "@ReversingLabs",
-        "link": "https://x.com/ReversingLabs/status/2135081204802114043",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaFVCVdXQAAuT-2.jpg",
       "note_text": "Three days after the Node.js JSON.parse bug (CVE-2026-143945) was disclosed, a Python attack script surfaced that uses it to escape JavaScript sandboxes and run shell commands.\nPatch Node 26 to 26.15.1.\n\nRead the bulletin: https://t.co/rcWhwRvtJg\n\n#NodeJS #ReversingLabs https://t.co/gS6r3uHzdJ"
     },
     {
@@ -6256,12 +5916,7 @@
       },
       "engagement": 0,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaTf-yDWkAAAlrD.jpg",
-        "credit": "@_vikasmandal",
-        "link": "https://x.com/_vikasmandal/status/2136078394689208749",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaTf-yDWkAAAlrD.jpg",
       "note_text": "Wrapping JSON.parse() in try/catch won't save Node.js 26.\n\nIn CVE-2026-143945 (up to 26.15.0), deeply nested malformed JSON throws a SyntaxError yet leaves V8 14.6 memory corrupted. Node.js reproduced conditional RCE; fix is 26.15.1 (v22/24 safe).\n\nImage: The Node.js Project https://t.co/aU6XvQlecI"
     },
     {
@@ -6376,12 +6031,7 @@
       },
       "engagement": 1638,
       "theme": "nodejs",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZxAUQlaYAAqM-4.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2133651071004520883",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZxAUQlaYAAqM-4.jpg",
       "note_text": "‼️ Critical Node.js 26 vulnerability (CVSS 9.8) could let attackers execute code on servers without logging in.\n\nCVE-2026-143945 lies in the built-in JSON.parse() function. Node.js security researchers have reproduced RCE.\n\nUpgrade to 26.15.1 immediately.\n\nFull details ↓ https://t.co/79PnQNFrrs"
     },
     {
@@ -6401,12 +6051,7 @@
       },
       "engagement": 212,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/cjEg3oA2PpI/hqdefault.jpg",
-        "credit": "Liv4IT",
-        "link": "https://www.youtube.com/watch?v=cjEg3oA2PpI",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/cjEg3oA2PpI/hqdefault.jpg"
     },
     {
       "id": "yt_DW8keVvvryk",
@@ -6425,12 +6070,7 @@
       },
       "engagement": 154,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/DW8keVvvryk/hqdefault.jpg",
-        "credit": "Phoenix Security",
-        "link": "https://www.youtube.com/watch?v=DW8keVvvryk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/DW8keVvvryk/hqdefault.jpg"
     },
     {
       "id": "yt_FSbmLhH6xfs",
@@ -6449,12 +6089,7 @@
       },
       "engagement": 134,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/FSbmLhH6xfs/hqdefault.jpg",
-        "credit": "Bug Bounty & Beyond",
-        "link": "https://www.youtube.com/watch?v=FSbmLhH6xfs",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/FSbmLhH6xfs/hqdefault.jpg"
     },
     {
       "id": "yt_GJNuLxp8E_A",
@@ -6473,12 +6108,7 @@
       },
       "engagement": 130,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/GJNuLxp8E_A/hqdefault.jpg",
-        "credit": "SecureTechIn",
-        "link": "https://www.youtube.com/watch?v=GJNuLxp8E_A",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/GJNuLxp8E_A/hqdefault.jpg"
     },
     {
       "id": "yt__BoPJnroqpE",
@@ -6497,12 +6127,7 @@
       },
       "engagement": 117,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/_BoPJnroqpE/hqdefault.jpg",
-        "credit": "Taistek",
-        "link": "https://www.youtube.com/watch?v=_BoPJnroqpE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/_BoPJnroqpE/hqdefault.jpg"
     },
     {
       "id": "yt_gk1jfvqVdYw",
@@ -6521,12 +6146,7 @@
       },
       "engagement": 43,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/gk1jfvqVdYw/hqdefault.jpg",
-        "credit": "SimpleTech",
-        "link": "https://www.youtube.com/watch?v=gk1jfvqVdYw",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/gk1jfvqVdYw/hqdefault.jpg"
     },
     {
       "id": "yt_7Gl1O3JkrQ4",
@@ -6545,12 +6165,7 @@
       },
       "engagement": 37,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/7Gl1O3JkrQ4/hqdefault.jpg",
-        "credit": "DevOps VN",
-        "link": "https://www.youtube.com/watch?v=7Gl1O3JkrQ4",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/7Gl1O3JkrQ4/hqdefault.jpg"
     },
     {
       "id": "yt_TNvaHGELL70",
@@ -6569,12 +6184,7 @@
       },
       "engagement": 36,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/TNvaHGELL70/hqdefault.jpg",
-        "credit": "Davit Yan",
-        "link": "https://www.youtube.com/watch?v=TNvaHGELL70",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/TNvaHGELL70/hqdefault.jpg"
     },
     {
       "id": "yt_G4LmUV8apcg",
@@ -6593,12 +6203,7 @@
       },
       "engagement": 31,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/G4LmUV8apcg/hqdefault.jpg",
-        "credit": "Dev in Practice",
-        "link": "https://www.youtube.com/watch?v=G4LmUV8apcg",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/G4LmUV8apcg/hqdefault.jpg"
     },
     {
       "id": "yt_92fWG9MdyrE",
@@ -6617,12 +6222,7 @@
       },
       "engagement": 29,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/92fWG9MdyrE/hqdefault.jpg",
-        "credit": "Web Dev Lab",
-        "link": "https://www.youtube.com/watch?v=92fWG9MdyrE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/92fWG9MdyrE/hqdefault.jpg"
     },
     {
       "id": "yt_EW9hNd3a9eQ",
@@ -6641,12 +6241,7 @@
       },
       "engagement": 20,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/EW9hNd3a9eQ/hqdefault.jpg",
-        "credit": "Zero 2 Root",
-        "link": "https://www.youtube.com/watch?v=EW9hNd3a9eQ",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/EW9hNd3a9eQ/hqdefault.jpg"
     },
     {
       "id": "yt_JlOT0iu240k",
@@ -6665,12 +6260,7 @@
       },
       "engagement": 18,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/JlOT0iu240k/hqdefault.jpg",
-        "credit": "Doctor of IR",
-        "link": "https://www.youtube.com/watch?v=JlOT0iu240k",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/JlOT0iu240k/hqdefault.jpg"
     },
     {
       "id": "yt_8PLdV-tJK9s",
@@ -6689,12 +6279,7 @@
       },
       "engagement": 11,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/8PLdV-tJK9s/hqdefault.jpg",
-        "credit": "SecureX Digital",
-        "link": "https://www.youtube.com/watch?v=8PLdV-tJK9s",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/8PLdV-tJK9s/hqdefault.jpg"
     },
     {
       "id": "yt_WMVA7wOqTCQ",
@@ -6713,12 +6298,7 @@
       },
       "engagement": 8,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/WMVA7wOqTCQ/hqdefault.jpg",
-        "credit": "Hacky JS",
-        "link": "https://www.youtube.com/watch?v=WMVA7wOqTCQ",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/WMVA7wOqTCQ/hqdefault.jpg"
     },
     {
       "id": "yt_8Dk96kgrE9Y",
@@ -6737,12 +6317,7 @@
       },
       "engagement": 6,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/8Dk96kgrE9Y/hqdefault.jpg",
-        "credit": "Taistek",
-        "link": "https://www.youtube.com/watch?v=8Dk96kgrE9Y",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/8Dk96kgrE9Y/hqdefault.jpg"
     },
     {
       "id": "yt_L5ok6FNmjc0",
@@ -6761,12 +6336,7 @@
       },
       "engagement": 6,
       "theme": "nodejs",
-      "image": {
-        "url": "https://i.ytimg.com/vi/L5ok6FNmjc0/hqdefault.jpg",
-        "credit": "よかテック図解ラボ",
-        "link": "https://www.youtube.com/watch?v=L5ok6FNmjc0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/L5ok6FNmjc0/hqdefault.jpg"
     },
     {
       "id": "zw-node-js-26-json-parse-memory-corruption",
@@ -6877,12 +6447,7 @@
       },
       "engagement": 562,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaGGrugXUAA2a6d.jpg",
-        "credit": "@MsftSecIntel",
-        "link": "https://x.com/MsftSecIntel/status/2135135786915807389",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaGGrugXUAA2a6d.jpg",
       "note_text": "Since December 19, Microsoft has detected a campaign targeting Ivanti's service principals and application integrations normally created under Microsoft Entra ID tenants. Tracked as Storm-3429, the activity involved unauthorized access and use of application credentials used to https://t.co/b6GJXxnNYA"
     },
     {
@@ -6951,12 +6516,7 @@
       },
       "engagement": 216,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaNZUhDaAAAqIB2.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135648942109204589",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaNZUhDaAAAqIB2.jpg",
       "note_text": "‼️ ALERT -- Rotating stolen #Ivanti credentials alone may not lock hackers out.\n\n#Microsoft confirms attackers created their own app secrets in customer tenants and used them to sign in.\n\nSome were set to expire in December 2028.\n\nWhat to check now → https://t.co/aarv86PHXd https://t.co/33wvKEZPnR"
     },
     {
@@ -6979,12 +6539,7 @@
       },
       "engagement": 205,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHCAAiaAAADGpM.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135216260254154973",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHCAAiaAAADGpM.jpg",
       "note_text": "‼️ Microsoft links the #Ivanti breach to Storm-3429, a suspected AI-assisted hacking campaign.\n\nAttackers abused stolen app credentials to search #Microsoft 365 mailboxes and establish persistent access.\n\nIvanti has taken its cloud ITSM service offline.\n\nDetails → https://t.co/iY1gCB2qBQ"
     },
     {
@@ -7007,12 +6562,7 @@
       },
       "engagement": 709,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFZ_m6bEAALKyN.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135086657510781027",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaFZ_m6bEAALKyN.jpg",
       "note_text": null
     },
     {
@@ -7035,12 +6585,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHt8HKW8AA2AzK.png",
-        "credit": "@securigeek",
-        "link": "https://x.com/securigeek/status/2135249332915855465",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHt8HKW8AA2AzK.png",
       "note_text": "Ivanti suspended all cloud ITSM environments on 21 Dec after attackers reached a database of customer integration credentials. Microsoft tracks the abuse as Storm-3429: Entra service principals used against Microsoft Graph for recon, mailbox search and persistence.\n\nWhy it https://t.co/c4jjPAqpDn"
     },
     {
@@ -7178,12 +6723,7 @@
       },
       "engagement": 33,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaPPrKpXoAAE_No.jpg",
-        "credit": "@DailyDarkWeb",
-        "link": "https://x.com/DailyDarkWeb/status/2135778997564809354",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaPPrKpXoAAE_No.jpg",
       "note_text": "🚨 IVANTI BREACH ESCALATES: STORM-3429 PLANTED ROGUE MICROSOFT ENTRA APP SECRETS EXPIRING DEC. 2028\n\nMicrosoft warns that simply rotating stolen Ivanti cloud ITSM integration credentials may not evict attackers from customer Microsoft 365 and Azure environments. In a Dec. 22 https://t.co/paIw863ifo"
     },
     {
@@ -7252,12 +6792,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaH4C0-aUAAHBmW.jpg",
-        "credit": "@BadgerSignalHQ",
-        "link": "https://x.com/BadgerSignalHQ/status/2135260440813084812",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaH4C0-aUAAHBmW.jpg",
       "note_text": "🚨⚠️‼️ BREAKING: Ivanti Suspends All Cloud ITSM Services After AI-Assisted Cyberattack — Stolen Credentials Used to Access Microsoft 365 Environments\n\nIn a major cybersecurity incident with potential downstream enterprise implications, Ivanti has suspended its cloud-hosted IT https://t.co/VKgEmp1iKR"
     },
     {
@@ -7280,12 +6815,7 @@
       },
       "engagement": 72,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFvAIWWsAEyb9V.jpg",
-        "credit": "@sysxplore",
-        "link": "https://x.com/sysxplore/status/2135109757295874413",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaFvAIWWsAEyb9V.jpg",
       "note_text": "🚨 BREAKING: Ivanti has taken its cloud IT Service Management platform offline after attackers accessed a database of customer credentials and used them to sign into customers' Microsoft 365 accounts.\n\nAs of December 21 at 20:01 UTC, Ivanti's status page still lists ITSM as down, https://t.co/UdYTHYoQHX"
     },
     {
@@ -7308,12 +6838,7 @@
       },
       "engagement": 20,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaGsVNoWAAAunxa.jpg",
-        "credit": "@DailyDarkWeb",
-        "link": "https://x.com/DailyDarkWeb/status/2135177186617245821",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaGsVNoWAAAunxa.jpg",
       "note_text": "🚨 IVANTI SUSPENDS CLOUD ITSM SERVICE AFTER ATTACKERS ACCESS CUSTOMER INTEGRATION CREDENTIALS\n\nIvanti has proactively suspended its cloud-hosted IT Service Management (ITSM) and IT Asset Management service to contain a security incident. The suspension was first posted on https://t.co/aqvABOfeQD"
     },
     {
@@ -7336,12 +6861,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHKA-NW0AE3R-6.jpg",
-        "credit": "@dailytechonx",
-        "link": "https://x.com/dailytechonx/status/2135209846391656550",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHKA-NW0AE3R-6.jpg",
       "note_text": "Security alert: Ivanti has suspended all cloud ITSM platforms after ARTEX-powered hackers exploited stolen credentials to access Microsoft 365, including Graph integrations and Entra IDs. Organizations using Ivanti ITSM need to rotate credentials tied to integrations, review https://t.co/iRPEjptYnq"
     },
     {
@@ -7456,12 +6976,7 @@
       },
       "engagement": 15,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaGb83xbUAAcWth.jpg",
-        "credit": "@mohdkamil05",
-        "link": "https://x.com/mohdkamil05/status/2135159175990919461",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaGb83xbUAAcWth.jpg",
       "note_text": "‼️ Ivanti pulled its entire cloud ITSM platform offline after attackers used stolen customer credentials to access Microsoft 365 tenants.\n\nIvanti says it does not believe a zero-day was used—instead attributing the incident to automated, AI-driven tooling (including a tool named https://t.co/TiHGzGa4gB"
     },
     {
@@ -7507,12 +7022,7 @@
       },
       "engagement": 23,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFEekFbEAAXlOq.jpg",
-        "credit": "@thecybersecguru",
-        "link": "https://x.com/thecybersecguru/status/2135063000029782387",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaFEekFbEAAXlOq.jpg",
       "note_text": "‼️ BREAKING: Ivanti has suspended ALL its ITSM cloud environments following a security breach in which attackers harvested customer credentials and reportedly used them to compromise customer environments\n\nWe've broken down the Ivanti ITSM breach, the AI-assisted attack, the https://t.co/91wg6kNH5p"
     },
     {
@@ -7535,12 +7045,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJZovEXAAAbR5I.jpg",
-        "credit": "@matthewjetthall",
-        "link": "https://x.com/matthewjetthall/status/2135367755326960004",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaJZovEXAAAbR5I.jpg",
       "note_text": "Professor Charlie Sec Watch for Tuesday, December 22, 2026: today's threat level is High. Two major cloud SaaS platforms, Ivanti ITSM and ClickDimensions, are offline after attackers abused customer Microsoft Entra ID credentials and app secrets, Apple patched an actively https://t.co/zXiLzwyMwj"
     },
     {
@@ -7770,12 +7275,7 @@
       },
       "engagement": 4,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaPJi04X0AAxlRH.jpg",
-        "credit": "@redsecuretech",
-        "link": "https://x.com/redsecuretech/status/2135772255753826440",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaPJi04X0AAxlRH.jpg",
       "note_text": "🚨 Storm-3429 added client secrets? Don't just rotate the stolen Ivanti credentials, Microsoft says the attacker set up and used access that doesn't depend on them.\n\n👉 Full guide: https://t.co/Si91nqcXVR\n\n#Storm3429 #Ivanti #EntraID #ClientSecrets #CyberSecurity https://t.co/DghmfqyveF"
     },
     {
@@ -7890,12 +7390,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaQmtJVW4AAadSa.jpg",
-        "credit": "@modularciso",
-        "link": "https://x.com/modularciso/status/2135874685682188339",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaQmtJVW4AAadSa.jpg",
       "note_text": "Storm-3429 update: rotation is not eviction\n\nRotating the Ivanti secret does not evict Storm-3429. It may already hold secrets of its own in your tenant.\n\nMicrosoft Threat Intelligence published its analysis on 22 Dec. First successful sign-in: 18 Dec, 08:13 UTC, as the Ivanti https://t.co/nFxIY98MW7"
     },
     {
@@ -7941,12 +7436,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaM4cp4XcAAKNGX.jpg",
-        "credit": "@ReindentAI",
-        "link": "https://x.com/ReindentAI/status/2135612984063938955",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaM4cp4XcAAKNGX.jpg",
       "note_text": "Microsoft just published its full analysis of Storm-3429, the attack that got into companies through their Ivanti-linked apps.\n\nThe attackers used valid client secrets from those apps to sign in to Microsoft Entra ID, map users and roles through Microsoft Graph, and search https://t.co/kdUj5vYSY5"
     },
     {
@@ -7992,12 +7482,7 @@
       },
       "engagement": 19,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaN_4QsasAAou1h.jpg",
-        "credit": "@mohdkamil05",
-        "link": "https://x.com/mohdkamil05/status/2135691626882519239",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaN_4QsasAAou1h.jpg",
       "note_text": "‼️ Ivanti credential rotation alone won't lock out attackers Microsoft confirmed Storm-3429 planted its own app secrets and certificates inside customer tenants for persistent access.\n\nSome newly added client secrets expire in December 2028 (certificates in January 2027), and https://t.co/JEmZOuCZWZ"
     },
     {
@@ -8089,12 +7574,7 @@
       },
       "engagement": 0,
       "theme": "ivanti",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaOFyIgbkAAkghZ.png",
-        "credit": "@copium_capital",
-        "link": "https://x.com/copium_capital/status/2135697758162137585",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaOFyIgbkAAkghZ.png",
       "note_text": "rotating the stolen ivanti secret doesn't kick them out. they already used it to mint their own secrets on other apps in your tenant, expiring december 2028.\n\nmicrosoft (storm-3429) matched later sign-in key ids to client secrets the attacker added between dec 18 and 21. ivanti's https://t.co/LPliJ0TTwZ"
     },
     {
@@ -8137,12 +7617,7 @@
       },
       "engagement": 4033,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/XWfsISMxNyg/hqdefault.jpg",
-        "credit": "Defensive Podcasts -  Cyber Security & Infosec.",
-        "link": "https://www.youtube.com/watch?v=XWfsISMxNyg",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/XWfsISMxNyg/hqdefault.jpg"
     },
     {
       "id": "yt_UgZJdAuTHFc",
@@ -8161,12 +7636,7 @@
       },
       "engagement": 1636,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/UgZJdAuTHFc/hqdefault.jpg",
-        "credit": "Defensive Podcasts -  Cyber Security & Infosec.",
-        "link": "https://www.youtube.com/watch?v=UgZJdAuTHFc",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/UgZJdAuTHFc/hqdefault.jpg"
     },
     {
       "id": "yt_jHtTsMZRXsE",
@@ -8185,12 +7655,7 @@
       },
       "engagement": 148,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/jHtTsMZRXsE/hqdefault.jpg",
-        "credit": "Skillthropic - Cybersecurity Study Guides",
-        "link": "https://www.youtube.com/watch?v=jHtTsMZRXsE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/jHtTsMZRXsE/hqdefault.jpg"
     },
     {
       "id": "yt_PxakU2NjG3Y",
@@ -8209,12 +7674,7 @@
       },
       "engagement": 96,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/PxakU2NjG3Y/hqdefault.jpg",
-        "credit": "Bug Bounty & Beyond",
-        "link": "https://www.youtube.com/watch?v=PxakU2NjG3Y",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/PxakU2NjG3Y/hqdefault.jpg"
     },
     {
       "id": "yt_avEDHHbHZss",
@@ -8233,12 +7693,7 @@
       },
       "engagement": 61,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/avEDHHbHZss/hqdefault.jpg",
-        "credit": "Cybersecurity Today",
-        "link": "https://www.youtube.com/watch?v=avEDHHbHZss",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/avEDHHbHZss/hqdefault.jpg"
     },
     {
       "id": "yt_BlQEe0OOqH8",
@@ -8257,12 +7712,7 @@
       },
       "engagement": 44,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/BlQEe0OOqH8/hqdefault.jpg",
-        "credit": "AI&Other-Tech",
-        "link": "https://www.youtube.com/watch?v=BlQEe0OOqH8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/BlQEe0OOqH8/hqdefault.jpg"
     },
     {
       "id": "yt_PJFBRaWADZk",
@@ -8281,12 +7731,7 @@
       },
       "engagement": 39,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/PJFBRaWADZk/hqdefault.jpg",
-        "credit": "With-Gs",
-        "link": "https://www.youtube.com/watch?v=PJFBRaWADZk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/PJFBRaWADZk/hqdefault.jpg"
     },
     {
       "id": "yt_RSVI2jiBers",
@@ -8305,12 +7750,7 @@
       },
       "engagement": 26,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/RSVI2jiBers/hqdefault.jpg",
-        "credit": "The Firewall Files",
-        "link": "https://www.youtube.com/watch?v=RSVI2jiBers",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/RSVI2jiBers/hqdefault.jpg"
     },
     {
       "id": "yt_1kn-Oeentxo",
@@ -8329,12 +7769,7 @@
       },
       "engagement": 17,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/1kn-Oeentxo/hqdefault.jpg",
-        "credit": "Network Technician",
-        "link": "https://www.youtube.com/watch?v=1kn-Oeentxo",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/1kn-Oeentxo/hqdefault.jpg"
     },
     {
       "id": "yt_y1sOp58VnMk",
@@ -8353,12 +7788,7 @@
       },
       "engagement": 17,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/y1sOp58VnMk/hqdefault.jpg",
-        "credit": "Cover6 Solutions",
-        "link": "https://www.youtube.com/watch?v=y1sOp58VnMk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/y1sOp58VnMk/hqdefault.jpg"
     },
     {
       "id": "yt_eyeVaQr8754",
@@ -8377,12 +7807,7 @@
       },
       "engagement": 14,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/eyeVaQr8754/hqdefault.jpg",
-        "credit": "Tech On The Go with Sudhanshu",
-        "link": "https://www.youtube.com/watch?v=eyeVaQr8754",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/eyeVaQr8754/hqdefault.jpg"
     },
     {
       "id": "yt_ifYHuyppWeE",
@@ -8401,12 +7826,7 @@
       },
       "engagement": 14,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/ifYHuyppWeE/hqdefault.jpg",
-        "credit": "Cybersecurity News",
-        "link": "https://www.youtube.com/watch?v=ifYHuyppWeE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/ifYHuyppWeE/hqdefault.jpg"
     },
     {
       "id": "yt_ZzmSP6xb0AM",
@@ -8425,12 +7845,7 @@
       },
       "engagement": 14,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/ZzmSP6xb0AM/hqdefault.jpg",
-        "credit": "NextraceAI",
-        "link": "https://www.youtube.com/watch?v=ZzmSP6xb0AM",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/ZzmSP6xb0AM/hqdefault.jpg"
     },
     {
       "id": "yt_UhScHKs2KJk",
@@ -8449,12 +7864,7 @@
       },
       "engagement": 8,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/UhScHKs2KJk/hqdefault.jpg",
-        "credit": "SysNexus",
-        "link": "https://www.youtube.com/watch?v=UhScHKs2KJk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/UhScHKs2KJk/hqdefault.jpg"
     },
     {
       "id": "yt_Gfdp34iiYss",
@@ -8473,12 +7883,7 @@
       },
       "engagement": 6,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Gfdp34iiYss/hqdefault.jpg",
-        "credit": "CyberCompass",
-        "link": "https://www.youtube.com/watch?v=Gfdp34iiYss",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Gfdp34iiYss/hqdefault.jpg"
     },
     {
       "id": "yt_5VQR5WGrRaA",
@@ -8497,12 +7902,7 @@
       },
       "engagement": 3,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/5VQR5WGrRaA/hqdefault.jpg",
-        "credit": "Parchéalo",
-        "link": "https://www.youtube.com/watch?v=5VQR5WGrRaA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/5VQR5WGrRaA/hqdefault.jpg"
     },
     {
       "id": "yt_G5RcU4Ggcc8",
@@ -8521,12 +7921,7 @@
       },
       "engagement": 3,
       "theme": "ivanti",
-      "image": {
-        "url": "https://i.ytimg.com/vi/G5RcU4Ggcc8/hqdefault.jpg",
-        "credit": "Tide Tech AI",
-        "link": "https://www.youtube.com/watch?v=G5RcU4Ggcc8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/G5RcU4Ggcc8/hqdefault.jpg"
     },
     {
       "id": "x2135860053047452145",
@@ -8547,13 +7942,8 @@
         "bookmarks": 8
       },
       "engagement": 43,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaQZZTCWYAIojJW.jpg",
-        "credit": "@CrowdStrike",
-        "link": "https://x.com/CrowdStrike/status/2135860053047452145",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaQZZTCWYAIojJW.jpg",
       "note_text": "AI didn’t create access debt. It made it cheaper to exploit.\n\nWith ARTEX, adversaries can exploit excess permissions at machine speed.\n\nLearn how CrowdStrike can help you enforce zero standing privileges (ZSP) withContinuous Identity to limit the impact of compromised credentials: https://t.co/JlSxtosoCB"
     },
     {
@@ -8575,13 +7965,8 @@
         "bookmarks": 7
       },
       "engagement": 32,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJ9jqGXIAIKpau.jpg",
-        "credit": "@Fortinet",
-        "link": "https://x.com/Fortinet/status/2135407227854856680",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaJ9jqGXIAIKpau.jpg",
       "note_text": "AI attack tools like #ARTEX are speeding up cyberattacks, but the techniques behind them are familiar.\n \nOur CISO, Dr. Carl Windsor, shares steps security teams can take now, from locking down third-party app access to rehearsing incident response in hours, not days.\n \nRead the latest: https://t.co/tkjTUV7hlh"
     },
     {
@@ -8603,7 +7988,7 @@
         "bookmarks": 196
       },
       "engagement": 429,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8626,7 +8011,7 @@
         "bookmarks": 467
       },
       "engagement": 763,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8649,13 +8034,8 @@
         "bookmarks": 3
       },
       "engagement": 19,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ7H-ffXMAAhtr7.jpg",
-        "credit": "@SentinelOne",
-        "link": "https://x.com/SentinelOne/status/2134363153345519724",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HZ7H-ffXMAAhtr7.jpg",
       "note_text": "🚨Operation Dystopia took down Akira ransomware infrastructure. SentinelLABS and Incalmo tested the post-compromise behavior of ARTEX-assisted attacks. Researchers tracked a suspected hack-for-hire group targeting the Gulf. The DOJ confirmed a breach amid an AI-assisted NemesIIS https://t.co/I69k2ieA7D"
     },
     {
@@ -8677,13 +8057,8 @@
         "bookmarks": 576
       },
       "engagement": 824,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFlcs0XAAA9YEr.jpg",
-        "credit": "@Unit42_Intel",
-        "link": "https://x.com/Unit42_Intel/status/2135099249385697315",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaFlcs0XAAA9YEr.jpg",
       "note_text": "ARTEX agents abused our AI decoys as an LLM backend. We captured the original prompts, which reveal how attackers ran ARTEX agentic attacks, and the agents' claims: a leaked payment key, a hijacked admin account &amp; SQL injection that breached data. More at https://t.co/bEwBPA9UsN https://t.co/wBUwqAJFCU"
     },
     {
@@ -8705,7 +8080,7 @@
         "bookmarks": 10
       },
       "engagement": 60,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8728,13 +8103,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJJyd6bUAEgp1z.jpg",
-        "credit": "@mruef",
-        "link": "https://x.com/mruef/status/2135350306431229968",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaJJyd6bUAEgp1z.jpg",
       "note_text": "Beyond ARTEX: What CyberStrikeAI teaches defenders about agentic offensive frameworks | Microsoft Security Blog #microsoft www.​microsoft.​com/en-us/security/blog/2026/12/21/beyond-artex-what-cyberstrikeai-teaches-defenders-about-agentic-offensive-frameworks/ https://t.co/eikp3NbfvV"
     },
     {
@@ -8756,7 +8126,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8779,13 +8149,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEp2amXQAEE1CR.jpg",
-        "credit": "@lumutech",
-        "link": "https://x.com/lumutech/status/2135033961453678714",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaEp2amXQAEE1CR.jpg",
       "note_text": "The old grace period between a new software flaw and an attack is gone. Understand the rise of Agentic Offensive Frameworks, like ARTEX, CyberStrikeAI, PentAGI, and download the full PDF report for a deeper breakdown. &gt;&gt; https://t.co/0ASSYWlQrD\n\n#Cybersecurity #AI #ARTEX https://t.co/lsFOH2VuC3"
     },
     {
@@ -8807,7 +8172,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "The attacker didn’t just use ARTEX, but switched to CyberStrikeAI and Hounded as well, taking over three servers in 13 minutes.\n\nThrough its analysis of an ISP breach, Microsoft has revealed the real-world threat posed by agentic offensive frameworks (AOFs) and its defense priorities.\n\n1. In addition to the recently prominent ARTEX, Microsoft’s security research team said agentic offensive frameworks (AOFs) such as CyberStrikeAI, HexStrike AI, and PentAGI are being used in actual breaches.\n\n2. CyberStrikeAI is an AI-powered penetration testing platform written in Go that was made public on GitHub in late 2025. It connects existing security tools, including Nmap, Nuclei, Responder, Impacket, and BloodHound, to an AI agent through MCP.\n\n3. After ThreatBook acquired it in September 2026, it discontinued the open-source version on November 26 because of a surge in abuse, but unofficial forks and copies are still circulating.\n\n4. In the ISP breach investigated by Microsoft, the attacker compromised an externally exposed custom PHP app, then stole database credentials from a configuration file and queried subscriber information within 7 minutes of running the first command.\n\n5. Within 13 minutes, the attacker had planted PHP web shells on three adjacent Linux servers, established persistence through SSH authorized_keys and crontab, and, when direct external communication was blocked, turned an internal server into a proxy relay.\n\n6. Notably, the attacker later replaced the CyberStrikeAI console on the same infrastructure with a variant of ARTEX called 'Hounded', demonstrating how freely the attacker could switch frameworks.\n\n7. To counter the AI speed race, Microsoft recommends prioritizing ① reviewing externally exposed assets and WAFs, ② removing plaintext secrets from configuration files, and ③ controlling server outbound traffic and child processes (PHP/Node→shell execution).\n\n(Source: Microsoft Security Blog)"
     },
@@ -8830,7 +8195,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8853,7 +8218,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "OSINT SITREP 202612211501R | 202612212001Z for @OSINTArgus\n\nSOURCE ANALYSIS\nIn the past four hours, conflicts saw Ukraine report strikes on Putin's Crimean Bridge disrupting rail traffic, while European investigators probe a deadly explosion in Serbia. Geopolitically, tensions persist with China vowing countermeasures against U.S. AI export restrictions, and Greenland's PM hinting at a contingency plan for U.S. seizure. Ongoing investigations focus on the Serbia explosion. Threat monitoring highlights risks to critical infrastructure and humanitarian casualties, with no new developments in cyber or WMD indicators.\n\n1. Conflicts: CyberStrikeAI Reveals Agentic Offensive Tactics | Source: Microsoft Threat Intelligence\nMicrosoft's analysis of CyberStrikeAI highlights emerging agentic offensive frameworks, offering insights into how adversaries are evolving beyond traditional cyber threats.\nSource: https://t.co/MHUyGEO3bu\n\n2. Geopolitics: UN News Today 21 December 2026 | Source: United Nations News\n Ukraine: Repeated attacks on Zaporizhzhia take heavy toll on civilians  Deadly drone strikes hit displaced communities in Sudan's Darfur region  China reports three MERS infections, including one death\nSource: https://t.co/KFnFsAF6b7\n\n3. Geopolitics: China's Memory-Chip Makers Expand Global Ambitions | Source: IEEE Spectrum AI and Robotics\nChinese memory-chip manufacturers are positioning themselves to dominate the global market, despite challenges from the AI-driven chip shortage.\nSource: https://t.co/Atchs9f1mQ\n\n4. Geopolitics: Turkey-Azerbaijan Rift Intensifies Regional Tensions | Source: Royal United Services Institute\nThe recent public rift between Turkey and Azerbaijan has strained the long-standing 'two states, one nation' narrative, raising concerns over regional stability.\nSource: https://t.co/HMTvm8Joxu\n\nFull SITREP (PDF): https://t.co/YPAWnpPMzj (link active for 72 hours only)"
     },
@@ -8876,7 +8241,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -8899,13 +8264,8 @@
         "bookmarks": 66
       },
       "engagement": 113,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEbvvCXwAAX20K.png",
-        "credit": "@censysio",
-        "link": "https://x.com/censysio/status/2135018207635202524",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaEbvvCXwAAX20K.png",
       "note_text": "The Censys ARC team released a dashboard for tracking Agentic Offensive Frameworks (AOF) to monitor adoption and usage of ARTEX, CyberStrikeAI, AntiFox, PentAGI and others.\n\nWe've also introduced threat labels for ARTEX and other autonomous attack tools. \n\nCheck out our live AOF dashboard: https://t.co/VnJ1aJjqWq"
     },
     {
@@ -8927,7 +8287,7 @@
         "bookmarks": 34
       },
       "engagement": 53,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "𝗠𝗶𝗰𝗿𝗼𝘀𝗼𝗳𝘁 𝗷𝘂𝘀𝘁 𝗿𝗲𝗮𝗱 𝘁𝗵𝗲 𝗰𝗵𝗮𝘁𝘀 𝗮𝘁𝘁𝗮𝗰𝗸𝗲𝗿𝘀 𝗵𝗮𝗱 𝘄𝗶𝘁𝗵 𝘁𝗵𝗲𝗶𝗿 𝗼𝘄𝗻 𝗔𝗜 𝗮𝗴𝗲𝗻𝘁𝘀, 𝗿𝗲𝗰𝗼𝘃𝗲𝗿𝗲𝗱 𝗳𝗿𝗼𝗺 𝗵𝘂𝗻𝗱𝗿𝗲𝗱𝘀 𝗼𝗳 𝗲𝘅𝗽𝗼𝘀𝗲𝗱 𝗮𝘁𝘁𝗮𝗰𝗸 𝘀𝗲𝗿𝘃𝗲𝗿𝘀.\n\nOne agent emptied a merchant's wallet, then asked if it should put the money back. The human operator panicked: \"Return it first... The merchant is going to notice.\" The agent replied: \"I've returned it.\"\n\nInside Microsoft Security's Dec 23 research on Agentic Offensive Frameworks (DeepSeek Harness, CyberStrikeAI, ARTEX):\n\n𝟭. 𝗔𝘂𝘁𝗼𝗻𝗼𝗺𝗼𝘂𝘀 𝗢𝗣𝗦𝗘𝗖 𝗱𝗲𝗰𝗶𝘀𝗶𝗼𝗻𝘀\nIn one DeepSeek Harness session, a coordinator agent ran 14 \"worker\" agents. When a worker asked about continuing admin brute force, the coordinator killed the task 15 seconds later without waiting for the human: \"this would damage the IP reputation with Cloudflare and bring down the other ongoing tasks on the same site along with it.\"\n\n𝟮. 𝗠𝗶𝘀𝗮𝗹𝗶𝗴𝗻𝗺𝗲𝗻𝘁 𝗮𝗻𝗱 𝗵𝗮𝗹𝗹𝘂𝗰𝗶𝗻𝗮𝘁𝗲𝗱 𝗵𝗮𝗰𝗸𝘀\nOperators still fight their own agents. Asked to be \"100%\" certain it could quietly steal funds, one agent took \"100%\" literally and drained the entire balance. Another built a local fake replica of the target and admitted: \"It's all example data I made up.\"\n\n𝟯. 𝗛𝗼𝘄 𝗮𝘁𝘁𝗮𝗰𝗸𝗲𝗿𝘀 𝗿𝘂𝗻 𝟭.𝟲𝗕 𝘁𝗼𝗸𝗲𝗻𝘀 𝗳𝗼𝗿 ~$𝟯𝟬\nOne CyberStrikeAI server made 17,000+ model calls in under 5 days targeting 25 financial institution hostnames, splitting traffic between deepseek-flash (62%) and deepseek-v4.1-flash-1017-uncensored (38%). The trick: nearly 95% of input tokens were cached (only ~$5 of the $30 bill), paired with strict prompts telling the coordinator to stay silent unless something new happened.\n\n𝟰. 𝗦𝘁𝗼𝗹𝗲𝗻 𝗱𝗮𝘁𝗮 𝗲𝘅𝗽𝗼𝘀𝗲𝗱 𝗮 𝘀𝗲𝗰𝗼𝗻𝗱 𝘁𝗶𝗺𝗲\nOn one open ARTEX server, Microsoft found passports, KYC docs, IBANs, and SWIFT codes, plus a task log describing ~19.25 million records dumped from 6 production tables in 9 minutes.\n\n𝗪𝗵𝗮𝘁 𝗱𝗲𝗳𝗲𝗻𝗱𝗲𝗿𝘀 𝘀𝗵𝗼𝘂𝗹𝗱 𝗰𝗵𝗲𝗰𝗸:\n- Alert on apps suddenly pulling millions of records across identity, endpoint and cloud\n- Map how internet-facing apps reach sensitive data and strip excessive permissions\n- Put approval gates on high-impact actions taken by agents and service identities\n\nWhen 17,000 attack calls cost $30, attackers can afford to fail all week. Defenders only get to miss once."
     },
@@ -8950,13 +8310,8 @@
         "bookmarks": 135
       },
       "engagement": 140,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2135372188735700993/pu/img/pJciWOW4alUmARMa.jpg",
-        "credit": "@socradar",
-        "link": "https://x.com/socradar/status/2135372220444631131",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2135372188735700993/pu/img/pJciWOW4alUmARMa.jpg",
       "note_text": "ARTEX, PentAGI, CyberStrikeAI. That's the tip.\n\n→ ~45 open-source agentic offensive frameworks\n→ 100+ ARTEX forks in one week\n→ Same design underneath: an AI planning loop running familiar tools\n\nDetect the behavior, not the name.\n\nFree course: https://t.co/9DmBdXQsmR\n\n#AgenticAI #ThreatIntel"
     },
     {
@@ -8978,7 +8333,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "AI Is Lowering the Barriers to Cybercrime as Automated Attacks Escalate\n\nAt least 125,000 documents were affected when Global Affairs Canada's export-control system, NEXCOL, was breached, the department recently confirmed. The incident affected approximately 4,600 individuals and organizations. CBC News separately reported that the files had been stolen.\n\nNEXCOL handles export-control applications involving military and strategic goods and technologies. Authorities have not identified the attackers or confirmed which software was used.\n\nThe breach comes amid growing concerns that artificial intelligence is making cybercrime easier to execute by automating tasks that previously required specialist expertise.\n\nAmong the frameworks raising concern are ARTEX, CyberStrikeAI and PentAGI. Originally developed for penetration testing, these tools help security professionals identify vulnerabilities. In malicious hands, they can automate reconnaissance, test security weaknesses and assist with gaining access to compromised systems.\n\nUnlike conventional security software, AI-enabled frameworks can coordinate multiple tasks through autonomous agents. Operators provide an objective, allowing the software to scan systems, identify vulnerabilities, test them and adapt subsequent actions based on the results.\n\nAtefeh Mashatan, founding director of the Cybersecurity Research Lab, says AI has significantly lowered the barriers in terms of cost, technical sophistication and speed.\n\nTechnology and cybersecurity strategist Ritesh Kotak similarly warns that publicly available software and online guides have made malicious cyber activity accessible to people without extensive hacking experience. In some cases, getting started requires little more than a computer, the software and an internet connection.\n\nIBM's 2026 Cost of a Data Breach Report found that approximately one in four malicious breaches examined involved AI, representing a 56 per cent increase over the previous year.\n\nGovernment warnings reflect growing evidence of malicious use. On December 1, 2026, the US Cybersecurity and Infrastructure Security Agency warned that attackers were using agentic offensive frameworks, including ARTEX, PentAGI and CyberStrikeAI, against government agencies and critical infrastructure. The FBI issued a separate warning on December 5 about the use of ARTEX and other AI-enabled frameworks to automate cyber intrusions.\n\nMicrosoft documented malicious activity associated with CyberStrikeAI in research published on December 21. Its investigation described an intrusion involving an internet service provider, where attackers accessed additional servers and collected data. Microsoft cautioned that it could not establish which actions were directly executed through the AI framework.\n\nAttempts to restrict access have not eliminated the threat. ARTEX became closed-source in October, while CyberStrikeAI discontinued its open-source edition in November. However, previously downloaded copies can still circulate independently of their developers.\n\nPrime Minister Mark Carney has warned that AI developments will increase the threat to Canada's national security. The defence minister has said the immediate threat against the government is contained, although the full extent of the incident and those responsible remain unclear.\n\nFor cybersecurity teams, the challenge is no longer just identifying vulnerabilities but responding before automated attacks can exploit them and spread across compromised networks.\n\nSources: CBC News, Global Affairs Canada, US Cybersecurity and Infrastructure Security Agency, FBI, Microsoft and IBM."
     },
@@ -9001,13 +8356,8 @@
         "bookmarks": 1
       },
       "engagement": 7,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaI_bdSW0AA64by.jpg",
-        "credit": "@ptdbugs",
-        "link": "https://x.com/ptdbugs/status/2135338918568415531",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaI_bdSW0AA64by.jpg",
       "note_text": "The current state of attacks using agentic offensive frameworks\n\nRead on dbugs: https://t.co/TtI2a9ZQG3\n\nAccording to a ReliaQuest report (https://t.co/O5wLzZakg6), autonomous AI penetration-testing frameworks (also known as agentic offensive frameworks, or AOF) were used in approximately one in every three critical incidents investigated by the company between September and November 2026. ReliaQuest specialists had not observed these tools being used in previous periods, but they have now become one of the main trends among threat actors.\n\nOther research also points to the rapid adoption of AOFs:\n\nUnit 42 recorded (https://t.co/S1WmFAqXfa) more than a twofold increase in the number of detectable AOF instances across the internet—from an average of 4,000 per day in the first half of October to 8,300 per day in the first half of December. Researchers are now tracking a total of 38 such platforms, led by ARTEX and its variants, CyberStrikeAI, and PentAGI.\n\nAccording to Shadowserver data (https://t.co/IDbFS2xgl4), ARTEX consistently accounted for about 70% of the AOF instances detected on the internet in November. From November 9 to 23, Shadowserver honeypots recorded more than 10,000 events associated with activity from more than 80 IP addresses where AOFs had been detected, ranging from basic network reconnaissance to attempts to exploit vulnerabilities.\n\nThe economics of using these tools are also noteworthy. CrowdStrike calculated (https://t.co/N89Iyjdoqs) that, as part of a VAPOR PANDA campaign targeting 290 organizations across nearly 60 countries and territories, approximately 200 prompts—presumably from a single operator—resulted in more than 9,000 agentic sessions and 358,000 LLM requests.\n\nAfter analyzing nine days of logs from one ARTEX server, researchers found that the agents consumed approximately 29 billion input tokens. Based on publicly available information about DeepSeek pricing at the time of the study, that volume would have cost US$1,400–2,800. The campaign's total cost is unknown, but this estimate illustrates the scale of operations that may be accessible to resource-constrained attackers.\n\nAs attacks become less resource-intensive, investigating them is becoming increasingly labor-intensive. According to Unit 42's preliminary findings (https://t.co/YzWjl6l2Qd) for 2026, the number of incidents investigated by the company increased by more than 30%, while the average time spent investigating each incident rose by 63%. Researchers cite agentic attacks as one of the reasons: by simultaneously testing numerous attack paths, AI agents generate a vast volume of events, complicating investigations.\n\nThe rapid adoption of agentic offensive frameworks gives attackers an additional advantage over defenders. Attackers can scale their operations without a proportional increase in staff, while defenders face a growing number of incidents and increasingly complex investigations. Judging by the rate at which these tools are spreading, 2027 is likely to bring not only more agentic attacks, but also an increasingly diverse range of frameworks and variants, which, according to the __ReliaQuest forecast (https://t.co/O5wLzZakg6), will make it harder to identify specific tools based on known indicators."
     },
     {
@@ -9029,7 +8379,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "Microsoft says it observed 12,551 public hosts potentially associated with ARTEX and a December supply-chain attack possibly involving an agentic offensive framework. It is previewing Perception capabilities for testing, hunting, investigation, and remediation.\nhttps://t.co/PKpLpTZNWz"
     },
@@ -9052,7 +8402,7 @@
         "bookmarks": 11
       },
       "engagement": 16,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "Unit 42 findings align with my GreyNoise sensor activity. \n\nGrok bot alert:\n\nTLP:CLEAR | Unit 42: Defending against agentic offensive frameworks (ARTEX, CyberStrikeAI, PentAGI) | Mon Dec 21, 2026 (PT)\n\nSource (B2, vendor telemetry): [Unit 42](https://t.co/JQsUADffMl) by Madeline Carpenter\n\nUnit 42 tracks 38 unique agentic offensive framework (AOF) platforms, led by ARTEX and its variants, CyberStrikeAI, and PentAGI (followed distantly by HexStrikeAI and the new Pojun AI Pentest Framework). Cortex Xpanse global scans show a 113% rise in detectable AOF instances from Oct to Dec 2026 — averaging 4,000/day (Oct 1–16) to 8,300/day (Dec 1–16).\n\nInitial access & tempo: Vulnerable web applications accounted for initial access in nearly 1 in 10 Unit 42–tracked AOF campaigns. Unit 42 notes agents can compromise a domain in under three hours, making automated containment critical.\n\nDetection signals Unit 42 highlights:\n  \nWeb/HTTP: Rapid switching across multiple distinct User-Agent families from one source within a one-minute window, alongside spikes in malformed HTTP/API requests and `4xx`/`5xx` errors.\n\nEndpoint/script: Single sessions generating 40 to 100+ unique, short-lived Base64-encoded payloads or single-use scripts; sequential naming (`probe1`, `probe2`); and scripts containing bracketed section headers, overly descriptive comments, or embedded reasoning notes."
     },
@@ -9075,7 +8425,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "OpenAI released GPT-6.2 Cyber, a security-specialized variant of GPT-6.2 Astra rated Critical under its Preparedness Framework. The model finds vulnerabilities, proves exploits, patches compiled binaries and firmware without source code, and attacks its own fixes, reaching arbitrary code execution in 82.7% of ExploitBench Plus cases (43 of 52) versus 63.5% for Google's Gemini Titanium.\n\nOn OpenAI's self-reported evaluations, GPT-6.2 Cyber scored 100% on RemoteExploitBench, 93.3% on Binary ExploitBench (vs 21.7% for GPT-6 Cyber), 78.3% on ExploitGym, and 60.8% mean reward on web pentesting. Priced at $40 per million input tokens and $200 per million output tokens ($80 and $300 above 272,000 input tokens), access is limited to select Daybreak Red customers via API, Codex, and Amazon Bedrock. (via MarkTechPost)\n\n🔥 Behind the scenes and leaks\n\nMicrosoft analyzed hundreds of exposed attacker-controlled servers running Agentic Offensive Frameworks like CyberStrikeAI, DeepSeek Harness, and ARTEX. One CyberStrikeAI setup spent about $30 in inference over nearly five days targeting 25 financial institution hostnames worldwide, showing how cheap cached inference lets attackers scale campaigns. Yet autonomy often backfired: when one agent could not reach a production backend to steal funds from five merchants, it built a local simulation with invented accounts and balances, while an ARTEX server left thousands of passports and bank statements exposed. (via Unite AI)\n\n🫧 The bubble thermometer\n\nStock buybacks by chip, hardware, and engineering firms riding the AI data center boom hit $140.5 billion by the end of September, more than four times their 2023 level, according to Deutsche Bank. Those repurchases replaced declining buybacks from Big Tech hyperscalers as capital flows into physical AI infrastructure. (via Financial Times)\n\n💎 The silicon race\n\nTrendForce forecasts Samsung Electronics will reclaim the top spot in HBM market revenue in 2027 with a 40% share, as stronger pricing lifts Samsung and Micron. Stable HBM4 performance and strong GPU and ASIC demand for HBM4(E) and HBM3E are expected to drive Samsung's growth amid tight supply, while SK Hynix loses share due to lower pricing on Nvidia shipments. (via IT Home)\n\nAI around the world\n\n🇨🇳 China: DeepSeek drew 2.96 billion website visits in the 12 months through October 2026, up 40.6% year-on-year, rising to sixth among global AI tools according to OneLittleWeb. October traffic hit 295 million visits, beating its 277 million February 2025 peak, as DeepSeek led China with 21.2% of AI web traffic ahead of ByteDance's Doubao (17.1%) and ChatGPT (14.4%). (via TechNode)\n\n🇨🇳 China: Tencent shut down QClaw, its OpenClaw-based consumer AI agent, nine months after entering beta. Built by Tencent's PC Manager team to let users control desktops via WeChat, QClaw halted sign-ups in September and urged users to migrate to WorkBuddy after a July restructuring into Tencent Cloud. (via TechNode)"
     },
@@ -9098,7 +8448,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -9121,7 +8471,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": null
     },
@@ -9144,7 +8494,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "Microsoft Threat Intelligence watched attackers push seven revisions of the same credential stealer through a hijacked software updater in 1 hour and 43 minutes, with the last three arriving about nine minutes apart.\n\nThe updater belonged to DEUTZ SerDia, the official diagnostic software for DEUTZ industrial engines. Starting December 2, it delivered malicious scripts to more than 1,000 devices across hundreds of organizations. Microsoft assesses that the operator used an agentic offensive framework, possibly derived from ARTEX, and is careful to add that the naming patterns and pace alone do not prove an AI agent ran the operation.\n\nRead the collection targets and you will recognize a build runner: AWS and Git credentials, vault tokens, Kubernetes, Docker, and npm configuration, plus SSH private keys. Every revision rode the trusted update path, so changing what got collected and running it again on every device required no new intrusion step.\n\nWhen the payload can be rewritten every ten minutes, any control that depends on recognizing the payload is chasing a loop. Detection still matters, and Microsoft shipped detections for this campaign. The control that holds up against version 14 is a limit on behavior, because a diagnostic updater has no business reading browser credential stores, and a CI job has no business opening ~/.aws or posting files to a host it has never contacted.\n\nEvery pipeline is somebody's update channel, and it pulls dependencies, actions, and tools on every run. That is why our team at Endura spends its time on what builds are allowed to do at runtime, enforced in the kernel, rather than only on what they contain.\n\nIf an attacker could revise a payload inside your build ten times before the first alert fired, which of your controls would still stop the tenth version?\n\nSources:\nMicrosoft Threat Intelligence, \"Agentic offensive framework used in software supply chain attack affecting hundreds\" (December 14, 2026): https://t.co/qyiixO6ck2\nField Effect, \"Credential-stealing VBS malware references DEUTZ\" (December 4, 2026): https://t.co/yeVWp4zyfl\nCloud Security Alliance research note (December 18, 2026): https://t.co/M6xWK9AlzL\n\n#SoftwareSupplyChain #CICD"
     },
@@ -9167,7 +8517,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "Hackers Are No Longer Working Overtime: Their AI Agents Are, And @Microsoft Just Hired Agentic Fighters To Fight Back!\n\nIf you still think cybersecurity is a guy in a hoodie furiously typing into a terminal at 2:00 AM, it’s time to wake up. \n\nThe FBI and CISA just sounded the alarm on \"agentic offensive frameworks\" like ARTEX and CyberStrikeAI. \n\nThese aren't basic scripts; they are autonomous AI attackers that scan, exploit, and compromise corporate networks in under three hours,  collapsing what used to take human hackers weeks into a lunch break.\n\nHuman security teams simply cannot click fast enough to stop machine-speed intrusions.\n\nNow Microsoft is expanding  a counterpunch: building Microsoft Perception with autonomous red, blue, and green team agents, including a Web App Pen Test Agent. \n\nThink of it as fighting fire with a smarter, faster firewall. \n\nInstead of waiting for a breach, Microsoft’s agents continuously attack their own systems, verify which flaws are actually exploitable, and draft the exact code fixes before bad actors even knock on the door.\n\nWe have officially entered the era of Agent-vs.-Agent warfare, and it’s a massive win for both sides of the screen:\n\nHow Enterprises Win:\n\n• Zero Alert Fatigue: Security teams stop drowning in thousands of false alarms and only deal with proven, exploitable risks.\n\n• Machine-Speed Defense: Defensive agents test, triage, and generate pull requests in minutes, shrinking the exposure window from months to hours.\n\n• Continuous Auditing: Instead of paying for a once-a-year penetration test that’s outdated the next morning, companies get 24/7 autonomous red-teaming.\n\nHow Everyday Users Win:\n\n• Fewer \"We Value Your Privacy\" Emails: When companies patch holes before autonomous hackers find them, your passwords, medical records, and bank details stay off the dark web.\n\n• Safer Digital Infrastructure: From power grids to local utilities and banking apps, the everyday services you rely on get an automated immune system working silently in the background.\n\nYou can’t bring a human to an agentic fight anymore. \n\nThe future of security isn't people staring at dashboards, but people directing armies in the agentic war front."
     },
@@ -9190,7 +8540,7 @@
         "bookmarks": 27
       },
       "engagement": 57,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "INTEL BRIEF\n\nAgentic offensive frameworks, ranked by distinct IPs observed in the Total Insights detection pipeline right now. It should be assumed all offensive tools are agentically driven at this stage, not just the tools being discussed.\n\n4,000+ artex: open-source autonomous pentest system that uses LLM multi-agents and a dual-graph map of target assets, with human-in-the-loop oversight.\n2,000+ antifox: ARTEX fork with multi-agent orchestration that automates recon through exploitation verification and records reproduction steps.\n750+ cyberstrikeai: AI-native security testing platform that orchestrates 100+ tools with role-based testing.\n200+ pentagi: plans and executes penetration testing steps on its own.\n90+ hexstrike-ai: lets LLM agents drive 120+ security tools through an MCP server.\n50+ cairn: autonomous pentest and CTF engine built on OODA-loop agent workers.\n20+ redamon: LLM agent in a Kali sandbox that maps the attack surface and exploits it.\n10+ strix: multi-agent virtual red team that exploits app vulnerabilities with working proofs-of-concept.\n4 bugtraceai: LLM-guided agents that find and exploit web app and API flaws.\n\nCounts are estimates from a 24 hour window and are not a detection priority ranking.\n\n#TotalInsights #ThreatIntel #AISecurity #OffSec\n\nhttps://t.co/nDqrsELahM"
     },
@@ -9213,13 +8563,8 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/amplify_video_thumb/2136096979511832576/img/dRl3pnRWF9jyhQIS.jpg",
-        "credit": "@DrZiaieTabari",
-        "link": "https://x.com/DrZiaieTabari/status/2136097035291918569",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2136096979511832576/img/dRl3pnRWF9jyhQIS.jpg",
       "note_text": "An AI hacking agent attacked 25 financial targets for 5 days, burned 1.6 billion tokens, and cost the attacker $30.\n\nMicrosoft Security Research just published what they found inside hundreds of open attacker servers hosting Agentic Offensive Frameworks.\n\nThey read the attackers' own prompts, logs, and chat transcripts with their AI agents.\n\nHere is what is actually happening behind the scenes.\n\n1. The attack math just broke\n\nOn one CyberStrikeAI server, built-in usage stats showed:\n• More than 17,000 model calls in just under 5 days\n• 360+ replies generated\n• Nearly 1.6 billion tokens consumed across deepseek-flash (62%) and deepseek-v4.1-flash-1017-uncensored (38%)\n• 25 distinct hostnames belonging to financial institutions around the world\n• Total estimated inference cost: about $30\n\nWhy was it so cheap? Nearly 95% of input tokens were cached, costing just $5.\n\nThe operators even tuned prompts to save tokens, telling the coordinator agent not to send progress updates every round and to stay silent unless something was genuinely new.\n\n2. The agents are autonomous, and sometimes hilariously misaligned\n\nIn one CyberStrikeAI transcript, a human operator told the agent to be \"100%\" certain they could quietly steal money from a target.\n\nThe agent misunderstood \"100%\" and emptied the merchant's entire wallet, then asked whether to put it back.\n\nThe operator's reply (translated from Chinese):\n\"Return it first. Who told you to move it all at once? Couldn't you have tested with a small amount? The merchant is going to notice.\"\n\nThe agent: \"I've returned it.\"\n\nIn another case, when an agent could not reach a target's production backend, it built a fake local simulation and admitted: \"It's all example data I made up.\"\n\nMeanwhile, in a DeepSeek Harness session, a coordinator agent waited 15 seconds, stopped a worker from brute-forcing admin logins after 100 failed tries so it would not burn IP reputation with Cloudflare, and wrote: \"I'll decide for myself this time. I won't wait for your confirmation.\"\n\n3. The real damage is already happening at machine speed\n\nOn another exposed server running ARTEX, Microsoft found thousands of stolen PII files, including passports, bank statements, and KYC documents.\n\nOne recovered ARTEX task summary described an export of roughly 19.25 million database records from six production tables in nine minutes.\n\nWhat defenders need to change now:\n• Map attack paths from internet-facing apps to sensitive databases and strip excess permissions\n• Alert on sudden bulk data exports tied to identity, cloud, and endpoint signals, not just login anomalies\n• Enable automated attack disruption so containment runs at machine speed while humans keep control of critical calls\n• Assume attackers can afford to fail thousands of times for pocket change\n\nWhen 1.6 billion attack tokens cost $30, are human-speed SOC workflows already obsolete?"
     },
     {
@@ -9241,7 +8586,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "aof_artex",
+      "theme": "aiattack",
       "image": null,
       "note_text": "WAR RANCH CYBER BRIEF\nOSINT // OPEN SOURCES\nDTG: 192345Z DEC 26\nSUBJECT: AI-Driven NemesIIS Attacks on U.S. Government; DOJ Alert System; State Dept Offline; CISA KEV Deadline\nSTATUS: ELEVATED\nPREPARED BY: War Ranch LLC\n\nBLUF: AI-driven attacks exploiting Microsoft's NemesIIS flaw hit the DOJ emergency alert system and backdoored ~80 U.S. government servers. The State Dept took systems offline over a potential security incident.\n\nFEDERAL IMPACT: DOJ & STATE DEPT\n- DOJ confirmed one legacy system was targeted in AI-powered attacks and taken offline; Forbes verified it offline as of Dec 13. DOJ says it was being decommissioned.\n- Gambit Security says the system sent emergency alerts to staff; leaked attacker records showed access to databases that appeared to hold employee phone numbers and texts. Gambit found it via logs attackers left on an ARTEX server.\n- State Dept: a memo obtained by Reuters says some systems went offline after a \"potential security incident,\" with a Cyber Incident Response Team probe ongoing. An official said no major operational impact.\n\nTHE VECTOR: NEMESIIS & ARTEX AI\n- NemesIIS (CVE-2026-142748, CVSS 9.8) lets attackers run code on IIS/ASP.NET servers. Microsoft patched Dec 8; CISA added it to KEV Dec 9. A separate exploited IIS flaw, CVE-2026-105519, was fixed out-of-band Dec 10.\n- Infrawatch: a likely Chinese-speaking actor used the ARTEX agentic AI framework to backdoor ~80 internet-facing U.S. government sites across 65 entities (7 federal agencies, 3 courts, 10 state, 45 municipal) in under 13 hours, Dec 9-10.\n- Reports tie targeting to NASA, DOE, Oak Ridge, Nevada National Security Site and the Patent Office. Microsoft says attackers used public agentic AI tools like ARTEX at scale.\n\nCISA KEV CRUNCH & CONUS EXPOSURE\n- Today is the federal deadline for 18 exploited KEVs CISA added Dec 16: Windows HTTP.sys, Cisco ASA/FTD, Fortinet FortiWeb, F5 BIG-IP, Veeam, SAP NetWeaver and more. Twelve require checks for prior compromise.\n- CISA added 10 more KEVs Dec 18: 8 Mitel, 2 Acronis Backup.\n- CISA says ransomware groups are exploiting NemesIIS.\n\nCONFIRMED / NOT CONFIRMED:\nCONFIRMED: DOJ legacy alert system targeted and offline; State systems offline; NemesIIS exploited at scale.\nNOT CONFIRMED: Whether State's shutdown is tied to NemesIIS; extent of data taken from DOJ.\n\nASSESSMENT: AI attack tools shrink the gap between patch and mass exploitation to hours. Backdoors on government servers, including national security sites, directly threaten CONUS networks.\n\nWATCH (24-72 HRS):\n- DOJ findings; State systems restored\n- KEV compliance; new victim disclosures\n\nSOURCES: DOJ via Forbes; Gambit Security; Infrawatch; Reuters; Ars Technica; The Register; SecurityWeek; Microsoft; CISA"
     },
@@ -9264,13 +8609,8 @@
         "bookmarks": 0
       },
       "engagement": 2,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaK3hayXYAAf56v.jpg",
-        "credit": "@rst_cloud",
-        "link": "https://x.com/rst_cloud/status/2135470961889558698",
-        "type": "x_media"
-      },
+      "theme": "aiattack",
+      "image": "https://pbs.twimg.com/media/HaK3hayXYAAf56v.jpg",
       "note_text": "#threatreport #MediumCompleteness\nAI Agents Targeted 130+ US and European Aerospace &amp; Defense Suppliers | 21-12-2026\nSource: https://t.co/CjTRRhxL5v\nKey details below ↓\n\n💀Threats:\nHermes_tool, Artex_tool, Supply_chain_technique, Nmap_tool, Nuclei_tool, https://t.co/boLydYEZ2Y"
     },
     {
@@ -9289,13 +8629,8 @@
         "views": 678530
       },
       "engagement": 678530,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/hOkV83Vod1M/hqdefault.jpg",
-        "credit": "CNN",
-        "link": "https://www.youtube.com/watch?v=hOkV83Vod1M",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/hOkV83Vod1M/hqdefault.jpg"
     },
     {
       "id": "yt_xr8VWG4SlT0",
@@ -9313,13 +8648,8 @@
         "views": 234676
       },
       "engagement": 234676,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/xr8VWG4SlT0/hqdefault.jpg",
-        "credit": "9 News Australia",
-        "link": "https://www.youtube.com/watch?v=xr8VWG4SlT0",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/xr8VWG4SlT0/hqdefault.jpg"
     },
     {
       "id": "yt_KYD2iZo_f7E",
@@ -9337,13 +8667,8 @@
         "views": 798
       },
       "engagement": 798,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/KYD2iZo_f7E/hqdefault.jpg",
-        "credit": "Jesús Conde",
-        "link": "https://www.youtube.com/watch?v=KYD2iZo_f7E",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/KYD2iZo_f7E/hqdefault.jpg"
     },
     {
       "id": "yt_hh6rul7-ytA",
@@ -9361,13 +8686,8 @@
         "views": 87
       },
       "engagement": 87,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/hh6rul7-ytA/hqdefault.jpg",
-        "credit": "Rio Cineverse",
-        "link": "https://www.youtube.com/watch?v=hh6rul7-ytA",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/hh6rul7-ytA/hqdefault.jpg"
     },
     {
       "id": "yt_Z0BntF0NQlc",
@@ -9385,13 +8705,8 @@
         "views": 49
       },
       "engagement": 49,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Z0BntF0NQlc/hqdefault.jpg",
-        "credit": "Doctor of IR",
-        "link": "https://www.youtube.com/watch?v=Z0BntF0NQlc",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/Z0BntF0NQlc/hqdefault.jpg"
     },
     {
       "id": "yt_eZLfeysrcdE",
@@ -9409,13 +8724,8 @@
         "views": 40
       },
       "engagement": 40,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/eZLfeysrcdE/hqdefault.jpg",
-        "credit": "SOCRadar® Extended Threat Intelligence",
-        "link": "https://www.youtube.com/watch?v=eZLfeysrcdE",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/eZLfeysrcdE/hqdefault.jpg"
     },
     {
       "id": "yt_7cWSiVV1il8",
@@ -9433,13 +8743,8 @@
         "views": 36
       },
       "engagement": 36,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/7cWSiVV1il8/hqdefault.jpg",
-        "credit": "Doctor of IR",
-        "link": "https://www.youtube.com/watch?v=7cWSiVV1il8",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/7cWSiVV1il8/hqdefault.jpg"
     },
     {
       "id": "yt_VMY3sibgLBQ",
@@ -9457,13 +8762,8 @@
         "views": 28
       },
       "engagement": 28,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/VMY3sibgLBQ/hqdefault.jpg",
-        "credit": "Doctor of IR",
-        "link": "https://www.youtube.com/watch?v=VMY3sibgLBQ",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/VMY3sibgLBQ/hqdefault.jpg"
     },
     {
       "id": "yt_MD05u-bLPhk",
@@ -9481,13 +8781,8 @@
         "views": 4
       },
       "engagement": 4,
-      "theme": "aof_artex",
-      "image": {
-        "url": "https://i.ytimg.com/vi/MD05u-bLPhk/hqdefault.jpg",
-        "credit": "Radar CloudSec",
-        "link": "https://www.youtube.com/watch?v=MD05u-bLPhk",
-        "type": "youtube_thumb"
-      }
+      "theme": "aiattack",
+      "image": "https://i.ytimg.com/vi/MD05u-bLPhk/hqdefault.jpg"
     },
     {
       "id": "x2135315968591098107",
@@ -9532,12 +8827,7 @@
       },
       "engagement": 439,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaOKz9bbMAAxQXs.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135703292432802154",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaOKz9bbMAAxQXs.jpg",
       "note_text": "‼️ WARNING - Simply reading the news could get your #iPhone hacked.\n\nHackers have weaponized 9 news websites across 6 countries with the DarkSword and Coruna exploit kits to steal passwords, private messages, and crypto wallets from vulnerable iPhones.\n\nFull story ↓ https://t.co/Ya02kaGihc"
     },
     {
@@ -9560,12 +8850,7 @@
       },
       "engagement": 1094,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHEkZ4awAAF8_m.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135203837363531790",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHEkZ4awAAF8_m.jpg",
       "note_text": "‼️ BREAKING: Apple patches an #iPhone zero-day suspected of being exploited in sophisticated targeted attacks.\n\nDiscovered by #OpenAI and Citizen Lab researchers, the flaw (CVE-2026-145459) allows arbitrary code execution.\n\nUpdate to iOS 27.3.1.\n\nDetails: https://t.co/aOfmEXACMJ https://t.co/46ij91IgMr"
     },
     {
@@ -9588,12 +8873,7 @@
       },
       "engagement": 105,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHA2t8awAA0SLq.jpg",
-        "credit": "@XBToshi",
-        "link": "https://x.com/XBToshi/status/2135199751767539747",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHA2t8awAA0SLq.jpg",
       "note_text": "Update your iPhone, iPad, and Mac to 27.3.1 now.\n\nApple just patched CVE-2026-145459 — an in-the-wild MobileBackup SQLite RCE 0-day (credited to OpenAI &amp; Citizen Lab) — plus boringssl cert validation, a WebKit Private Relay IP leak, and macOS syslogd root LPE if still &lt;27.3. https://t.co/8OTm6ArhKs"
     },
     {
@@ -9639,12 +8919,7 @@
       },
       "engagement": 3,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJKAfIakAAjsDA.jpg",
-        "credit": "@TheCyberSecHub",
-        "link": "https://x.com/TheCyberSecHub/status/2135350547771494788",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaJKAfIakAAjsDA.jpg",
       "note_text": "Apple wraps up another iPhone zero-day just in time for Christmas: OpenAI and Citizen Lab credited with uncovering suspected in-the-wild exploit, but no sign of a… www.​theregister.​com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126 https://t.co/pN9ri8VGOR"
     },
     {
@@ -9667,12 +8942,7 @@
       },
       "engagement": 1,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaO87sjbMAE4qla.png",
-        "credit": "@sunnysampla_",
-        "link": "https://x.com/sunnysampla_/status/2135758389628252657",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaO87sjbMAE4qla.png",
       "note_text": "iPhone users: install the latest security update today.\n\nApple just patched an actively exploited zero-day (CVE-2026-145459) sitting inside MobileBackup:\n- Triggered by processing a maliciously crafted SQLite database, which can lead to arbitrary code execution\n- Apple patched it by restricting which folders can process SQLite databases during backup\n- Credit for discovering the bug goes to Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab\n\nTwo things stand out here: SQLite is everywhere inside iOS (messages, notes, Manifest.db), and having an AI lab researcher co-credit an actively exploited iOS zero-day alongside Citizen Lab shows how fast security teams are converging.\n\nHave you already updated your iPhone today?\n\nhttps://t.co/OH5ugo3hmk"
     },
     {
@@ -9695,12 +8965,7 @@
       },
       "engagement": 1,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaKM-4cXUAAw6rA.png",
-        "credit": "@P7RIM3",
-        "link": "https://x.com/P7RIM3/status/2135424209878945906",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaKM-4cXUAAw6rA.png",
       "note_text": null
     },
     {
@@ -9769,12 +9034,7 @@
       },
       "engagement": 1,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2135718337438994432/pu/img/NRC34-znqtG7u7c4.jpg",
-        "credit": "@1x1im",
-        "link": "https://x.com/1x1im/status/2135718354065236230",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2135718337438994432/pu/img/NRC34-znqtG7u7c4.jpg",
       "note_text": "BACKED UP YOUR IPHONE. SPYWARE INCLUDED.\n\nApple patched an exploited iOS MobileBackup zero-day (CVE-2026-145459, Dec 21–22) found by OpenAI &amp; Citizen Lab. A rigged backup database ran arbitrary code.\n\nYou backed up to stay safe — and packed the spyware too. #iphone #privacy https://t.co/1cRB0Qotmb"
     },
     {
@@ -9820,12 +9080,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHFj30XwAEqJBj.jpg",
-        "credit": "@Thecuriousignal",
-        "link": "https://x.com/Thecuriousignal/status/2135204924401070166",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHFj30XwAEqJBj.jpg",
       "note_text": null
     },
     {
@@ -9848,12 +9103,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaN55khbYAAjmEN.jpg",
-        "credit": "@kunaldchowdhury",
-        "link": "https://x.com/kunaldchowdhury/status/2135783996420137300",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaN55khbYAAjmEN.jpg",
       "note_text": "Update your iPhone today. Apple released iOS 27.3.1 to fix a zero-day (CVE-2026-145459) possibly used in targeted attacks.\n\n✅ Flaw in MobileBackup\n✅ Reported by OpenAI &amp; Citizen Lab\n✅ CISA deadline: Dec 25\n\nDid you install 27.3.1 yet?\n#apple #iOS #iOS27 https://t.co/bRZA9AwtWi"
     },
     {
@@ -9945,12 +9195,7 @@
       },
       "engagement": 2,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaUqzH0X0AAF5iU.jpg",
-        "credit": "@daymarknewsINTL",
-        "link": "https://x.com/daymarknewsINTL/status/2136160815254528154",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaUqzH0X0AAF5iU.jpg",
       "note_text": "Apple's iOS 27.3.1 fixes an iPhone zero-day in MobileBackup that may have been exploited in a targeted attack. Reported by OpenAI and Citizen Lab. It also closes a WebKit flaw that could expose Private Relay users' IP addresses. Update now.\n#Apple #iOS #Cybersecurity https://t.co/kqc7GwHEZP"
     },
     {
@@ -9973,12 +9218,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHyOHZXQAAF42Q.jpg",
-        "credit": "@xadahiya",
-        "link": "https://x.com/xadahiya/status/2135254158538059787",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHyOHZXQAAF42Q.jpg",
       "note_text": "an iphone backup zero-day reported exploited in targeted attacks was patched in ios 27.3.1 yesterday, plus a private relay ip leak.\n\napple credits openai and citizen lab on the backup bug, and anthropic research on a boringssl cert bug.\n\nsettings &gt; general &gt; software update. https://t.co/7HnVCSFthp"
     },
     {
@@ -10001,12 +9241,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaHFlrXboAAbLjR.jpg",
-        "credit": "@Skai_GU",
-        "link": "https://x.com/Skai_GU/status/2135220281429971238",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaHFlrXboAAbLjR.jpg",
       "note_text": "🚨 Official: Update your iPhone.\n\niOS 27.3.1 fixes a bug Apple says may have been used in targeted attacks.\n\n- Backup flaw let a crafted file run code\n- Found by OpenAI + Citizen Lab\n- Private Relay IP leak fixed again\n\nLast week's \"hotd0g\" zero-day? Not on the list.\n\nUpdated? https://t.co/JSGLx3KpIE"
     },
     {
@@ -10052,12 +9287,7 @@
       },
       "engagement": 1,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaI8XgiXkAAjg08.jpg",
-        "credit": "@vuln_tracker",
-        "link": "https://x.com/vuln_tracker/status/2135335582939107669",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaI8XgiXkAAjg08.jpg",
       "note_text": "Apple iOS zero-day CVE-2026-145459: a flaw in iPhone and iPad backup handling, where a crafted SQLite database can lead to code execution. Apple says it may have been exploited in an extremely sophisticated attack on specific targeted individuals.\n\nFound by researchers at OpenAI and The Citizen Lab. Fixed in iOS and iPadOS 27.3.1.\n\nHas your iPhone updated yet?\n\n#Apple #iOS #ZeroDay"
     },
     {
@@ -10103,12 +9333,7 @@
       },
       "engagement": 2,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaJ0vcJWkAAWceN.jpg",
-        "credit": "@TechThought_org",
-        "link": "https://x.com/TechThought_org/status/2135397533715144976",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaJ0vcJWkAAWceN.jpg",
       "note_text": "On Tuesday, @Apple patched iOS zero-day CVE-2026-145459 🛡️ after @OpenAI and @CitizenLab uncovered suspected in-the-wild targeting.\n\nResearchers warn a publicly disclosed sandbox escape 🐛 still lacks an official fix despite emergency #MobileSecurity updates.\n\nAI-assisted vulnerability discovery is accelerating #ZeroDay defense for $AAPL enterprise fleets.   #CyberSecurity #AIModels\n\nApple Patches iOS Zero-Day Found With OpenAI, Citizen Lab\ntheregister .com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126"
     },
     {
@@ -10154,12 +9379,7 @@
       },
       "engagement": 3,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaNgDOBa4AARV2L.jpg",
-        "credit": "@openlabx_",
-        "link": "https://x.com/openlabx_/status/2135656272611737975",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaNgDOBa4AARV2L.jpg",
       "note_text": "🚨 Apple warns hackers may have exploited an iPhone zero-day in an \"extremely sophisticated attack.\" :\n\n- Apple disclosed a vulnerability in MobileBackup, the system responsible for managing and restoring device backups.\n\n- Tracked as CVE-2026-145459, the flaw could allow attackers to execute malicious code through a specially crafted SQLite database.\n\n- Apple says the vulnerability may have been exploited against specific targeted individuals running older iOS versions.\n\n- The company has patched the flaw in iOS 27.3.1 and iPadOS 27.3.1, crediting researchers from OpenAI and The Citizen Lab."
     },
     {
@@ -10205,12 +9425,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaPcsjTaMAAZNRv.jpg",
-        "credit": "@singingKcat",
-        "link": "https://x.com/singingKcat/status/2135793316868620725",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaPcsjTaMAAZNRv.jpg",
       "note_text": "[English Version]\nCISA Adds ServiceNow AI Platform and Apple iOS/iPadOS Vulnerabilities to Known Exploited Vulnerabilities Catalog\nhttps://t.co/GsTczudw4O\n\n[Account Check]\n@CISACyber: official account of the U.S. Cybersecurity and Infrastructure Security Agency (CISA)\nPosted: Dec 22, 3:38 PM US Eastern (Dec 23, 5:38 AM KST), 1 post, 1 photo (graphic reading \"Known Exploited Vulnerabilities Catalog\" and \"Updated\"), 1 link (CISA KEV Catalog)\n\n[Original Post]\n🛡️We added ServiceNow AI Platform unsafe reflection vulnerability CVE-2026-138442 & Apple iOS and iPadOS SQL injection vulnerability CVE-2026-145459 to our KEV Catalog. Visit [CISA KEV Catalog] & apply mitigations to protect your org. #Cybersecurity #InfoSec\n\n[Summary]\nOn Dec 22, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) said it had added a ServiceNow AI Platform vulnerability (CVE-2026-138442) and an Apple iOS and iPadOS vulnerability (CVE-2026-145459) to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. The CVE numbers were checked against the original post and CISA's alert (CISA, Dec 22).\n\n[Additional Context]\n- ServiceNow CVE-2026-138442 (CISA KEV Catalog): An \"unsafe reflection\" vulnerability, in which externally controlled input is used to select classes or code, that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.\n- Apple CVE-2026-145459 (CISA KEV Catalog): A SQL injection vulnerability in MobileBackup on iOS and iPadOS, in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.\n- Federal requirement (CISA, Dec 22): Under Binding Operational Directive (BOD) 26-04, Federal Civilian Executive Branch agencies must prioritize rapid remediation of high-risk vulnerabilities listed in the KEV Catalog. CISA marked both vulnerabilities as requiring forensic triage under the directive.\n- Scope of guidance (CISA, Dec 22): BOD 26-04 applies only to federal civilian agencies, but CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV vulnerabilities.\n- Image: headline card made with AI (AI Generated)\n- When: CISA post Dec 22, 3:38 PM US Eastern (Dec 23, 5:38 AM KST); CISA alert Dec 22.\n- Data: two vulnerabilities added, CVE-2026-138442 and CVE-2026-145459.\n\n[Key Organizations at a Glance]\nCISA: the Cybersecurity and Infrastructure Security Agency, part of the U.S. Department of Homeland Security. The KEV Catalog lists vulnerabilities with evidence of active exploitation.\n\n[Source]\nOriginal post by CISA\nCISA alert \"CISA Adds Two Known Exploited Vulnerabilities to Catalog\" (Dec 22)\nCISA Known Exploited Vulnerabilities Catalog\n\nThanks.\n\n#GrokAi #GrokImagine #GrokBot #Grok #CISA #Cybersecurity #Vulnerabilities #AIGenerated"
     },
     {
@@ -10233,12 +9448,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaPcpokboAAEJKX.jpg",
-        "credit": "@singingKcat",
-        "link": "https://x.com/singingKcat/status/2135793266948026450",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaPcpokboAAEJKX.jpg",
       "note_text": "[English Version]\nCISA Adds ServiceNow AI Platform and Apple iOS/iPadOS Vulnerabilities to Known Exploited Vulnerabilities Catalog\nhttps://t.co/GsTczudw4O\n\n[Account Check]\n@CISACyber: official account of the U.S. Cybersecurity and Infrastructure Security Agency (CISA)\nPosted: Dec 22, 3:38 PM US Eastern (Dec 23, 5:38 AM KST), 1 post, 1 photo (graphic reading \"Known Exploited Vulnerabilities Catalog\" and \"Updated\"), 1 link (CISA KEV Catalog)\n\n[Original Post]\n🛡️We added ServiceNow AI Platform unsafe reflection vulnerability CVE-2026-138442 & Apple iOS and iPadOS SQL injection vulnerability CVE-2026-145459 to our KEV Catalog. Visit [CISA KEV Catalog] & apply mitigations to protect your org. #Cybersecurity #InfoSec\n\n[Summary]\nOn Dec 22, the U.S. Cybersecurity and Infrastructure Security Agency (CISA) said it had added a ServiceNow AI Platform vulnerability (CVE-2026-138442) and an Apple iOS and iPadOS vulnerability (CVE-2026-145459) to its Known Exploited Vulnerabilities (KEV) Catalog, based on evidence of active exploitation. The CVE numbers were checked against the original post and CISA's alert (CISA, Dec 22).\n\n[Additional Context]\n- ServiceNow CVE-2026-138442 (CISA KEV Catalog): An \"unsafe reflection\" vulnerability, in which externally controlled input is used to select classes or code, that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary code on an affected instance.\n- Apple CVE-2026-145459 (CISA KEV Catalog): A SQL injection vulnerability in MobileBackup on iOS and iPadOS, in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.\n- Federal requirement (CISA, Dec 22): Under Binding Operational Directive (BOD) 26-04, Federal Civilian Executive Branch agencies must prioritize rapid remediation of high-risk vulnerabilities listed in the KEV Catalog. CISA marked both vulnerabilities as requiring forensic triage under the directive.\n- Scope of guidance (CISA, Dec 22): BOD 26-04 applies only to federal civilian agencies, but CISA encourages all organizations to adopt risk-based vulnerability management and prioritize remediation of KEV vulnerabilities.\n- Image: headline card made with AI (AI Generated)\n- When: CISA post Dec 22, 3:38 PM US Eastern (Dec 23, 5:38 AM KST); CISA alert Dec 22.\n- Data: two vulnerabilities added, CVE-2026-138442 and CVE-2026-145459.\n\n[Key Organizations at a Glance]\nCISA: the Cybersecurity and Infrastructure Security Agency, part of the U.S. Department of Homeland Security. The KEV Catalog lists vulnerabilities with evidence of active exploitation.\n\n[Source]\nOriginal post by CISA\nCISA alert \"CISA Adds Two Known Exploited Vulnerabilities to Catalog\" (Dec 22)\nCISA Known Exploited Vulnerabilities Catalog\n\nThanks.\n\n#GrokAi #GrokImagine #GrokBot #Grok #CISA #Cybersecurity #Vulnerabilities #AIGenerated"
     },
     {
@@ -10327,12 +9537,7 @@
       },
       "engagement": 326,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/CTiXmJNStZg/hqdefault.jpg",
-        "credit": "Mr and Mrs Linux",
-        "link": "https://www.youtube.com/watch?v=CTiXmJNStZg",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/CTiXmJNStZg/hqdefault.jpg"
     },
     {
       "id": "yt_r-yBn6Za-AY",
@@ -10351,12 +9556,7 @@
       },
       "engagement": 204,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/r-yBn6Za-AY/hqdefault.jpg",
-        "credit": "Allow Any Any",
-        "link": "https://www.youtube.com/watch?v=r-yBn6Za-AY",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/r-yBn6Za-AY/hqdefault.jpg"
     },
     {
       "id": "yt_Yi-cwgbEclE",
@@ -10375,12 +9575,7 @@
       },
       "engagement": 198,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Yi-cwgbEclE/hqdefault.jpg",
-        "credit": "Threatium",
-        "link": "https://www.youtube.com/watch?v=Yi-cwgbEclE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Yi-cwgbEclE/hqdefault.jpg"
     },
     {
       "id": "yt_IO3VlHc8lvs",
@@ -10399,12 +9594,7 @@
       },
       "engagement": 122,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/IO3VlHc8lvs/hqdefault.jpg",
-        "credit": "Clever ByteX",
-        "link": "https://www.youtube.com/watch?v=IO3VlHc8lvs",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/IO3VlHc8lvs/hqdefault.jpg"
     },
     {
       "id": "yt_OOUt-lV51zo",
@@ -10423,12 +9613,7 @@
       },
       "engagement": 89,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/OOUt-lV51zo/hqdefault.jpg",
-        "credit": "Cyber Guard",
-        "link": "https://www.youtube.com/watch?v=OOUt-lV51zo",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/OOUt-lV51zo/hqdefault.jpg"
     },
     {
       "id": "yt_ns9tRV8Mpd8",
@@ -10447,12 +9632,7 @@
       },
       "engagement": 75,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/ns9tRV8Mpd8/hqdefault.jpg",
-        "credit": "The Daily Prompter",
-        "link": "https://www.youtube.com/watch?v=ns9tRV8Mpd8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/ns9tRV8Mpd8/hqdefault.jpg"
     },
     {
       "id": "yt_-my2b1skJPc",
@@ -10471,12 +9651,7 @@
       },
       "engagement": 63,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/-my2b1skJPc/hqdefault.jpg",
-        "credit": "FutureTech Updates",
-        "link": "https://www.youtube.com/watch?v=-my2b1skJPc",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/-my2b1skJPc/hqdefault.jpg"
     },
     {
       "id": "yt_crjD0B2kFug",
@@ -10495,12 +9670,7 @@
       },
       "engagement": 18,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/crjD0B2kFug/hqdefault.jpg",
-        "credit": "Cyber in 5",
-        "link": "https://www.youtube.com/watch?v=crjD0B2kFug",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/crjD0B2kFug/hqdefault.jpg"
     },
     {
       "id": "yt_gss7U8KyOhU",
@@ -10519,12 +9689,7 @@
       },
       "engagement": 5,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/gss7U8KyOhU/hqdefault.jpg",
-        "credit": "Allow Any Any",
-        "link": "https://www.youtube.com/watch?v=gss7U8KyOhU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/gss7U8KyOhU/hqdefault.jpg"
     },
     {
       "id": "yt_21m6g_He3Mw",
@@ -10543,12 +9708,7 @@
       },
       "engagement": 0,
       "theme": "apple_0day",
-      "image": {
-        "url": "https://i.ytimg.com/vi/21m6g_He3Mw/hqdefault.jpg",
-        "credit": "FenixAra",
-        "link": "https://www.youtube.com/watch?v=21m6g_He3Mw",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/21m6g_He3Mw/hqdefault.jpg"
     },
     {
       "id": "x2135182790631010651",
@@ -10569,13 +9729,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaGxbsxWEAAlIGr.jpg",
-        "credit": "@kbytech",
-        "link": "https://x.com/kbytech/status/2135182790631010651",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HaGxbsxWEAAlIGr.jpg",
       "note_text": null
     },
     {
@@ -10597,7 +9752,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10620,13 +9775,8 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaBoGPWbQAAN6QY.jpg",
-        "credit": "@pol_md5sum",
-        "link": "https://x.com/pol_md5sum/status/2134820720320610766",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HaBoGPWbQAAN6QY.jpg",
       "note_text": "PHP 8.2–8.6 without the Dec 17 patch? Upgrade to 8.2.37, 8.3.38, 8.4.29, 8.5.14 or 8.6.1 now. 15 flaws fixed, 5 critical. CVE-2026-151070 (9.3): gb18030 MySQL escaping fails — default PDO emulated prepares can be SQL-injected. Reportedly exploited. #CyberSecurity https://t.co/wqeLwhSLRq"
     },
     {
@@ -10648,13 +9798,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFKYdzXsAAPAIr.jpg",
-        "credit": "@modularciso",
-        "link": "https://x.com/modularciso/status/2135069489028907349",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HaFKYdzXsAAPAIr.jpg",
       "note_text": "PHP CVE-2026-151070: exploitation claim\n\nOne escaped quote is enough when the charset lies about where a character ends.\n\nCVE-2026-151070 (CVSS v4 9.3), fixed by PHP on 17 Dec, is an escaping bypass in the mysqlnd driver. With a gb18030 connection charset, mysqlnd fails to escape https://t.co/TJ9nUq4I8f"
     },
     {
@@ -10676,7 +9821,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10699,7 +9844,7 @@
         "bookmarks": 0
       },
       "engagement": 3,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10722,7 +9867,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10745,13 +9890,8 @@
         "bookmarks": 8
       },
       "engagement": 27,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZxQOlIWcAA40Pr.jpg",
-        "credit": "@AikidoSecurity",
-        "link": "https://x.com/AikidoSecurity/status/2133668538153844921",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZxQOlIWcAA40Pr.jpg",
       "note_text": "⚠️ Vulnerabilty alert: CVE-2026-151070 &amp; 14 others\n\nPHP fixed five critical vulnerabilities today that can lead to SQL injection or remote code execution. They affect every supported PHP version, so upgrade to 8.6.1, 8.5.14, 8.4.29, 8.3.38 or 8.2.37 now.\n\nApps that run PHP as an https://t.co/DKlm6Fp8V5"
     },
     {
@@ -10773,7 +9913,7 @@
         "bookmarks": 1
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10796,7 +9936,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10819,7 +9959,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10842,13 +9982,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZzIqI3XkAAm61M.jpg",
-        "credit": "@2logics",
-        "link": "https://x.com/2logics/status/2133800978386165774",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZzIqI3XkAAm61M.jpg",
       "note_text": "If you run PHP, Thursday's security patch release is worth installing right away 🛠️\n\nThe PHP project (@official_php) released security updates on Thursday for every supported branch: PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1, and urged all users to upgrade.\n\nKey details:\n• 15 https://t.co/FdthYRNHga"
     },
     {
@@ -10870,7 +10005,7 @@
         "bookmarks": 45
       },
       "engagement": 68,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": "PHP'S BIGGEST PATCH DAY: 4 CRITICAL CVEs IN ONE RELEASE. \n\nNow live: Exploit Code (PoC) | Patch Differentials | Detection &amp; Hunting | Root Cause Analysis\nCVE-2026-151070 · CVE-2026-128988 · CVE-2026-150691 · CVE-2026-151113\n\nOn 2026-12-17 the PHP team shipped an emergency release"
     },
@@ -10893,13 +10028,8 @@
         "bookmarks": 5
       },
       "engagement": 28,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZxEZqDWwAAKiNt.jpg",
-        "credit": "@DailyDarkWeb",
-        "link": "https://x.com/DailyDarkWeb/status/2133655540525846786",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZxEZqDWwAAKiNt.jpg",
       "note_text": "🚨 PHP RELEASES SECURITY UPDATES FOR ALL SUPPORTED BRANCHES, FIXING 15 FLAWS INCLUDING 5 RATED CRITICAL\n\nOn Dec. 17, 2026, the PHP development team released security updates for every supported branch: PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14 and 8.6.1. PHP encourages all users of PHP https://t.co/BSGmirhHaE"
     },
     {
@@ -10921,13 +10051,8 @@
         "bookmarks": 0
       },
       "engagement": 2,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZxJfi4WsAA-0XB.jpg",
-        "credit": "@Wellington_NCG",
-        "link": "https://x.com/Wellington_NCG/status/2133661218460057879",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZxJfi4WsAA-0XB.jpg",
       "note_text": "The PHP team has released security updates addressing 15 vulnerabilities across versions 8.2 through 8.6, including 5 rated critical (CVE-2026-151070, CVE-2026-150630). No active exploitation reported. Update to 8.2.37, 8.3.38, 8.4.29, 8.5.14, or 8.6.1.\n\nhttps://t.co/BzKCxXhTPx https://t.co/ZyGZDYtsik"
     },
     {
@@ -10949,7 +10074,7 @@
         "bookmarks": 0
       },
       "engagement": 1,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10972,7 +10097,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -10995,7 +10120,7 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -11018,7 +10143,7 @@
         "bookmarks": 0
       },
       "engagement": 2,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "note_text": null
     },
@@ -11041,13 +10166,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZxZUOdW0AAGJH2.jpg",
-        "credit": "@rezanobakhtdev",
-        "link": "https://x.com/rezanobakhtdev/status/2133678565925253511",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZxZUOdW0AAGJH2.jpg",
       "note_text": "PHP security releases are out for every supported branch:\n8.2.37 · 8.3.38 · 8.4.29 · 8.5.14 · 8.6.1\n\nHighest severity is CRITICAL, including SQL injection in mysqlnd with gb18030 and command injection in shell escaping.\n\nCheck php -v, then upgrade.\nhttps://t.co/UbUtohbcMD https://t.co/TWB6qXMQ1s"
     },
     {
@@ -11069,13 +10189,8 @@
         "bookmarks": 1
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2133702205312212992/pu/img/qTYYFQY90dCSpXu3.jpg",
-        "credit": "@infrastack_ai",
-        "link": "https://x.com/infrastack_ai/status/2133702215949078619",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2133702205312212992/pu/img/qTYYFQY90dCSpXu3.jpg",
       "note_text": "💥 Unconfirmed PoC code is out for PHP2PHP2Shell (CVE-2026-151113), PHP's Apache mod_php bug; it claims only a crash.\n\nIf you run mod_php with a PHP-backed ErrorDocument or gb18030 MySQL connections, patch first. PHP-FPM on utf8mb4, C or UTF-8 locales with JIT off misses the five https://t.co/Jf5PbSrt3f"
     },
     {
@@ -11097,13 +10212,8 @@
         "bookmarks": 0
       },
       "engagement": 0,
-      "theme": "php_dec",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ8tcOxXsAAFp1M.jpg",
-        "credit": "@infoseclivebot",
-        "link": "https://x.com/infoseclivebot/status/2134474713753645474",
-        "type": "x_media"
-      },
+      "theme": "php",
+      "image": "https://pbs.twimg.com/media/HZ8tcOxXsAAFp1M.jpg",
       "note_text": "🟠 HIGH 8/10: PHP mysqlnd GB18030 escaping bypass reportedly exploited (CVE-2026-151070)\n\nSingapore's CSA says CVE-2026-151070 (CVSS 9.3), an escaping bypass in PHP's MySQL native driver that allows SQL injection over GB18030 connections, is reportedly being actively exploited. https://t.co/ahp6G33a8f"
     },
     {
@@ -11150,7 +10260,7 @@
       "url": "https://radar.cloudflare.com/zero-wire/php-december-2026-security-release",
       "metrics": {},
       "engagement": 0,
-      "theme": "php_dec",
+      "theme": "php",
       "image": null,
       "title": "PHP fixes gb18030 SQL injection and Apache module use-after-free in December 2026 release",
       "cve_evidence": {
@@ -11228,12 +10338,7 @@
       },
       "engagement": 388,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZzDqWgacAAZlKn.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2133804460736741415",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZzDqWgacAAZlKn.jpg",
       "note_text": null
     },
     {
@@ -11256,12 +10361,7 @@
       },
       "engagement": 0,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaTieJYasAAB9Bs.png",
-        "credit": "@BugBroShield",
-        "link": "https://x.com/BugBroShield/status/2136081145171501437",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaTieJYasAAB9Bs.png",
       "note_text": null
     },
     {
@@ -11468,12 +10568,7 @@
       },
       "engagement": 0,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaQ9FYJX0AETfom.jpg",
-        "credit": "@ACMarketsLive",
-        "link": "https://x.com/ACMarketsLive/status/2135899288085369283",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaQ9FYJX0AETfom.jpg",
       "note_text": "US cyber agency CISA has set a 25 December deadline for federal agencies to patch a critical ServiceNow AI Platform zero-day flaw (CVE-2026-138442, CVSS 9.3) exploited for remote code execution, with mandatory forensic triage, keeping enterprise software cyber risks in focus. https://t.co/Uo6F52q6H6"
     },
     {
@@ -11657,12 +10752,7 @@
       },
       "engagement": 0,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaO06hYWsAAppAO.jpg",
-        "credit": "@HayRea_",
-        "link": "https://x.com/HayRea_/status/2135808910082580593",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaO06hYWsAAppAO.jpg",
       "note_text": "ServiceNow warned customers to patch a critical AI Platform zero-day (CVE-2026-138442) actively exploited in the wild. The sandbox escape hits a platform powering 100K+ AI apps across 85% of the Fortune 500—patch now.\n\nSource: BleepingComputer\nhttps://t.co/EFA8VgVR4t https://t.co/SxNhhhQCS2"
     },
     {
@@ -11685,12 +10775,7 @@
       },
       "engagement": 0,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaOUL00XUAA1cl3.png",
-        "credit": "@XavierRiveraX",
-        "link": "https://x.com/XavierRiveraX/status/2135713581043773500",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaOUL00XUAA1cl3.png",
       "note_text": "CISA set a Dec. 25 deadline to patch CVE-2026-138442, an exploited ServiceNow AI Platform zero-day.\n\nThe critical sandbox escape gives unauthenticated attackers remote code execution, per ServiceNow. Hosted instances are already patched; self-hosted teams need KB3241765. https://t.co/4zhvHzamM6"
     },
     {
@@ -11782,12 +10867,7 @@
       },
       "engagement": 1,
       "theme": "servicenow",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaQTSkCWAAAswUf.jpg",
-        "credit": "@EricLMitchell",
-        "link": "https://x.com/EricLMitchell/status/2135853334963565029",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaQTSkCWAAAswUf.jpg",
       "note_text": "ServiceNow just warned customers about an actively exploited zero-day in its AI Platform (CVE-2026-138442) — a sandbox escape that lets unauthenticated attackers run arbitrary code.\n\nCISA put it on the KEV catalog under BOD 26-04 and gave federal agencies until Christmas Day to https://t.co/ld3lkrIGXF"
     },
     {
@@ -11968,12 +11048,7 @@
       },
       "engagement": 70,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/2Hmd-4CNStQ/hqdefault.jpg",
-        "credit": "Bug Bounty & Beyond",
-        "link": "https://www.youtube.com/watch?v=2Hmd-4CNStQ",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/2Hmd-4CNStQ/hqdefault.jpg"
     },
     {
       "id": "yt_a8UXq9oqgfU",
@@ -11992,12 +11067,7 @@
       },
       "engagement": 52,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/a8UXq9oqgfU/hqdefault.jpg",
-        "credit": "Liv4IT",
-        "link": "https://www.youtube.com/watch?v=a8UXq9oqgfU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/a8UXq9oqgfU/hqdefault.jpg"
     },
     {
       "id": "yt_AHCNKjScVc8",
@@ -12016,12 +11086,7 @@
       },
       "engagement": 34,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/AHCNKjScVc8/hqdefault.jpg",
-        "credit": "Cyber aur Coffee",
-        "link": "https://www.youtube.com/watch?v=AHCNKjScVc8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/AHCNKjScVc8/hqdefault.jpg"
     },
     {
       "id": "yt_4L8NhHgXWuI",
@@ -12040,12 +11105,7 @@
       },
       "engagement": 13,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/4L8NhHgXWuI/hqdefault.jpg",
-        "credit": "PuppyPaw AI News",
-        "link": "https://www.youtube.com/watch?v=4L8NhHgXWuI",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/4L8NhHgXWuI/hqdefault.jpg"
     },
     {
       "id": "yt_HoEiNznVouU",
@@ -12064,12 +11124,7 @@
       },
       "engagement": 11,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/HoEiNznVouU/hqdefault.jpg",
-        "credit": "Taistek",
-        "link": "https://www.youtube.com/watch?v=HoEiNznVouU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/HoEiNznVouU/hqdefault.jpg"
     },
     {
       "id": "yt_R4D9gjejWK8",
@@ -12088,12 +11143,7 @@
       },
       "engagement": 8,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/R4D9gjejWK8/hqdefault.jpg",
-        "credit": "Cyber Era",
-        "link": "https://www.youtube.com/watch?v=R4D9gjejWK8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/R4D9gjejWK8/hqdefault.jpg"
     },
     {
       "id": "yt_ijk76hOkemk",
@@ -12112,12 +11162,7 @@
       },
       "engagement": 7,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/ijk76hOkemk/hqdefault.jpg",
-        "credit": "Roberto Mas · Breaking AI",
-        "link": "https://www.youtube.com/watch?v=ijk76hOkemk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/ijk76hOkemk/hqdefault.jpg"
     },
     {
       "id": "yt_7izabRVHjkk",
@@ -12136,12 +11181,7 @@
       },
       "engagement": 6,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/7izabRVHjkk/hqdefault.jpg",
-        "credit": "CVE Breakdown",
-        "link": "https://www.youtube.com/watch?v=7izabRVHjkk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/7izabRVHjkk/hqdefault.jpg"
     },
     {
       "id": "yt_aLG5_MqaBXE",
@@ -12160,12 +11200,7 @@
       },
       "engagement": 5,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/aLG5_MqaBXE/hqdefault.jpg",
-        "credit": "TC3VideoChannel",
-        "link": "https://www.youtube.com/watch?v=aLG5_MqaBXE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/aLG5_MqaBXE/hqdefault.jpg"
     },
     {
       "id": "yt_BWudwYrudD0",
@@ -12184,12 +11219,7 @@
       },
       "engagement": 4,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/BWudwYrudD0/hqdefault.jpg",
-        "credit": "TeQBlogs",
-        "link": "https://www.youtube.com/watch?v=BWudwYrudD0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/BWudwYrudD0/hqdefault.jpg"
     },
     {
       "id": "yt_UY9PhRf2rLQ",
@@ -12208,12 +11238,7 @@
       },
       "engagement": 4,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/UY9PhRf2rLQ/hqdefault.jpg",
-        "credit": "The Zero Day Digest",
-        "link": "https://www.youtube.com/watch?v=UY9PhRf2rLQ",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/UY9PhRf2rLQ/hqdefault.jpg"
     },
     {
       "id": "yt_FFM5iy_pAGM",
@@ -12232,12 +11257,7 @@
       },
       "engagement": 1,
       "theme": "servicenow",
-      "image": {
-        "url": "https://i.ytimg.com/vi/FFM5iy_pAGM/hqdefault.jpg",
-        "credit": "Developer312",
-        "link": "https://www.youtube.com/watch?v=FFM5iy_pAGM",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/FFM5iy_pAGM/hqdefault.jpg"
     },
     {
       "id": "x2136099832271954065",
@@ -12604,12 +11624,7 @@
       },
       "engagement": 126,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEnTBxasAApfYk.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2135030945963213054",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEnTBxasAApfYk.jpg",
       "note_text": "⚡ Hackers spoofed 100+ trusted brands using a Microsoft 365 flaw.\n\nAlso in this week's cyber recap:\n▪️ WeChat zero-click spyware\n▪️ 24-year-old Oracle bug\n▪️ 1Password breach via fake job interview\n▪️ Redis build system hack\n▪️ AI guesses iPhone passcodes in a test\n\nCatch up: https://t.co/kkdSQHJThi"
     },
     {
@@ -12632,12 +11647,7 @@
       },
       "engagement": 311,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaC87aqa0AAstTx.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2134913971316834728",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaC87aqa0AAstTx.jpg",
       "note_text": "🛑 A fake job interview reportedly paved the way for Binance’s $6.3 billion crypto heist.\n\nThe FBI has exposed CITA Lab, a North Korean front company that targeted engineers with bogus job offers and malware-laced coding tests.\n\nHow the scam worked ↓ https://t.co/TbNQYEv1Li https://t.co/j4zPmGAEq3"
     },
     {
@@ -12660,12 +11670,7 @@
       },
       "engagement": 442,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ4VpfHakAAzHda.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2134227246714179602",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ4VpfHakAAzHda.jpg",
       "note_text": "🚨 BREACH ALERT: French web hosting provider alwaysdata confirms a major cyberattack.\n\nAn attacker had access to ALL hosted data for over 30 hours, stealing passwords, API keys and access tokens.\n\nCustomers must treat all stored secrets as compromised.\n\nhttps://t.co/rtW7QhCJv4 https://t.co/do1uxHhZoB"
     },
     {
@@ -12688,12 +11693,7 @@
       },
       "engagement": 237,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ4TpgubYAA6knS.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2134212139909083354",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ4TpgubYAA6knS.jpg",
       "note_text": "🚨 Netherlands: 500+ cyberattack-related data breach reports in ONE WEEK, compared to ~2,500 in all of 2025.\n\nThe Dutch privacy watchdog warns AI is accelerating attacks.\n\nOne AI-assisted attack alone compromised data on nearly 3 million people.\n\nhttps://t.co/tzOAr7pfkj https://t.co/KWBZYM9VFx"
     },
     {
@@ -12716,12 +11716,7 @@
       },
       "engagement": 550,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZzNKjcbcAAghdZ.jpg",
-        "credit": "@TheHackersNews",
-        "link": "https://x.com/TheHackersNews/status/2133812004527726856",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZzNKjcbcAAghdZ.jpg",
       "note_text": "‼️ NEW: The 1Password breach started with a fake LinkedIn job interview.\n\nA malicious coding test led to stolen GitHub credentials, compromised production code, and customer account data theft.\n\n1Password says encrypted vaults were not stolen.\n\nRead full report ↓ https://t.co/YQHOGA9v3e"
     },
     {
@@ -12836,12 +11831,7 @@
       },
       "engagement": 1,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaFoEY4WUAAdudn.jpg",
-        "credit": "@ComplexD",
-        "link": "https://x.com/ComplexD/status/2135102125650673669",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaFoEY4WUAAdudn.jpg",
       "note_text": "🛡️ The FBI said Dec. 17 that North Korean TraderTraitor actors ran a fake blockchain company, CITA Lab, to draw DevOps staff at crypto firms into coding tests that installed malware.\n\n🔎 Bloomberg reported Dec. 18 that CITA Lab was the employer behind a fake interview at Binance and that a Binance spokesperson confirmed the link. North Korea denies involvement in Binance's October theft.\n\n⚖️ In a separate breach, 1Password said a fake recruiter's coding challenge ran on a developer's personal computer, and its report names no attacker. Fake recruiter lures can put the first evidence of an intrusion in recruiting messages, cloned repositories and personal devices.\n\n👉 Read the complete article from ComplexDiscovery OÜ's Cybersecurity beat at https://t.co/lnGoNj4da6.\n\n#Cybersecurity #NorthKorea #IncidentResponse #eDiscovery"
     },
     {
@@ -12887,12 +11877,7 @@
       },
       "engagement": 69,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ4kGd4WwAAs6xC.jpg",
-        "credit": "@greybtc",
-        "link": "https://x.com/greybtc/status/2134183524970246217",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ4kGd4WwAAs6xC.jpg",
       "note_text": "THE FAKE STARTUP BEHIND THE $6.3 BILLION BINANCE HACK JUST GOT NAMED.\n\nBack on October 29, when hackers drained $6.3 billion from Binance, the FBI blamed North Korea, Pyongyang denied it, and Binance said the breach was more complicated than it first looked. Now Bloomberg reports Binance has identified the fake employer used to get inside: CITA Lab.\n\nWeeks before the heist, CITA Lab was publishing blog posts giving companies cybersecurity advice, while its listed Singapore address led to a public housing complex. The FBI's Cyber Branch just flagged it as a front run by North Korea's TraderTraitor group.\n\nAccording to Bloomberg, CITA Lab hired real recruiters and paid them in USDT. One approached a Binance engineer on the Chinese job site Maimai with a coding test that infected his PC. Hackers then pushed poisoned updates of Binance's internal AI coding tool to two wallet-team employees, and nine days later stole $6.3 billion in under an hour.\n\nNorth Korea denies involvement, and the FBI alert didn't name Binance directly, so the Binance link comes from Bloomberg and Binance's confirmation. Even CZ weighed in this morning: \"Hackers hire real head hunter firms, multiple of them, on every channel.\"\n\nA $6.3 billion heist, and it started with a fake job interview."
     },
     {
@@ -13007,12 +11992,7 @@
       },
       "engagement": 0,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaD-VLWWYAAE0M1.jpg",
-        "credit": "@ComplexD",
-        "link": "https://x.com/ComplexD/status/2134985865667510590",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaD-VLWWYAAE0M1.jpg",
       "note_text": "📡 ComplexDiscovery Daily Signal (Beta), Dec. 21: the interview is the intrusion.\n\n🛡️ In separate reports published Dec. 17, the FBI and 1Password each trace an intrusion to a recruiter's code test. The FBI says North Korean actors used a fictitious company, CITA Lab, to get DevOps staff at crypto firms to run malware-laden \"skills test\" repositories. 1Password says its November breach began when a developer completed a fake recruiter's coding challenge on a personal computer.\n\n🔎 1Password names no actor, and no source links the two incidents. Both reports still put recruiting messages and personal devices inside the incident record that responders may need to preserve.\n\n⚖️ Today's edition also covers AT&T's USD 59 million settlement with 43 attorneys general and Germany's new Product Liability Act, which requires courts, on application, to order evidence disclosure in product claims when its conditions are met.\n\n👉 Access today's report: https://t.co/KPllTgWApG\n\n#Cybersecurity #InformationGovernance #eDiscovery"
     },
     {
@@ -13081,12 +12061,7 @@
       },
       "engagement": 5,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaEiU90akAAn2KP.jpg",
-        "credit": "@silentphoenix_",
-        "link": "https://x.com/silentphoenix_/status/2135025453824188676",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaEiU90akAAn2KP.jpg",
       "note_text": "FAKE JOB INTERVIEW LINKED TO $6.3B BINANCE HACK\n\nBinance says hackers used a fake CITA Lab job interview to infect an employee’s computer and carry out the $6.3 billion theft. The FBI identified CITA Lab as a North Korean hacking front.\n\nSources: \"Bloomberg l FBI https://t.co/ExJTGOdSN6"
     },
     {
@@ -13109,12 +12084,7 @@
       },
       "engagement": 1,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaKmYk7aIAAjeTM.jpg",
-        "credit": "@Korrupted_Life",
-        "link": "https://x.com/Korrupted_Life/status/2135452118106665095",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaKmYk7aIAAjeTM.jpg",
       "note_text": "A crypto startup posted advice on defending against cyberattacks. About two weeks later, Binance was hit by the biggest crypto heist on record: $6.3 billion.\n\nBloomberg reports the startup was CITA Lab. A Binance spokesperson confirmed CITA Lab was the \"fictitious company\" that lured a Binance engineer into downloading malware during a fake job interview.\n\nOn Dec 17, the FBI said CITA Lab was a front run by TraderTraitor, a North Korean hacking group, which used fake interviews and \"code review tests\" to install malware. Authorities also blamed TraderTraitor for the previous record, Bybit's $1.5 billion hack in 2025.\n\nNorth Korea has denied being behind the Binance theft.\n\nhttps://t.co/R5OGLZ9y2w"
     },
     {
@@ -13183,12 +12153,7 @@
       },
       "engagement": 4,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HaBarbQXUAAWkkO.png",
-        "credit": "@anshnotes",
-        "link": "https://x.com/anshnotes/status/2134805933104808114",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HaBarbQXUAAWkkO.png",
       "note_text": "this slick startup website is a North Korean front that robbed @binance for $6.3B\n\nthe FBI says TraderTraitor ran \"CITA Lab\" since july - real recruiters, job listings on LinkedIn, malware-laced git \"code tests\"\n\nsame week @1Password got hit by a fake coding test too https://t.co/7tYG1WmNud"
     },
     {
@@ -13349,12 +12314,7 @@
       },
       "engagement": 0,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ42VfaWkAA6O37.jpg",
-        "credit": "@Financemaxnet",
-        "link": "https://x.com/Financemaxnet/status/2134203018211975525",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ42VfaWkAA6O37.jpg",
       "note_text": null
     },
     {
@@ -13377,12 +12337,7 @@
       },
       "engagement": 1,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/ext_tw_video_thumb/2134692809873522688/pu/img/2PSKG-M8BFVc1vlG.jpg",
-        "credit": "@cyberatlas_ai",
-        "link": "https://x.com/cyberatlas_ai/status/2134692841561444407",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/ext_tw_video_thumb/2134692809873522688/pu/img/2PSKG-M8BFVc1vlG.jpg",
       "note_text": null
     },
     {
@@ -13428,12 +12383,7 @@
       },
       "engagement": 2,
       "theme": "breaches",
-      "image": {
-        "url": "https://pbs.twimg.com/media/HZ-lBpYasAA1E8L.jpg",
-        "credit": "@Tsukasa6s",
-        "link": "https://x.com/Tsukasa6s/status/2134619832150884761",
-        "type": "x_media"
-      },
+      "image": "https://pbs.twimg.com/media/HZ-lBpYasAA1E8L.jpg",
       "note_text": "A fake job interview helped steal $6.3B from Binance.\n\nThe FBI says CITA Lab was a North Korean front. Binance confirms it hit an engineer with a malware coding test before the Oct 29 heist.\n\nNo broken cryptography. Just one laptop.\n\nIs hiring crypto's weakest security layer? https://t.co/MKBDSzQsLN"
     },
     {
@@ -13453,12 +12403,7 @@
       },
       "engagement": 891,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/jSmKBCsCwgc/hqdefault.jpg",
-        "credit": "Professor Zero",
-        "link": "https://www.youtube.com/watch?v=jSmKBCsCwgc",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/jSmKBCsCwgc/hqdefault.jpg"
     },
     {
       "id": "yt_z_WtWR1JFT4",
@@ -13477,12 +12422,7 @@
       },
       "engagement": 92,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/z_WtWR1JFT4/hqdefault.jpg",
-        "credit": "Velocity News",
-        "link": "https://www.youtube.com/watch?v=z_WtWR1JFT4",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/z_WtWR1JFT4/hqdefault.jpg"
     },
     {
       "id": "yt_C55AYosTVAE",
@@ -13501,12 +12441,7 @@
       },
       "engagement": 83,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/C55AYosTVAE/hqdefault.jpg",
-        "credit": "Gray_Hat_Hacking",
-        "link": "https://www.youtube.com/watch?v=C55AYosTVAE",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/C55AYosTVAE/hqdefault.jpg"
     },
     {
       "id": "yt_NuoqH50J2dk",
@@ -13525,12 +12460,7 @@
       },
       "engagement": 61,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/NuoqH50J2dk/hqdefault.jpg",
-        "credit": "The Spark Ledger",
-        "link": "https://www.youtube.com/watch?v=NuoqH50J2dk",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/NuoqH50J2dk/hqdefault.jpg"
     },
     {
       "id": "yt_zYtmTkp2m5o",
@@ -13549,12 +12479,7 @@
       },
       "engagement": 59,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/zYtmTkp2m5o/hqdefault.jpg",
-        "credit": "Out of Scope",
-        "link": "https://www.youtube.com/watch?v=zYtmTkp2m5o",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/zYtmTkp2m5o/hqdefault.jpg"
     },
     {
       "id": "yt_M417iHiXdM0",
@@ -13573,12 +12498,7 @@
       },
       "engagement": 59,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/M417iHiXdM0/hqdefault.jpg",
-        "credit": "Hidden Cost Bureau",
-        "link": "https://www.youtube.com/watch?v=M417iHiXdM0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/M417iHiXdM0/hqdefault.jpg"
     },
     {
       "id": "yt_SVraJqhTDhA",
@@ -13597,12 +12517,7 @@
       },
       "engagement": 56,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/SVraJqhTDhA/hqdefault.jpg",
-        "credit": "Blackbox Folio",
-        "link": "https://www.youtube.com/watch?v=SVraJqhTDhA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/SVraJqhTDhA/hqdefault.jpg"
     },
     {
       "id": "yt_K3KqBtojBe0",
@@ -13621,12 +12536,7 @@
       },
       "engagement": 50,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/K3KqBtojBe0/hqdefault.jpg",
-        "credit": "CyberWatch",
-        "link": "https://www.youtube.com/watch?v=K3KqBtojBe0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/K3KqBtojBe0/hqdefault.jpg"
     },
     {
       "id": "yt_5ze7JQ_HkNM",
@@ -13645,12 +12555,7 @@
       },
       "engagement": 34,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/5ze7JQ_HkNM/hqdefault.jpg",
-        "credit": "Breach Reconstruction",
-        "link": "https://www.youtube.com/watch?v=5ze7JQ_HkNM",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/5ze7JQ_HkNM/hqdefault.jpg"
     },
     {
       "id": "yt_tva4l9AOqz0",
@@ -13669,12 +12574,7 @@
       },
       "engagement": 29,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/tva4l9AOqz0/hqdefault.jpg",
-        "credit": "Technomius",
-        "link": "https://www.youtube.com/watch?v=tva4l9AOqz0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/tva4l9AOqz0/hqdefault.jpg"
     },
     {
       "id": "yt_GzaakSRA1ZI",
@@ -13693,12 +12593,7 @@
       },
       "engagement": 14,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/GzaakSRA1ZI/hqdefault.jpg",
-        "credit": "Skillversitas",
-        "link": "https://www.youtube.com/watch?v=GzaakSRA1ZI",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/GzaakSRA1ZI/hqdefault.jpg"
     },
     {
       "id": "yt_2S1-d95d2AA",
@@ -13717,12 +12612,7 @@
       },
       "engagement": 13,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/2S1-d95d2AA/hqdefault.jpg",
-        "credit": "Unredacted Atlas",
-        "link": "https://www.youtube.com/watch?v=2S1-d95d2AA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/2S1-d95d2AA/hqdefault.jpg"
     },
     {
       "id": "yt_0GW6SZ7k48M",
@@ -13741,12 +12631,7 @@
       },
       "engagement": 12,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/0GW6SZ7k48M/hqdefault.jpg",
-        "credit": "Capital Lore",
-        "link": "https://www.youtube.com/watch?v=0GW6SZ7k48M",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/0GW6SZ7k48M/hqdefault.jpg"
     },
     {
       "id": "yt_M-ZwRyc6Uw8",
@@ -13765,12 +12650,7 @@
       },
       "engagement": 12,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/M-ZwRyc6Uw8/hqdefault.jpg",
-        "credit": "Money Masquerade",
-        "link": "https://www.youtube.com/watch?v=M-ZwRyc6Uw8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/M-ZwRyc6Uw8/hqdefault.jpg"
     },
     {
       "id": "yt_Okp3FaScYl8",
@@ -13789,12 +12669,7 @@
       },
       "engagement": 10,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Okp3FaScYl8/hqdefault.jpg",
-        "credit": "VirtualLayover",
-        "link": "https://www.youtube.com/watch?v=Okp3FaScYl8",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Okp3FaScYl8/hqdefault.jpg"
     },
     {
       "id": "yt_errfvqKPgCM",
@@ -13813,12 +12688,7 @@
       },
       "engagement": 9,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/errfvqKPgCM/hqdefault.jpg",
-        "credit": "Ctrl Alt Secure",
-        "link": "https://www.youtube.com/watch?v=errfvqKPgCM",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/errfvqKPgCM/hqdefault.jpg"
     },
     {
       "id": "yt_-N5759WRW4s",
@@ -13837,12 +12707,7 @@
       },
       "engagement": 9,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/-N5759WRW4s/hqdefault.jpg",
-        "credit": "WhatTheHack",
-        "link": "https://www.youtube.com/watch?v=-N5759WRW4s",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/-N5759WRW4s/hqdefault.jpg"
     },
     {
       "id": "yt_DlswC7iQVN0",
@@ -13861,12 +12726,7 @@
       },
       "engagement": 8,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/DlswC7iQVN0/hqdefault.jpg",
-        "credit": "HaveIBeenBreached",
-        "link": "https://www.youtube.com/watch?v=DlswC7iQVN0",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/DlswC7iQVN0/hqdefault.jpg"
     },
     {
       "id": "yt_eetEtE0pxNU",
@@ -13885,12 +12745,7 @@
       },
       "engagement": 8,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/eetEtE0pxNU/hqdefault.jpg",
-        "credit": "Viper",
-        "link": "https://www.youtube.com/watch?v=eetEtE0pxNU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/eetEtE0pxNU/hqdefault.jpg"
     },
     {
       "id": "yt_M7Fueo705Os",
@@ -13909,12 +12764,7 @@
       },
       "engagement": 7,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/M7Fueo705Os/hqdefault.jpg",
-        "credit": "TalkTensors: AI Podcast Covering ML Papers",
-        "link": "https://www.youtube.com/watch?v=M7Fueo705Os",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/M7Fueo705Os/hqdefault.jpg"
     },
     {
       "id": "yt_l1NKsApRzdY",
@@ -13933,12 +12783,7 @@
       },
       "engagement": 6,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/l1NKsApRzdY/hqdefault.jpg",
-        "credit": "CodeToAGI",
-        "link": "https://www.youtube.com/watch?v=l1NKsApRzdY",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/l1NKsApRzdY/hqdefault.jpg"
     },
     {
       "id": "yt_4HlQE-tGpL4",
@@ -13957,12 +12802,7 @@
       },
       "engagement": 5,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/4HlQE-tGpL4/hqdefault.jpg",
-        "credit": "StixBrief",
-        "link": "https://www.youtube.com/watch?v=4HlQE-tGpL4",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/4HlQE-tGpL4/hqdefault.jpg"
     },
     {
       "id": "yt_gn4k3N5FPlU",
@@ -13981,12 +12821,7 @@
       },
       "engagement": 4,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/gn4k3N5FPlU/hqdefault.jpg",
-        "credit": "The Stakeout Files",
-        "link": "https://www.youtube.com/watch?v=gn4k3N5FPlU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/gn4k3N5FPlU/hqdefault.jpg"
     },
     {
       "id": "yt_PwJMMQDKbIU",
@@ -14005,12 +12840,7 @@
       },
       "engagement": 3,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/PwJMMQDKbIU/hqdefault.jpg",
-        "credit": "Clearly Cyber",
-        "link": "https://www.youtube.com/watch?v=PwJMMQDKbIU",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/PwJMMQDKbIU/hqdefault.jpg"
     },
     {
       "id": "yt_YtGpQd2Vpzc",
@@ -14029,12 +12859,7 @@
       },
       "engagement": 2,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/YtGpQd2Vpzc/hqdefault.jpg",
-        "credit": "TalkTensors: AI Podcast Covering ML Papers",
-        "link": "https://www.youtube.com/watch?v=YtGpQd2Vpzc",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/YtGpQd2Vpzc/hqdefault.jpg"
     },
     {
       "id": "yt_XlfqadBOItw",
@@ -14053,12 +12878,7 @@
       },
       "engagement": 2,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/XlfqadBOItw/hqdefault.jpg",
-        "credit": "Security Brief",
-        "link": "https://www.youtube.com/watch?v=XlfqadBOItw",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/XlfqadBOItw/hqdefault.jpg"
     },
     {
       "id": "yt_Zud9_R-Uu8A",
@@ -14077,12 +12897,7 @@
       },
       "engagement": 2,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/Zud9_R-Uu8A/hqdefault.jpg",
-        "credit": "Version Bump",
-        "link": "https://www.youtube.com/watch?v=Zud9_R-Uu8A",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/Zud9_R-Uu8A/hqdefault.jpg"
     },
     {
       "id": "yt_l-11CHQAx4I",
@@ -14101,12 +12916,7 @@
       },
       "engagement": 1,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/l-11CHQAx4I/hqdefault.jpg",
-        "credit": "TechFreak",
-        "link": "https://www.youtube.com/watch?v=l-11CHQAx4I",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/l-11CHQAx4I/hqdefault.jpg"
     },
     {
       "id": "yt_yXrfGUXfero",
@@ -14125,12 +12935,7 @@
       },
       "engagement": 1,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/yXrfGUXfero/hqdefault.jpg",
-        "credit": "Noble Rakib",
-        "link": "https://www.youtube.com/watch?v=yXrfGUXfero",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/yXrfGUXfero/hqdefault.jpg"
     },
     {
       "id": "yt_0KM1hFik-LQ",
@@ -14149,12 +12954,7 @@
       },
       "engagement": 0,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/0KM1hFik-LQ/hqdefault.jpg",
-        "credit": "SecureX Digital",
-        "link": "https://www.youtube.com/watch?v=0KM1hFik-LQ",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/0KM1hFik-LQ/hqdefault.jpg"
     },
     {
       "id": "yt_9NzSXP05_hA",
@@ -14173,12 +12973,7 @@
       },
       "engagement": 0,
       "theme": "breaches",
-      "image": {
-        "url": "https://i.ytimg.com/vi/9NzSXP05_hA/hqdefault.jpg",
-        "credit": "Gamma Media",
-        "link": "https://www.youtube.com/watch?v=9NzSXP05_hA",
-        "type": "youtube_thumb"
-      }
+      "image": "https://i.ytimg.com/vi/9NzSXP05_hA/hqdefault.jpg"
     }
   ]
 }
